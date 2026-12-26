@@ -2,7 +2,7 @@
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Kestrel Analog and Quillon Advisory signed a six-month partnership in June.
+Kestrel Analog and Quillon Advisory signed a six-month partnership, which ran its full term between Ines Kaldor and Rafa Quillon.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory

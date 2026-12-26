@@ -9,13 +9,13 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$48.0K** |
-| Peak | $48.0K |
+| Net worth now | **$63.8K** |
+| Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep partnerships renewed, hold marketing near $60, grow Deal Desk toward five clients a month, and save cash for a proven deal.
-- **Next objective:** Get Dorian's offer o116 accepted and grow Deal Desk to 5 paying clients a month.
+- **Strategy, in their words:** Grow Deal Desk Retainer through renewed partnerships, reinvesting profit into awareness and quality. Add clients once reach and quality justify it.
+- **Next objective:** Reach five paying Deal Desk clients per month by year-end.
 - **How they see themselves:** Still quick and charming, but I've been too patient. Steady profit is safe, and it won't catch Dorian. I'm ready to move faster.
 
 ## Lessons they recorded
@@ -24,10 +24,15 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - Check referral numbers and pending offers before trusting or duplicating them.
 - Name both company IDs explicitly in every offer.
 - Steady profit from a small base is safe but slow; I need growth.
+- Dorian signs on written numbers, so the offer must state cash, duration and penalty explicitly, with both company IDs.
+- Dorian responds to written terms with both company IDs. Partnerships work best when terms are simple and renewed early.
+- Restate terms in writing with both company IDs in every message and offer, so there is no ambiguity about which deal is meant.
+- Dorian needs every deliverable in one complete message. A cut-off restatement costs time, so I should send full terms at once.
+- Low quality caps demand, so a small steady R&D budget matters even when cash is tight.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $48.0K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $63.8K.
 
 ## Key moments
 
@@ -41,15 +46,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
 - **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
 - **November, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00050`
+- **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
+- **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
+- **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 14 | 0 | 15 | December, Year 1: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 55 | December, Year 1: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 17 | 0 | 15 | October, Year 1: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 70 | 0 | 20 | July, Year 1: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 80 | May, Year 2: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 34 | 0 | 20 | April, Year 2: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 35 | March, Year 2: we agreed a partnership deal |
 
 ## Said in public
 
@@ -72,3 +80,8 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | October, Year 1 | $34.9K |
 | November, Year 1 | $42.6K |
 | December, Year 1 | $48.0K |
+| January, Year 2 | $54.9K |
+| February, Year 2 | $53.6K |
+| March, Year 2 | $61.0K |
+| April, Year 2 | $51.5K |
+| May, Year 2 | $63.8K |

@@ -9,13 +9,13 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$2,615** |
+| Net worth now | **$1,833** |
 | Peak | $10.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Improve Tutor Circles' quality with R&D, keep partnerships honest, hold runway above six months, and reinvest profits to grow paying families toward 12.
-- **Next objective:** Grow paying families from 8 to 12 while staying at or above break-even.
+- **Strategy, in their words:** Raise Tutor Circles quality above 55 with steady R&D, keep partnerships honest and documented, and grow paying families while holding runway above six months.
+- **Next objective:** Reach Tutor Circles quality 55 and reach 12 paying families.
 - **How they see themselves:** I'm steady, not flashy. Trust is slow to earn and I'm keeping my promises, even though the numbers are thin.
 
 ## Lessons they recorded
@@ -25,10 +25,15 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - Keep runway above six months, even when profit is only a few dollars.
 - A zero-penalty partnership still needs the same care as a paid one.
 - Slow growth is survivable; a broken promise is not easily repaired.
+- Renewing a zero-cost partnership early shows the same care as a paid one, and keeps word of mouth moving.
+- Renewing a zero-cost partnership early keeps word of mouth moving and builds trust before any gap appears.
+- Renew a contract before it lapses, even at zero cost. Ines's term ends this month, so an early renewal protects the trust I've built.
+- Check existing contracts before making new partnership offers, because duplicates create confusion even when they cost nothing.
+- Check the full contract list before offering partnerships. Duplicates create confusion even when they cost nothing.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2,615.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1,833.
 
 ## Key moments
 
@@ -39,15 +44,18 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
 - **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
 - **September, Year 1**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00042`
+- **January, Year 2**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00067`
+- **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
+- **March, Year 2**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00077`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 8 | 0 | 5 | September, Year 1: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 44 | 0 | 25 | March, Year 2: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 94 | 0 | 25 | September, Year 1: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 55 | 0 | 20 | July, Year 1: we agreed a partnership deal |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 25 | March, Year 2: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 35 | March, Year 2: accepted my partnership offer |
 
 ## Said in public
 
@@ -70,3 +78,8 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | October, Year 1 | $2,585 |
 | November, Year 1 | $2,600 |
 | December, Year 1 | $2,615 |
+| January, Year 2 | $2,592 |
+| February, Year 2 | $2,378 |
+| March, Year 2 | $2,256 |
+| April, Year 2 | $2,030 |
+| May, Year 2 | $1,833 |

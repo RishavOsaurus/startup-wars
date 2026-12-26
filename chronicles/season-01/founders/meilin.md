@@ -9,13 +9,13 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$7,647** |
-| Peak | $10.7K |
+| Net worth now | **$80.3K** |
+| Peak | $80.3K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Hold $500 marketing until December proves profitable, then step up in small increments. Keep zero-cost partnerships running and put no personal cash at risk.
-- **Next objective:** Confirm December stays profitable at $500 marketing before any increase.
+- **Strategy, in their words:** Survive first. Hold marketing steady, grow reach through zero-cost partnerships, risk no personal cash, and step up spend only after a multi-month profitable run-rate.
+- **Next objective:** Hold $550 marketing and confirm profit stays positive next month.
 - **How they see themselves:** Patient and still cautious. The business is profitable but small, and I am not yet convinced reach can scale without eating margin.
 
 ## Lessons they recorded
@@ -25,10 +25,15 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - Zero-cost partnerships deliver reach without tying up cash.
 - Thin margins call for small steps, not jumps.
 - Check each claim against the numbers before using it to justify spending.
+- Profit confirms a hold, not a step. Each $50 of marketing comes straight out of margin, so steps must stay small.
+- A single profitable month at a thin margin shows the business can survive, not that it can grow. Judge steps on several months of run-rate.
+- Two profitable months at a thin margin show survival, not growth. Wait for a run-rate before any step up.
+- Two profitable months at a thin margin show survival, not a run-rate. Zero-cost reach lets growth come without spending margin.
+- Compare rivals' honest figures against my own return per dollar before deciding anything.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $7,647.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $80.3K.
 
 ## Key moments
 
@@ -39,14 +44,15 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
 - **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
 - **November, Year 1**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00051`
+- **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 61 | 0 | 20 | November, Year 1: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 96 | 0 | 20 | November, Year 1: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -2 | 0 | 0 |  |
-| [Rafa Quillon](rafa.md) | 16 | 0 | 15 | October, Year 1: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 33 | 0 | 20 | April, Year 2: accepted my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 0 | 25 | September, Year 1: partnership agreement completed as promised |
 
 ## Said in public
@@ -70,3 +76,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | October, Year 1 | $4,133 |
 | November, Year 1 | $5,020 |
 | December, Year 1 | $7,647 |
+| January, Year 2 | $12.1K |
+| February, Year 2 | $30.2K |
+| March, Year 2 | $47.7K |
+| April, Year 2 | $62.6K |
+| May, Year 2 | $80.3K |

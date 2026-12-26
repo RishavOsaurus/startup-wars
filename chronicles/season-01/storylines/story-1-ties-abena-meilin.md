@@ -1,8 +1,8 @@
-# Plainwork and Achterberg Lock Six-Month Education Partnership
+# Plainwork and Achterberg Lock Twelve-Month Education Partnership
 
 **Type:** alliance. **Status:** active. **Began:** March, Year 1.
 
-Abena Solheim's Plainwork Learning and Mei-Lin Achterberg's Achterberg Learning signed a 6-month partnership in March, the longest of the three alliances in the record.
+Plainwork Learning and Achterberg Learning signed twelve-month partnership deals in September, and the agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.
 
 **Founders:** [Abena Solheim](../founders/abena.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Plainwork Learning, Achterberg Learning

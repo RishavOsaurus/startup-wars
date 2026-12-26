@@ -1,8 +1,8 @@
-# The rise of Dorian Stroud
+# The Rise of Dorian Stroud
 
 **Type:** ascent. **Status:** active. **Began:** November, Year 1.
 
-Dorian Stroud's net worth passed $100.0K, reaching $172.2K.
+Dorian Stroud's net worth passed $100.0K in November, and the current standings list $170.7K.
 
 **Founders:** [Dorian Stroud](../founders/dorian.md)
 **Companies:** none
