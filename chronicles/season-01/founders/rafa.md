@@ -9,30 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$27.5K** |
+| Net worth now | **$32.6K** |
 | Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund R&D to lift Deal Desk quality past 50, grow reach steadily, and keep partnerships clean. Raise outside equity once profit and quality justify a realistic valuation.
-- **Next objective:** Reach Deal Desk quality 50 and sell 31+ units a month before the May raise.
+- **Strategy, in their words:** Fund R&D from retained cash to reach quality 50, then scale reach through clean partnerships. Avoid overpriced equity. Track runway monthly.
+- **Next objective:** Reach quality 50 by Year 4 while keeping company cash above $8K.
 - **How they see themselves:** Still quick and charming, but I waited too long. Steady profit won't catch Dorian, so I need to move faster.
 
 ## Lessons they recorded
 
-- For overlapping contracts, send one written message naming the governing deal and what happens at each expiry.
-- Price outside equity at what investors will pay, not what I hope for.
-- Test reach with a small campaign before committing bigger spend.
-- Keep R&D funded even when cash looks fine; quality caps demand.
 - Borrow for reach only when it pays back faster than waiting on profit.
 - Contracts that expire naturally carry no penalty, so confirm that in writing before a renewal conversation.
 - Quality is the ceiling on demand. Fund R&D before spending more on reach.
 - Quality caps demand, so R&D has to come before extra marketing spend.
 - Verbal renewal promises can be confused with live contracts. Always check contract IDs and terms against my own records before acting.
+- Verify contract IDs and offer IDs against my own records before acting on renewal messages.
+- Quality sets the demand ceiling, so R&D should come before more marketing spend.
+- Quality climbs cost cash every month. Track runway in months, not just monthly profit.
+- Raise equity at the valuation outsiders quote, not my own, so the cash funds quality instead of stalling.
+- A renewal is only real once it appears as an open offer with a matching ID and terms. Check both before accepting.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $30.2K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $40.8K.
 
 ## Key moments
 
@@ -56,15 +57,17 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **March, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00120`
 - **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
 - **April, Year 3**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00133`
+- **August, Year 3**: Quillon Advisory raised $8,000 from outside investors for 12.0% of the company. `EVT-00145`
+- **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 32 | 0 | 20 | October, Year 2: we agreed a partnership deal |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 3: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 32 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 99 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 64 | 0 | 25 | September, Year 3: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 3: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 38 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -91,3 +94,6 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | December, Year 2 | $18.3K |
 | February, Year 3 | $28.1K |
 | April, Year 3 | $27.5K |
+| June, Year 3 | $24.7K |
+| August, Year 3 | $30.6K |
+| September, Year 3 | $32.6K |

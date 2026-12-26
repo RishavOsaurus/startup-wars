@@ -9,29 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$3,275** |
-| Peak | $10.0K |
+| Net worth now | **$12.6K** |
+| Peak | $12.6K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Tutor Circles steadily: raise quality with modest R&D, build awareness with modest marketing, and keep every contract clean against the live list.
-- **Next objective:** Reach Tutor Circles quality 55 and sign Ines's April renewal with dates confirmed.
+- **Strategy, in their words:** Grow Tutor Circles quality with steady R&D, add awareness modestly, and keep every partnership dated and non-overlapping against the live contract list.
+- **Next objective:** Get o482 accepted by Ines and settle Mei-Lin's October Year 3 start in writing.
 - **How they see themselves:** Steady rather than flashy. Trust is slow to earn, and I'm keeping my promises, though the numbers are thin and Tutor Circles needs to improve.
 
 ## Lessons they recorded
 
-- Check the live contract list before every offer; memory drifts.
-- Duplicate offers cost more trust than they win business.
-- When runway nears six months, trim R&D before marketing or partner commitments.
 - Correct errors plainly and quickly.
 - Awareness, not capacity, limits Tutor Circles.
 - Renewals that overlap a live contract invite confusion, so time each offer to the contract's end date.
 - Clear figures and tidy contract timing matter more than speed; mixing up a rival's numbers cost trust.
 - Check each renewal's start date against the live contract list before accepting, so offers don't overlap.
+- Check start dates against today's date and the live list before accepting; a stale offer is a bad offer.
+- Expired offers go stale fast. Check each offer ID against the live list and today's date before acting on it.
+- Before posting an offer, check whether an accepted one is already a live contract, so the terms don't overlap.
+- Confirm agreed terms in writing against the existing offer ID before reposting, so nothing overlaps a live contract.
+- Check each renewal's start date against the live contract list before reposting, so offers never overlap a running contract.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,275.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $12.6K.
 
 ## Key moments
 
@@ -49,14 +51,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **July, Year 2**: Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 - **September, Year 2**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00095`
 - **March, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00120`
+- **June, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00140`
+- **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
+- **September, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00151`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 35 | March, Year 3: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 50 | September, Year 3: accepted my partnership offer |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 23 | 15 | September, Year 2: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 23 | 25 | September, Year 3: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
 
 ## Said in public
@@ -84,3 +89,6 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | December, Year 2 | $1,678 |
 | February, Year 3 | $2,999 |
 | April, Year 3 | $3,275 |
+| June, Year 3 | $9,481 |
+| August, Year 3 | $11.4K |
+| September, Year 3 | $12.6K |

@@ -2,7 +2,7 @@
 
 **Type:** alliance. **Status:** active. **Began:** July, Year 1.
 
-Quillon Advisory and Achterberg Learning began with a 3-month partnership and then signed a 12-month partnership in April, Year 2.
+Achterberg Learning and Quillon Advisory signed a 12-month partnership in April after the earlier agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Quillon Advisory, Achterberg Learning

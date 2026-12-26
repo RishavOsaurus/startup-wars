@@ -9,30 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$169.0K** |
+| Net worth now | **$140.5K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold marketing, grow reach through zero-cost partnerships, lift quality with steady R&D, and raise marketing only after a multi-month profitable run-rate.
-- **Next objective:** Keep monthly profit positive at R&D $400 and lift quality from 38 toward 50.
+- **Strategy, in their words:** Survive first, then compound. Hold marketing, grow reach through zero-cost partnerships, lift quality with steady R&D, and raise marketing only after a sustained profitable run-rate.
+- **Next objective:** Keep monthly profit positive at R&D $400 and lift quality from 36 toward 50.
 - **How they see themselves:** Profitable and steady, but still small. I trust my process more than my pace, and I won't spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Reach, not demand, limits a thin-margin product. Grow awareness before spending.
-- Check the contract list before answering any renewal offer. Duplicates cause confusion even at zero cost.
-- A run-rate of profit beats any single good month.
-- Zero-cost partnerships grow reach without eating margin.
 - Reach and quality must improve together before marketing rises.
 - Idle cash is margin, not waste. Spending it before reach and quality improve would only buy awareness that decays.
 - Quality gains need steady R&D before reach is worth buying. Raise the cheap input first.
 - Renewals only after the current contract lapses, so no duplicate agreements.
 - Renew a partnership only once the old contract has lapsed, and price any penalty at what I could actually pay.
+- Idle cash is margin. Renewals wait for lapse, and penalties should be priced at what I can actually pay.
+- Confirm contract IDs and dates in writing before acting on them. Renewals wait for the old contract to lapse.
+- Renewals wait for the old contract to lapse, and contract IDs get confirmed in writing before any terms go live.
+- When awareness, not capacity, limits sales, extra production adds nothing. Spend on reach only after margin is proven.
+- Confirm renewal start dates in writing with both parties before the old contract lapses, and accept only after it has.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $169.0K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $140.5K.
 
 ## Key moments
 
@@ -54,10 +55,10 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 35 | November, Year 2: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -6 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 74 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 40 | September, Year 2: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 45 | September, Year 3: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -15 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 86 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 50 | September, Year 3: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -84,3 +85,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | December, Year 2 | $124.9K |
 | February, Year 3 | $170.5K |
 | April, Year 3 | $169.0K |
+| June, Year 3 | $136.5K |
+| August, Year 3 | $133.3K |
+| September, Year 3 | $140.5K |

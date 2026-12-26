@@ -1,6 +1,6 @@
 # Abena Solheim Breaks Faith With Ines Kaldor
 
-**Type:** betrayal. **Status:** active. **Began:** July, Year 2.
+**Type:** betrayal. **Status:** dormant. **Began:** July, Year 2.
 
 Abena Solheim broke a partnership contract with Ines Kaldor in July, Year 2.
 

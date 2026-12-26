@@ -9,30 +9,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$38.7K** |
+| Net worth now | **$7,513** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Kestrel through steady, non-overlapping partnerships and rising Tickwave quality. Fund the big idea once cash flow is dependable.
-- **Next objective:** Get both April renewals signed and reach Tickwave quality 45.
+- **Strategy, in their words:** Keep Kestrel profitable through clean, non-overlapping partnerships and steady Tickwave quality gains. Fund the big idea only once cash flow is dependable.
+- **Next objective:** Get Achterberg and Quillon renewals confirmed, then return Kestrel to a monthly profit.
 - **How they see themselves:** Still restless and still dreaming big, but I now respect small margins. Kestrel pays its way, and I want it to pay more.
 
 ## Lessons they recorded
 
-- Match labelled numbers to the same month for every partner, or trust erodes even when the figures are right.
-- Check active contracts for overlap before making any partnership offer.
-- Renew before expiry, not after.
-- Patient R&D is worth more than a quick cut that stalls quality.
 - Honest, steady partnerships hold up even when cash is thin.
 - Agree renewals early with a start date after the current contract ends, so the terms never overlap.
 - Agree renewals with a start date after the current contract ends, so terms never overlap.
 - Put the start date in the offer note, and only offer renewals that begin after the current contract ends.
 - Put the start date in the offer note so renewals never overlap.
+- Posting the offer ID and start date in writing removes the confusion that stalls a renewal.
+- Settle renewal start dates in writing before the offer is posted, so both sides agree the timeline before anything binds.
+- Check any offer against my full contract list, even when the other side says it was agreed.
+- Settle renewal dates in writing before posting, and check every offer against my full contract list, even when the other side says it's agreed.
+- Post offer IDs and start dates in writing, and check every offer against the full contract list before posting.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $38.7K.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $7,513.
 
 ## Key moments
 
@@ -49,15 +50,19 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **September, Year 2**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00097`
 - **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
+- **June, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00140`
+- **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
+- **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
+- **September, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00151`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 89 | 0 | 35 | April, Year 3: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 35 | November, Year 2: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 57 | 0 | 20 | October, Year 2: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 59 | 26 | 10 | April, Year 3: rejected my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 35 | April, Year 3: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 45 | September, Year 3: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 91 | 0 | 25 | September, Year 3: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 99 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
 ## Said in public
 
@@ -88,3 +93,6 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | December, Year 2 | $17.5K |
 | February, Year 3 | $39.9K |
 | April, Year 3 | $38.7K |
+| June, Year 3 | $12.4K |
+| August, Year 3 | $6,463 |
+| September, Year 3 | $7,513 |
