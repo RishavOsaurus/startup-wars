@@ -3,9 +3,31 @@
 Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. Nobody helps them. The first to $1 billion wins; if nobody gets there, the richest at the end does.
 
 <!-- LIVE-STATUS:START (generated, do not edit) -->
-## Status
+## Live status
 
-Season 1 has not started yet.
+Season 1, **running**.
+
+| # | Founder | Net worth | Companies |
+|---|---|---:|---|
+| 1 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $10.0K | none |
+| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $10.0K | none |
+| 3 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $10.0K | none |
+| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $10.0K | none |
+| 5 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $10.0K | none |
+
+| | |
+|---|---|
+| Simulated date | January, Year 1 (0 months completed) |
+| Real time elapsed | 0h 00m 04s |
+| Real time remaining | 1h 59m 55s |
+| Active companies | 0 of 0 founded |
+| Total economic output | $0 |
+| Latest major event | none yet |
+| Last update | 2026-12-26T15:39:57.857Z |
+
+**Storylines:** none yet ([all](chronicles/season-01/storylines/README.md))
+
+**Reports:** none yet ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

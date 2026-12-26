@@ -1,1 +1,3 @@
-Filled automatically during the season.
+# Major events
+
+_Nothing major yet._
