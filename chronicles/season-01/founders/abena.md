@@ -9,45 +9,49 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$4,108** |
+| Net worth now | **$2,615** |
 | Peak | $10.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Build a trusted, fairly priced education brand through honest word of mouth and satisfied families. Keep runway above six months, protect quality, and reinvest profits before expanding.
-- **Next objective:** Keep monthly loss under $100 while growing paying families from 8 toward 12 per month.
-- **How they see themselves:** Principled, warm, persistent. Cares how customers and staff are treated, keeps promises, slow to forgive a broken one.
+- **Strategy, in their words:** Improve Tutor Circles' quality with R&D, keep partnerships honest, hold runway above six months, and reinvest profits to grow paying families toward 12.
+- **Next objective:** Grow paying families from 8 to 12 while staying at or above break-even.
+- **How they see themselves:** I'm steady, not flashy. Trust is slow to earn and I'm keeping my promises, even though the numbers are thin.
 
 ## Lessons they recorded
 
-- Demand is strong in a hot market, but awareness is tiny. Fixed costs burn cash faster than early sales replace it.
-- Each aware buyer costs about $47 to reach, and awareness fades every month, so trust and quality have to do more of the work than ads.
-- With awareness this low, marketing spend returns little, so I should protect cash and let the partnership and honest descriptions do the early work.
-- Marketing at this awareness level buys few buyers, so cutting spend to protect cash costs little while honest word of mouth does the work.
-- Losses are small, but low awareness means marketing is a weak lever. Quality and partnerships are doing most of the work.
+- Marketing is a weak lever at low awareness; spend on quality and partnerships first.
+- Honest figures and kept promises earn referrals that ad spend can't buy.
+- Keep runway above six months, even when profit is only a few dollars.
+- A zero-penalty partnership still needs the same care as a paid one.
+- Slow growth is survivable; a broken promise is not easily repaired.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2,508.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2,615.
 
 ## Key moments
 
 - **January, Year 1**: Abena Solheim founded Plainwork Learning in Education with $6,000, planning to sell Tutor Circles at $50. `EVT-00001`
 - **March, Year 1**: Plainwork Learning and Achterberg Learning signed a 6-month partnership. `EVT-00011`
 - **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
+- **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
+- **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
+- **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
+- **September, Year 1**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00042`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 0 | 0 | 0 |  |
+| [Ines Kaldor](ines.md) | 8 | 0 | 5 | September, Year 1: we agreed a partnership deal |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 33 | 5 | 5 | March, Year 1: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 29 | 0 | 15 | June, Year 1: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 94 | 0 | 25 | September, Year 1: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 55 | 0 | 20 | July, Year 1: we agreed a partnership deal |
 
 ## Said in public
 
-_Nothing yet._
+> “This year taught me that trust compounds slowly, and cheap growth comes from honest partnerships, not ad spend. We're small and profitable. Expect us to keep improving Tutor Circles and refer only where a family truly fits.” (January, Year 2)
 
 ## Net worth
 
@@ -60,3 +64,9 @@ _Nothing yet._
 | April, Year 1 | $4,983 |
 | May, Year 1 | $4,539 |
 | June, Year 1 | $4,108 |
+| July, Year 1 | $3,701 |
+| August, Year 1 | $3,319 |
+| September, Year 1 | $2,968 |
+| October, Year 1 | $2,585 |
+| November, Year 1 | $2,600 |
+| December, Year 1 | $2,615 |

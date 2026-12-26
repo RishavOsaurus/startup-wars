@@ -1,8 +1,8 @@
-# Quillon Advisory Links Plainwork in Second Short Deal
+# Quillon Advisory and Plainwork Learning Sign Repeat Deals
 
 **Type:** alliance. **Status:** active. **Began:** March, Year 1.
 
-Quillon Advisory and Plainwork Learning signed a 3-month partnership in March, tying Rafa Quillon to Abena Solheim.
+Quillon Advisory and Plainwork Learning signed both a three-month and a six-month partnership, and Rafa Quillon's agreement with Abena Solheim ran its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Quillon Advisory, Plainwork Learning
@@ -15,11 +15,12 @@ Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015
 
 - **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
 - **June, Year 1**: The partnership agreement between Rafa Quillon and Abena Solheim ran its full term. `EVT-00028`
+- **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
 
 ## Money
 
-- Rafa Quillon: $6,509 when it began, $5,703 at the latest development.
-- Abena Solheim: $6,301 when it began, $4,108 at the latest development.
+- Rafa Quillon: $6,509 when it began, $12.8K at the latest development.
+- Abena Solheim: $6,301 when it began, $3,701 at the latest development.
 
 ## Public statements at the time
 

@@ -9,26 +9,25 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$5,703** |
-| Peak | $10.0K |
+| Net worth now | **$48.0K** |
+| Peak | $48.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Quillon lean and profitable. Use cheap partnerships for awareness, spend only what reach justifies, and hold personal cash for a proven deal.
-- **Next objective:** Keep burn under $600 a month and reach 5 paying clients.
-- **How they see themselves:** Quick, charming, adaptable. Loves a deal, reads people well, loyal until a better option appears.
+- **Strategy, in their words:** Keep partnerships renewed, hold marketing near $60, grow Deal Desk toward five clients a month, and save cash for a proven deal.
+- **Next objective:** Get Dorian's offer o116 accepted and grow Deal Desk to 5 paying clients a month.
+- **How they see themselves:** Still quick and charming, but I've been too patient. Steady profit is safe, and it won't catch Dorian. I'm ready to move faster.
 
 ## Lessons they recorded
 
-- Demand is limited by awareness, not capacity: 4 of 368,500 buyers know us. Spending $800 a month for one sale burns cash fast.
-- Marketing at $400 bought only about 2 buyers a month, so spending has to be matched to what it actually returns.
-- Demand is capped by awareness, not capacity. Marketing returns are thin at this scale, so spend only what the reach numbers justify.
-- Marketing at $200 bought little. Spend only what reach numbers justify and lean on partnerships.
-- Marketing at $120 still returns under one buyer a month. Partnerships are the cheaper source of awareness at this scale.
+- Partnerships return more awareness per dollar than paid marketing at this scale.
+- Check referral numbers and pending offers before trusting or duplicating them.
+- Name both company IDs explicitly in every offer.
+- Steady profit from a small base is safe but slow; I need growth.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $3,103.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $48.0K.
 
 ## Key moments
 
@@ -38,19 +37,23 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **May, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00021`
 - **June, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00025`
 - **June, Year 1**: Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
+- **July, Year 1**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-00031`
+- **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
+- **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
+- **November, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00050`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 8 | 0 | 5 | June, Year 1: we agreed a partnership deal |
-| [Dorian Stroud](dorian.md) | 61 | 0 | 25 | June, Year 1: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 1 | 0 | 0 |  |
-| [Abena Solheim](abena.md) | 41 | 0 | 15 | June, Year 1: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 14 | 0 | 15 | December, Year 1: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 55 | December, Year 1: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 17 | 0 | 15 | October, Year 1: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 70 | 0 | 20 | July, Year 1: accepted my partnership offer |
 
 ## Said in public
 
-_Nothing yet._
+> “This year taught me that partnerships beat paid ads when everyone keeps their word, and that's how we stayed profitable. Next year, expect me to move faster. Deal Desk is heading for five clients a month, and I'll be watching for the next deal worth grabbing. Dorian's ahead for now, but not for long.” (January, Year 2)
 
 ## Net worth
 
@@ -63,3 +66,9 @@ _Nothing yet._
 | April, Year 1 | $5,709 |
 | May, Year 1 | $5,476 |
 | June, Year 1 | $5,703 |
+| July, Year 1 | $12.8K |
+| August, Year 1 | $20.3K |
+| September, Year 1 | $25.2K |
+| October, Year 1 | $34.9K |
+| November, Year 1 | $42.6K |
+| December, Year 1 | $48.0K |

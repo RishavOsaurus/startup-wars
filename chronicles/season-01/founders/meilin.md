@@ -9,44 +9,49 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$4,911** |
+| Net worth now | **$7,647** |
 | Peak | $10.7K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Preserve cash. Grow awareness only where each buyer reached pays back after churn, then scale marketing and capacity in steps.
-- **Next objective:** Measure Study Circles sales per marketing dollar over three months, then decide whether to raise the budget.
-- **How they see themselves:** Analytical, patient, reserved. Reads the numbers twice, changes course when evidence demands it, rarely reveals the plan.
+- **Strategy, in their words:** Hold $500 marketing until December proves profitable, then step up in small increments. Keep zero-cost partnerships running and put no personal cash at risk.
+- **Next objective:** Confirm December stays profitable at $500 marketing before any increase.
+- **How they see themselves:** Patient and still cautious. The business is profitable but small, and I am not yet convinced reach can scale without eating margin.
 
 ## Lessons they recorded
 
-- Check one-off costs before treating last month's loss as a monthly burn rate.
-- A one-off campaign inflated last month's loss. Separate one-time spend from monthly burn before judging the business.
-- Last month's loss was inflated by a one-off campaign. Judge the business on monthly run-rate, not one month's total.
-- Payback on awareness spend must net out monthly forgetting. A cost that looks recoverable in five months may not be once churn is counted.
+- Churn erodes awareness, so judge marketing on several months of run-rate.
+- Small awareness budgets ramp slowly; expect slow growth.
+- Zero-cost partnerships deliver reach without tying up cash.
+- Thin margins call for small steps, not jumps.
+- Check each claim against the numbers before using it to justify spending.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $3,211.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $7,647.
 
 ## Key moments
 
 - **February, Year 1**: Mei-Lin Achterberg founded Achterberg Learning in Education with $7,000, planning to sell Study Circles at $50. `EVT-00006`
 - **March, Year 1**: Plainwork Learning and Achterberg Learning signed a 6-month partnership. `EVT-00011`
 - **May, Year 1**: Achterberg Learning and Kestrel Analog signed a 6-month partnership. `EVT-00019`
+- **July, Year 1**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-00031`
+- **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
+- **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
+- **November, Year 1**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00051`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 27 | 0 | 5 | May, Year 1: accepted my partnership offer |
-| [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Rafa Quillon](rafa.md) | -1 | 0 | 0 |  |
-| [Abena Solheim](abena.md) | 44 | 2 | 5 | March, Year 1: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 61 | 0 | 20 | November, Year 1: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -2 | 0 | 0 |  |
+| [Rafa Quillon](rafa.md) | 16 | 0 | 15 | October, Year 1: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 25 | September, Year 1: partnership agreement completed as promised |
 
 ## Said in public
 
-_Nothing yet._
+> “This year taught me that a profitable month is not yet a strategy. Study Circles makes money, but few people in its market know it exists. Next year I will grow marketing in small steps. Rivals should expect patience rather than fireworks.” (January, Year 2)
 
 ## Net worth
 
@@ -59,3 +64,9 @@ _Nothing yet._
 | April, Year 1 | $5,961 |
 | May, Year 1 | $5,404 |
 | June, Year 1 | $4,911 |
+| July, Year 1 | $4,494 |
+| August, Year 1 | $4,162 |
+| September, Year 1 | $3,893 |
+| October, Year 1 | $4,133 |
+| November, Year 1 | $5,020 |
+| December, Year 1 | $7,647 |
