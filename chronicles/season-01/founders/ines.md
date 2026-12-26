@@ -12,6 +12,16 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Net worth now | **$162.98M** |
 | Peak | $162.98M |
 
+## The journey
+
+Ines Kaldor started with $10.0K and founded Kestrel Analog in January, Year 1 with $9,000, planning to sell Tickwave at $40 (EVT-00004). Partnerships with Achterberg Learning, Quillon Advisory and Stroud Ledger Works followed (EVT-00019, EVT-00026, EVT-00041). Kaldor's net worth first passed $100.0K in November, Year 7, reaching $159.0K (EVT-00356).
+
+Tickwave's turn came in November, Year 7, when it unexpectedly went viral and about 20,000 new buyers learned of it (EVT-00351). Glowing reviews then put it before about 60,000 more in November, Year 8 (EVT-00408). Monthly revenue passed $100.0K in May, Year 8 (EVT-00386), net worth passed $1.00M in January, Year 8 (EVT-00368) and $10.00M in July, Year 8 (EVT-00395). Kestrel paid dividends of $150.0K, $100.0K and $200.0K (EVT-00414, EVT-00416, EVT-00443), and in December, Year 8, created Ambient Timekeeping Networks (EVT-00415).
+
+Setbacks included contract breaks with Abena Solheim, with $100 penalties in March and July, Year 4 (EVT-00173, EVT-00190, EVT-00191), and further breaks in April and May, Year 8 (EVT-00378, EVT-00382). Dorian Stroud broke a partnership with Kaldor in April, Year 9 (EVT-00444). Monthly revenue passed $1.00M in May, Year 9 (EVT-00451), and net worth passed $100.00M, reaching $115.23M, in July, Year 9 (EVT-00462).
+
+Kaldor finished second with $162.98M, behind Stroud's $1.10B, after a low of $2,957 and a final-year gain to $25.65M. In a January, Year 8 statement, Kaldor wrote "Expect clean contracts, clean margins, and then a bet I'll look foolish making." Label: confirmed (facts); this account contains no analysis or predictions.
+
 ## Where they stand
 
 - **Strategy, in their words:** Close the large Tickwave demand gap by adding operators and capacity in step, funded by Kestrel profits. Hold the cash floor, then fund Ambient Timekeeping from dividends.

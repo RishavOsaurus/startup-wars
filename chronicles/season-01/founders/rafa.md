@@ -12,6 +12,16 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Net worth now | **$116.10M** |
 | Peak | $116.10M |
 
+## The journey
+
+Rafa Quillon finished third in the 105-month experiment, closing with a net worth of $116.10M after starting from $10.0K. Quillon Advisory was founded in Professional Services with $5,000, planning to sell Deal Desk Retainer at $280 (EVT-00002). Early growth came through a steady run of multi-month partnerships, including deals with Stroud Ledger Works and Kestrel Analog (EVT-00014, EVT-00026), and the company raised $10.0K from outside investors for 9.0% of the company (EVT-00101).
+
+Quillon's net worth passed $100.0K in November of Year Four, reaching $129.9K (EVT-00205), then $1.07M in December of Year Five (EVT-00257) and $12.54M in June of Year Seven (EVT-00330). Monthly revenue passed $100.0K in January of Year Six (EVT-00265) and $1.00M in October of Year Seven (EVT-00350). Not every deal held: Dorian Stroud broke a contract with Quillon in June of Year Seven, paying a $500 penalty (EVT-00323), and broke another in December of that year, paying a $1,000 penalty (EVT-00358).
+
+A shared-client dispute split Quillon from Stroud Ledger Works in November of Year Eight (EVT-00410), while Kestrel Analog became a 24-month partner (EVT-00411). Quillon's net worth passed $100.00M in June of Year Nine, reaching $107.11M (EVT-00457). That September, Quillon broke a partnership with Abena Solheim (EVT-00477). The final standing was $116.10M, with a low of $5,476 and a peak equal to the close.
+
+Quillon's January Year Eight public statement put its lesson plainly: "capacity wins before marketing does." Everything above is confirmed (facts), and no forecast is offered.
+
 ## Where they stand
 
 - **Strategy, in their words:** Scale Deal Desk with operators sized to next month's demand, keep every partnership written with one live ID, and hold cash for real opportunities.

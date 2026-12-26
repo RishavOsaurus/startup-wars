@@ -1,0 +1,9319 @@
+[
+ {
+  "id": "EVT-00001",
+  "month": 0,
+  "day": 0,
+  "type": "company_founded",
+  "importance": 2,
+  "text": "Abena Solheim founded Plainwork Learning in Education with $6,000, planning to sell Tutor Circles at $50.",
+  "founders": [
+   "abena"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "data": {
+   "market": "education",
+   "capital": 6000,
+   "price": 50
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00002",
+  "month": 0,
+  "day": 0,
+  "type": "company_founded",
+  "importance": 2,
+  "text": "Rafa Quillon founded Quillon Advisory in Professional Services with $5,000, planning to sell Deal Desk Retainer at $280.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "market": "services",
+   "capital": 5000,
+   "price": 280
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00003",
+  "month": 0,
+  "day": 0,
+  "type": "company_founded",
+  "importance": 2,
+  "text": "Dorian Stroud founded Stroud Ledger Works in Professional Services with $7,000, planning to sell Ledger Rescue at $300.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "market": "services",
+   "capital": 7000,
+   "price": 300
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00004",
+  "month": 0,
+  "day": 0,
+  "type": "company_founded",
+  "importance": 2,
+  "text": "Ines Kaldor founded Kestrel Analog in Technology with $9,000, planning to sell Tickwave at $40.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "market": "technology",
+   "capital": 9000,
+   "price": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00005",
+  "month": 1,
+  "day": 30,
+  "type": "loan",
+  "importance": 1,
+  "text": "Stroud Ledger Works borrowed $3,000 from the bank at 12.5%.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 3000,
+   "rate": 0.12453653217011997
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00006",
+  "month": 1,
+  "day": 30,
+  "type": "company_founded",
+  "importance": 2,
+  "text": "Mei-Lin Achterberg founded Achterberg Learning in Education with $7,000, planning to sell Study Circles at $50.",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [
+   "c10"
+  ],
+  "data": {
+   "market": "education",
+   "capital": 7000,
+   "price": 50
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00007",
+  "month": 1,
+  "day": 30,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Kestrel Analog ran a $1,000 campaign for Tickwave: “Tickwave: the little gadget that keeps time for you”.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "spend": 1000,
+   "slogan": "Tickwave: the little gadget that keeps time for you"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00008",
+  "month": 2,
+  "day": 60,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Achterberg Learning ran a $600 campaign for Study Circles: “Study smarter, not longer”.",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [
+   "c10"
+  ],
+  "data": {
+   "spend": 600,
+   "slogan": "Study smarter, not longer."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00009",
+  "month": 2,
+  "day": 60,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 6 months, penalty $0.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o13",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00010",
+  "month": 2,
+  "day": 60,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $600 campaign for Ledger Rescue: “Your books, rescued”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 600,
+   "slogan": "Your books, rescued."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00011",
+  "month": 2,
+  "day": 60,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Achterberg Learning signed a 6-month partnership.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k15",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00012",
+  "month": 2,
+  "day": 60,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 3 months, penalty $200.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o19",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00013",
+  "month": 2,
+  "day": 60,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 3 months, penalty $200.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o22",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00014",
+  "month": 2,
+  "day": 60,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 3-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k24",
+   "months": 3,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00015",
+  "month": 2,
+  "day": 60,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 3-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k25",
+   "months": 3,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00016",
+  "month": 2,
+  "day": 60,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Food surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "food",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00017",
+  "month": 3,
+  "day": 90,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $600 campaign for Ledger Rescue: “Books in order. Tax bill sorted”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 600,
+   "slogan": "Books in order. Tax bill sorted."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00018",
+  "month": 3,
+  "day": 90,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 6 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "offer": "o38",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00019",
+  "month": 4,
+  "day": 120,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Kestrel Analog signed a 6-month partnership.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k45",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00020",
+  "month": 4,
+  "day": 120,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 6 months, penalty $200.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o48",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00021",
+  "month": 4,
+  "day": 120,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 6-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k55",
+   "months": 6,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00022",
+  "month": 5,
+  "day": 150,
+  "type": "loan",
+  "importance": 1,
+  "text": "Stroud Ledger Works borrowed $1,500 from the bank at 14.3%.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 1500,
+   "rate": 0.1434389140271493
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00023",
+  "month": 5,
+  "day": 150,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 6 months, penalty $200.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o67",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00024",
+  "month": 5,
+  "day": 150,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Rafa Quillon to partner Kestrel Analog with Quillon Advisory for 6 months, penalty $0.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c7"
+  ],
+  "data": {
+   "offer": "o70",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00025",
+  "month": 5,
+  "day": 150,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 6-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k78",
+   "months": 6,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00026",
+  "month": 5,
+  "day": 150,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Quillon Advisory signed a 6-month partnership.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k81",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00027",
+  "month": 5,
+  "day": 180,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k24"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00028",
+  "month": 5,
+  "day": 180,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k25"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00029",
+  "month": 6,
+  "day": 180,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 6 months, penalty $200.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o86",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00030",
+  "month": 6,
+  "day": 180,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 3 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o87",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00031",
+  "month": 6,
+  "day": 180,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Achterberg Learning signed a 3-month partnership.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k88",
+   "months": 3,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00032",
+  "month": 6,
+  "day": 180,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 6-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k89",
+   "months": 6,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00033",
+  "month": 7,
+  "day": 210,
+  "type": "announcement",
+  "importance": 1,
+  "text": "Ines Kaldor said publicly: “Tickwave by Kestrel Analog: a technology tool built to be trusted. Tell a friend who needs it.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g93"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00034",
+  "month": 8,
+  "day": 240,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Abena Solheim to partner Achterberg Learning with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "offer": "o95",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00035",
+  "month": 8,
+  "day": 240,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $100.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o96",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00036",
+  "month": 8,
+  "day": 240,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 6 months, penalty $200.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o99",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00037",
+  "month": 8,
+  "day": 240,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k100",
+   "months": 12,
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00038",
+  "month": 8,
+  "day": 240,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k101",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00039",
+  "month": 8,
+  "day": 240,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Dorian Stroud to partner Kestrel Analog with Stroud Ledger Works for 6 months, penalty $0.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "offer": "o102",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00040",
+  "month": 8,
+  "day": 240,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 6 months, penalty $0.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o106",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00041",
+  "month": 8,
+  "day": 240,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Stroud Ledger Works signed a 6-month partnership.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k108",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00042",
+  "month": 8,
+  "day": 240,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Plainwork Learning signed a 6-month partnership.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k110",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00043",
+  "month": 8,
+  "day": 240,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 6-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k111",
+   "months": 6,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00044",
+  "month": 8,
+  "day": 240,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Real Estate slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "realestate",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00045",
+  "month": 8,
+  "day": 270,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k15"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00046",
+  "month": 9,
+  "day": 300,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k88"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00047",
+  "month": 10,
+  "day": 300,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 6 months, penalty $200.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o116",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00048",
+  "month": 10,
+  "day": 300,
+  "type": "loan",
+  "importance": 1,
+  "text": "Stroud Ledger Works borrowed $5,000 from the bank at 10.6%.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 5000,
+   "rate": 0.10615126306952608
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00049",
+  "month": 10,
+  "day": 300,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "offer": "o118",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00050",
+  "month": 10,
+  "day": 300,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 6-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k119",
+   "months": 6,
+   "penalty": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00051",
+  "month": 10,
+  "day": 300,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k120",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00052",
+  "month": 10,
+  "day": 330,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k45"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00053",
+  "month": 10,
+  "day": 330,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k55"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00054",
+  "month": 10,
+  "day": 330,
+  "type": "revenue_milestone",
+  "importance": 1,
+  "text": "Stroud Ledger Works passed $10.0K in monthly revenue.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "revenue": 10768,
+   "mark": 10000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00055",
+  "month": 10,
+  "day": 330,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Dorian Stroud's net worth passed $100.0K, reaching $172.2K.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 172186,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00056",
+  "month": 11,
+  "day": 330,
+  "type": "loan",
+  "importance": 1,
+  "text": "Stroud Ledger Works borrowed $10.0K from the bank at 10.6%.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 10000,
+   "rate": 0.10558222587424743
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00057",
+  "month": 11,
+  "day": 330,
+  "type": "announcement",
+  "importance": 1,
+  "text": "Ines Kaldor said publicly: “Kestrel Analog is small, profitable, and building Tickwave toward quality 60. We aren't chasing attention. We're building a product people keep.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g130"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00058",
+  "month": 11,
+  "day": 360,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k78"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00059",
+  "month": 11,
+  "day": 360,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k81"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00060",
+  "month": 12,
+  "day": 360,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that a bold idea still needs paying customers. Tickwave is small, but it turns a profit and its quality is climbing. Expect me to keep swinging for a breakthrough, just with a steadier balance sheet. Watch Dorian; he is the one to beat.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g138"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00061",
+  "month": 12,
+  "day": 360,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me awareness beats everything. Nobody buys what they've never heard of, so I bought reach and kept cash ahead of it. Expect me to tighten spending once margins justify it, then go shopping for weaker competitors. Watch the room; I am.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g139"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00062",
+  "month": 12,
+  "day": 360,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a profitable month is not yet a strategy. Study Circles makes money, but few people in its market know it exists. Next year I will grow marketing in small steps. Rivals should expect patience rather than fireworks.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g140"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00063",
+  "month": 12,
+  "day": 360,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that partnerships beat paid ads when everyone keeps their word, and that's how we stayed profitable. Next year, expect me to move faster. Deal Desk is heading for five clients a month, and I'll be watching for the next deal worth grabbing. Dorian's ahead for now, but not for long.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g141"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00064",
+  "month": 12,
+  "day": 360,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that trust compounds slowly, and cheap growth comes from honest partnerships, not ad spend. We're small and profitable. Expect us to keep improving Tutor Circles and refer only where a family truly fits.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g142"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00065",
+  "month": 12,
+  "day": 360,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o143",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00066",
+  "month": 12,
+  "day": 360,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 12 months, penalty $300.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o147",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00067",
+  "month": 12,
+  "day": 360,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k150",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00068",
+  "month": 12,
+  "day": 360,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k152",
+   "months": 12,
+   "penalty": 300
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00069",
+  "month": 12,
+  "day": 390,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k89"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00070",
+  "month": 13,
+  "day": 390,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Quillon Advisory ran a $300 campaign for Deal Desk Retainer: “Close the deal, not the gap”.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "spend": 300,
+   "slogan": "Close the deal, not the gap."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00071",
+  "month": 14,
+  "day": 420,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Dorian Stroud to partner Kestrel Analog with Stroud Ledger Works for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "offer": "o169",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00072",
+  "month": 14,
+  "day": 420,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o170",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00073",
+  "month": 14,
+  "day": 420,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Rafa Quillon to partner Plainwork Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "offer": "o171",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00074",
+  "month": 14,
+  "day": 420,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Ines Kaldor to partner Plainwork Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "offer": "o173",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00075",
+  "month": 14,
+  "day": 420,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Abena Solheim's partnership offer.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o170"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00076",
+  "month": 14,
+  "day": 420,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "contract": "k178",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00077",
+  "month": 14,
+  "day": 420,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k179",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00078",
+  "month": 14,
+  "day": 420,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k181",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00079",
+  "month": 14,
+  "day": 450,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k108"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00080",
+  "month": 14,
+  "day": 450,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Abena Solheim ran its full term.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k110"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00081",
+  "month": 14,
+  "day": 450,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k111"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00082",
+  "month": 15,
+  "day": 450,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Rafa Quillon to partner Achterberg Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "offer": "o199",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00083",
+  "month": 15,
+  "day": 450,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Quillon Advisory ran a $400 campaign for Deal Desk Retainer: “Close professional deals without the guesswork”.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "spend": 400,
+   "slogan": "Close professional deals without the guesswork."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00084",
+  "month": 15,
+  "day": 450,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k207",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00085",
+  "month": 16,
+  "day": 480,
+  "type": "economy",
+  "importance": 3,
+  "text": "The economy moved from expansion into boom.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "expansion",
+   "to": "boom"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00086",
+  "month": 16,
+  "day": 510,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k119"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00087",
+  "month": 17,
+  "day": 510,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k101",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00088",
+  "month": 17,
+  "day": 510,
+  "type": "loan",
+  "importance": 1,
+  "text": "Quillon Advisory borrowed $3,000 from the bank at 10.9%.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "amount": 3000,
+   "rate": 0.10869614451334593
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00089",
+  "month": 17,
+  "day": 510,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 12 months, penalty $300.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o236",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00090",
+  "month": 17,
+  "day": 510,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k247",
+   "months": 12,
+   "penalty": 300
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00091",
+  "month": 18,
+  "day": 540,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Abena Solheim broke a partnership contract with Ines Kaldor.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k150",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00092",
+  "month": 19,
+  "day": 570,
+  "type": "loan",
+  "importance": 1,
+  "text": "Quillon Advisory borrowed $2,000 from the bank at 12.0%.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "amount": 2000,
+   "rate": 0.12017200177650571
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00093",
+  "month": 19,
+  "day": 600,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 105457,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00094",
+  "month": 20,
+  "day": 600,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o289",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00095",
+  "month": 20,
+  "day": 600,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k295",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00096",
+  "month": 20,
+  "day": 600,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "offer": "o300",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00097",
+  "month": 20,
+  "day": 600,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k306",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00098",
+  "month": 20,
+  "day": 630,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k100"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00099",
+  "month": 21,
+  "day": 630,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Rafa Quillon to partner Kestrel Analog with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c7"
+  ],
+  "data": {
+   "offer": "o314",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00100",
+  "month": 21,
+  "day": 630,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k320",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00101",
+  "month": 22,
+  "day": 660,
+  "type": "investment",
+  "importance": 2,
+  "text": "Quillon Advisory raised $10.0K from outside investors for 9.0% of the company.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "amount": 10000,
+   "pct": 9,
+   "source": "fund"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00102",
+  "month": 22,
+  "day": 690,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k120"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00103",
+  "month": 23,
+  "day": 690,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Quillon Advisory ran a $1,500 campaign for Deal Desk Retainer: “Close deals without the guesswork: Deal Desk Retainer”.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "spend": 1500,
+   "slogan": "Close deals without the guesswork: Deal Desk Retainer"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00104",
+  "month": 24,
+  "day": 720,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that a bold idea counts for nothing if my own books can't be trusted. Kestrel is small, honest and profitable. Expect me to fund the big idea once the cash flow holds, and expect me to look foolish first to get there.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g344"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00105",
+  "month": 24,
+  "day": 720,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that reach is the lever and quality caps everything. Rivals should expect Ledger Rescue to get better and reach more buyers, and I'll be buying in markets I know. I'm not waiting for permission.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g345"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00106",
+  "month": 24,
+  "day": 720,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a profitable month is not a strategy; reach is. Expect slow, deliberate moves from me. I'll raise spending only after profit holds across months, and I'll keep partnerships clean and documented.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g346"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00107",
+  "month": 24,
+  "day": 720,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that being underestimated only helps if I act on it. I waited too long and let cheap reach sit idle. Clear contracts are cheap insurance. Expect me to raise money in May and spend it quickly. Dorian's lead is real, but I intend to close the gap.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g347"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00108",
+  "month": 24,
+  "day": 720,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that a clean contract is worth more than a fast one. I sent a duplicate offer and had to apologise, and I'm still rebuilding Ines's trust after July. Net worth is down to $1,678, so I'm not claiming progress yet. Expect slow, careful growth: more awareness, better quality, and no promises I can't keep.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g348"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00109",
+  "month": 24,
+  "day": 720,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Technology surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "technology",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00110",
+  "month": 24,
+  "day": 750,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k152"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00111",
+  "month": 24,
+  "day": 750,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Dorian Stroud's net worth passed $1.00M, reaching $1.05M.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 1051903,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00112",
+  "month": 25,
+  "day": 750,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Energy slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "energy",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00113",
+  "month": 26,
+  "day": 780,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Plainwork Learning ran a $200 campaign for Tutor Circles: “Tutoring that fits your week”.",
+  "founders": [
+   "abena"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "data": {
+   "spend": 200,
+   "slogan": "Tutoring that fits your week"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00114",
+  "month": 26,
+  "day": 780,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o377",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00115",
+  "month": 26,
+  "day": 780,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o380",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00116",
+  "month": 26,
+  "day": 780,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o385",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00117",
+  "month": 26,
+  "day": 780,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $500.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o388",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00118",
+  "month": 26,
+  "day": 780,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k390",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00119",
+  "month": 26,
+  "day": 780,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o388"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00120",
+  "month": 26,
+  "day": 780,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k392",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00121",
+  "month": 26,
+  "day": 780,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k393",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00122",
+  "month": 26,
+  "day": 810,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Rafa Quillon ran its full term.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "contract": "k178"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00123",
+  "month": 26,
+  "day": 810,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Ines Kaldor ran its full term.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k179"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00124",
+  "month": 26,
+  "day": 810,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k181"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00125",
+  "month": 27,
+  "day": 810,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Dorian Stroud to partner Kestrel Analog with Stroud Ledger Works for 12 months, penalty $500.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "offer": "o404",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00126",
+  "month": 27,
+  "day": 810,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Rafa Quillon to partner Achterberg Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "offer": "o405",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00127",
+  "month": 27,
+  "day": 810,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 12 months, penalty $100.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o407",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00128",
+  "month": 27,
+  "day": 810,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Dorian Stroud to partner Achterberg Learning with Stroud Ledger Works for 6 months, penalty $300.",
+  "founders": [
+   "meilin",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c10"
+  ],
+  "data": {
+   "offer": "o409",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00129",
+  "month": 27,
+  "day": 810,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Mei-Lin Achterberg to partner Stroud Ledger Works with Achterberg Learning for 6 months, penalty $1,500.",
+  "founders": [
+   "dorian",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c5"
+  ],
+  "data": {
+   "offer": "o410",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00130",
+  "month": 27,
+  "day": 810,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Abena Solheim rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o407"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00131",
+  "month": 27,
+  "day": 810,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k415",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00132",
+  "month": 27,
+  "day": 810,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "meilin",
+   "dorian"
+  ],
+  "companies": [
+   "c10",
+   "c5"
+  ],
+  "data": {
+   "offer": "o410"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00133",
+  "month": 27,
+  "day": 810,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k416",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00134",
+  "month": 27,
+  "day": 810,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Dorian Stroud rejected Mei-Lin Achterberg's partnership offer.",
+  "founders": [
+   "dorian",
+   "meilin"
+  ],
+  "companies": [
+   "c5",
+   "c10"
+  ],
+  "data": {
+   "offer": "o409"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00135",
+  "month": 27,
+  "day": 810,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Entertainment slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "entertainment",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00136",
+  "month": 27,
+  "day": 840,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k207"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00137",
+  "month": 27,
+  "day": 840,
+  "type": "revenue_milestone",
+  "importance": 1,
+  "text": "Quillon Advisory passed $10.0K in monthly revenue.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "revenue": 10280,
+   "mark": 10000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00138",
+  "month": 28,
+  "day": 840,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from boom into slowdown.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "boom",
+   "to": "slowdown"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00139",
+  "month": 29,
+  "day": 870,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Ines Kaldor to partner Plainwork Learning with Kestrel Analog for 12 months, penalty $100.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "offer": "o453",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00140",
+  "month": 29,
+  "day": 870,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k469",
+   "months": 12,
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00141",
+  "month": 29,
+  "day": 900,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k247"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00142",
+  "month": 30,
+  "day": 900,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Ines Kaldor to partner Plainwork Learning with Kestrel Analog for 12 months, penalty $100.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "offer": "o482",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00143",
+  "month": 30,
+  "day": 900,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Energy slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "energy",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00144",
+  "month": 31,
+  "day": 930,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k487",
+   "months": 12,
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00145",
+  "month": 31,
+  "day": 930,
+  "type": "investment",
+  "importance": 2,
+  "text": "Quillon Advisory raised $8,000 from outside investors for 12.0% of the company.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "amount": 8000,
+   "pct": 12,
+   "source": "fund"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00146",
+  "month": 31,
+  "day": 930,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o502",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00147",
+  "month": 31,
+  "day": 930,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Rafa Quillon to partner Kestrel Analog with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c7"
+  ],
+  "data": {
+   "offer": "o503",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00148",
+  "month": 32,
+  "day": 960,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Ines Kaldor to partner Plainwork Learning with Kestrel Analog for 12 months, penalty $100.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "offer": "o504",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00149",
+  "month": 32,
+  "day": 960,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k505",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00150",
+  "month": 32,
+  "day": 960,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o511",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00151",
+  "month": 32,
+  "day": 960,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k515",
+   "months": 12,
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00152",
+  "month": 32,
+  "day": 990,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k295"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00153",
+  "month": 32,
+  "day": 990,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k306"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00154",
+  "month": 33,
+  "day": 990,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k535",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00155",
+  "month": 33,
+  "day": 990,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k539",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00156",
+  "month": 33,
+  "day": 990,
+  "type": "economy",
+  "importance": 3,
+  "text": "The economy moved from slowdown into recession.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "slowdown",
+   "to": "recession"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00157",
+  "month": 33,
+  "day": 1020,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k320"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00158",
+  "month": 35,
+  "day": 1050,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o569",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00159",
+  "month": 35,
+  "day": 1050,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o572",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00160",
+  "month": 35,
+  "day": 1050,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k576",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00161",
+  "month": 35,
+  "day": 1050,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k583",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00162",
+  "month": 36,
+  "day": 1080,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g594"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00163",
+  "month": 36,
+  "day": 1080,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g595"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00164",
+  "month": 36,
+  "day": 1080,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a renewal is only real once the old contract has lapsed and both sides have confirmed the ID in writing. Rivals should not expect sudden leaps from me. Expect steady quality gains, careful reach growth, and spending only once margin proves itself.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g596"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00165",
+  "month": 36,
+  "day": 1080,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g597"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00166",
+  "month": 36,
+  "day": 1080,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g598"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00167",
+  "month": 36,
+  "day": 1080,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $2,000 campaign for Ledger Rescue: “Ledger Rescue: your books, back in order”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 2000,
+   "slogan": "Ledger Rescue: your books, back in order."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00168",
+  "month": 37,
+  "day": 1110,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $3,000 campaign for Ledger Rescue: “Ledger Rescue: the professional-services fix that pays for itself”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 3000,
+   "slogan": "Ledger Rescue: the professional-services fix that pays for itself."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00169",
+  "month": 37,
+  "day": 1110,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $500.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o622",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00170",
+  "month": 37,
+  "day": 1110,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k627",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00171",
+  "month": 38,
+  "day": 1140,
+  "type": "investment",
+  "importance": 2,
+  "text": "Quillon Advisory raised $10.0K from outside investors for 15.0% of the company.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "amount": 10000,
+   "pct": 15,
+   "source": "fund"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00172",
+  "month": 38,
+  "day": 1140,
+  "type": "share_sale",
+  "importance": 2,
+  "text": "Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $123.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 123
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00173",
+  "month": 38,
+  "day": 1140,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k469",
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00174",
+  "month": 38,
+  "day": 1140,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $500.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o652",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00175",
+  "month": 38,
+  "day": 1140,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o654",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00176",
+  "month": 38,
+  "day": 1140,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k656",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00177",
+  "month": 38,
+  "day": 1140,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k658",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00178",
+  "month": 38,
+  "day": 1170,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k390"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00179",
+  "month": 38,
+  "day": 1170,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k392"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00180",
+  "month": 38,
+  "day": 1170,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k393"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00181",
+  "month": 39,
+  "day": 1170,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Quillon Advisory ran a $2,000 campaign for Deal Desk Retainer: “Clean contracts, clear retainers”.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "spend": 2000,
+   "slogan": "Clean contracts, clear retainers."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00182",
+  "month": 39,
+  "day": 1200,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k415"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00183",
+  "month": 39,
+  "day": 1200,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k416"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00184",
+  "month": 40,
+  "day": 1200,
+  "type": "share_sale",
+  "importance": 2,
+  "text": "Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $94.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 94
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00185",
+  "month": 40,
+  "day": 1200,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Technology surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "technology",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00186",
+  "month": 41,
+  "day": 1230,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Abena Solheim to partner Achterberg Learning with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "offer": "o708",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00187",
+  "month": 41,
+  "day": 1230,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k712",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00188",
+  "month": 42,
+  "day": 1260,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "contract": "k539",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00189",
+  "month": 42,
+  "day": 1260,
+  "type": "share_sale",
+  "importance": 2,
+  "text": "Ines Kaldor sold 2.0% of Kestrel Analog to outside investors for $373.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 373
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00190",
+  "month": 42,
+  "day": 1260,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k487",
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00191",
+  "month": 42,
+  "day": 1260,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k515",
+   "penalty": 100
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00192",
+  "month": 42,
+  "day": 1260,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from recession into expansion.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "recession",
+   "to": "expansion"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00193",
+  "month": 43,
+  "day": 1320,
+  "type": "revenue_milestone",
+  "importance": 2,
+  "text": "Stroud Ledger Works passed $100.0K in monthly revenue.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "revenue": 105357,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00194",
+  "month": 44,
+  "day": 1320,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o749",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00195",
+  "month": 44,
+  "day": 1320,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o749"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00196",
+  "month": 44,
+  "day": 1320,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Rafa Quillon to partner Kestrel Analog with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c7"
+  ],
+  "data": {
+   "offer": "o760",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00197",
+  "month": 44,
+  "day": 1320,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "rafa",
+   "ines"
+  ],
+  "companies": [
+   "c3",
+   "c7"
+  ],
+  "data": {
+   "offer": "o760"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00198",
+  "month": 44,
+  "day": 1350,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "contract": "k505"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00199",
+  "month": 45,
+  "day": 1350,
+  "type": "share_sale",
+  "importance": 2,
+  "text": "Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $210.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 210
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00200",
+  "month": 45,
+  "day": 1380,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k535"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00201",
+  "month": 46,
+  "day": 1380,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "offer": "o788",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00202",
+  "month": 46,
+  "day": 1380,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k799",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00203",
+  "month": 46,
+  "day": 1380,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $500.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o802",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00204",
+  "month": 46,
+  "day": 1380,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Manufacturing surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "manufacturing",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00205",
+  "month": 46,
+  "day": 1410,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Rafa Quillon's net worth passed $100.0K, reaching $129.9K.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 129863,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00206",
+  "month": 47,
+  "day": 1410,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o802"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00207",
+  "month": 47,
+  "day": 1410,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Rafa Quillon to partner Plainwork Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "offer": "o811",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00208",
+  "month": 47,
+  "day": 1410,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "contract": "k822",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00209",
+  "month": 47,
+  "day": 1410,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Transportation surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "transportation",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00210",
+  "month": 47,
+  "day": 1410,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Real Estate slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "realestate",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00211",
+  "month": 47,
+  "day": 1440,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k576"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00212",
+  "month": 47,
+  "day": 1440,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k583"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00213",
+  "month": 48,
+  "day": 1440,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that big ideas need dependable cash underneath them, and that trust is lost in small paperwork. Rivals should expect me to stop promising fees I can't pay and to raise the cash first. The moonshot is still coming, funded from profit rather than hope.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g844"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00214",
+  "month": 48,
+  "day": 1440,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that capacity wins fights before marketing does. Every dollar of reach needs headroom behind it. Expect me to keep Ledger Rescue ahead of demand and hunt for a second product. Mei-Lin should expect nothing from me but a long memory.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g845"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00215",
+  "month": 48,
+  "day": 1440,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that records beat assurances. Two near-duplicate contracts were avoided only by checking my list, not trusting words. Expect steady reach-building, no cash-heavy deals, and no spending increases until profit and reach both prove out. Discipline compounds slowly, but it compounds.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g846"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00216",
+  "month": 48,
+  "day": 1440,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that being underestimated is a head start, but only if you deliver on written promises. Quillon's profits are real now. Dorian's ahead, sure. Expect me to move faster, hire sooner, and stop waiting on perfect terms. Watch quality hit 50 by March.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g847"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00217",
+  "month": 48,
+  "day": 1440,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that a falling number can still mean a year of keeping promises. My net worth is down to $4,074, and I won't hide it. Expect slow, checked growth from me: written terms, no settlements without engine records, and Tutor Circles grown from profit, not hype.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g848"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00218",
+  "month": 49,
+  "day": 1500,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k627"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00219",
+  "month": 50,
+  "day": 1500,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Dorian Stroud to partner Kestrel Analog with Stroud Ledger Works for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "offer": "o878",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00220",
+  "month": 50,
+  "day": 1500,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k887",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00221",
+  "month": 50,
+  "day": 1530,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k656"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00222",
+  "month": 50,
+  "day": 1530,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k658"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00223",
+  "month": 51,
+  "day": 1530,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Dorian Stroud to partner Quillon Advisory with Stroud Ledger Works for 12 months, penalty $500.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "offer": "o907",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00224",
+  "month": 51,
+  "day": 1530,
+  "type": "product_launch",
+  "importance": 2,
+  "text": "Stroud Ledger Works announced Tallyframe, a Technology product priced at $40.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "market": "technology",
+   "price": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00225",
+  "month": 51,
+  "day": 1530,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k920",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00226",
+  "month": 51,
+  "day": 1530,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from expansion into slowdown.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "expansion",
+   "to": "slowdown"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00227",
+  "month": 52,
+  "day": 1560,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Rafa Quillon to partner Achterberg Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "offer": "o926",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00228",
+  "month": 52,
+  "day": 1560,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $10.0K campaign for Tallyframe: “Tallyframe: the ledger that closes itself”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 10000,
+   "slogan": "Tallyframe: the ledger that closes itself."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00229",
+  "month": 52,
+  "day": 1560,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Mei-Lin Achterberg's partnership offer.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "offer": "o926"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00230",
+  "month": 52,
+  "day": 1560,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Transportation slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "transportation",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00231",
+  "month": 53,
+  "day": 1590,
+  "type": "product_launch",
+  "importance": 2,
+  "text": "Stroud Ledger Works announced Forge Ledger, a Manufacturing product priced at $200.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "market": "manufacturing",
+   "price": 200
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00232",
+  "month": 53,
+  "day": 1590,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o953",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00233",
+  "month": 53,
+  "day": 1590,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o953"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00234",
+  "month": 53,
+  "day": 1620,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k712"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00235",
+  "month": 54,
+  "day": 1620,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $12.0K campaign for Forge Ledger: “Forge Ledger: built for the shop floor”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 12000,
+   "slogan": "Forge Ledger: built for the shop floor."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00236",
+  "month": 55,
+  "day": 1650,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o986",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00237",
+  "month": 55,
+  "day": 1650,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $6,000 campaign for Forge Ledger: “Forge Ledger: Manufacturing books, finally in order”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 6000,
+   "slogan": "Forge Ledger: Manufacturing books, finally in order."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00238",
+  "month": 55,
+  "day": 1650,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o986"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00239",
+  "month": 56,
+  "day": 1680,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $6,000 campaign for Forge Ledger: “Forge Ledger: Built to Run the Floor”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 6000,
+   "slogan": "Forge Ledger: Built to Run the Floor"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00240",
+  "month": 56,
+  "day": 1680,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1006",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00241",
+  "month": 56,
+  "day": 1680,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1010",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00242",
+  "month": 56,
+  "day": 1680,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1019",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00243",
+  "month": 56,
+  "day": 1680,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1023",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00244",
+  "month": 57,
+  "day": 1710,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1027",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00245",
+  "month": 57,
+  "day": 1710,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1028",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00246",
+  "month": 57,
+  "day": 1710,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $15.0K campaign for Forge Ledger: “Forge Ledger: production books that close themselves”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 15000,
+   "slogan": "Forge Ledger: production books that close themselves."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00247",
+  "month": 57,
+  "day": 1710,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Dorian Stroud to partner Kestrel Analog with Stroud Ledger Works for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1032",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00248",
+  "month": 57,
+  "day": 1710,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k1039",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00249",
+  "month": 58,
+  "day": 1740,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $10.0K campaign for Forge Ledger: “Forge Ledger: Built to Ship”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 10000,
+   "slogan": "Forge Ledger: Built to Ship"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00250",
+  "month": 58,
+  "day": 1770,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k799"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00251",
+  "month": 59,
+  "day": 1770,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $12.0K campaign for Forge Ledger: “Forge Ledger: Ship the Build, Not the Backlog”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 12000,
+   "slogan": "Forge Ledger: Ship the Build, Not the Backlog"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00252",
+  "month": 59,
+  "day": 1770,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Abena Solheim to partner Achterberg Learning with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "offer": "o1070",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00253",
+  "month": 59,
+  "day": 1770,
+  "type": "offer_made",
+  "importance": 2,
+  "text": "Dorian Stroud offered Rafa Quillon to buy Quillon Advisory for $420.0K.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1075",
+   "kind": "acquire"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00254",
+  "month": 59,
+  "day": 1770,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1084",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00255",
+  "month": 59,
+  "day": 1770,
+  "type": "offer_rejected",
+  "importance": 2,
+  "text": "Rafa Quillon rejected Dorian Stroud's acquire offer.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1075"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00256",
+  "month": 59,
+  "day": 1800,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Abena Solheim and Rafa Quillon ran its full term.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "contract": "k822"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00257",
+  "month": 59,
+  "day": 1800,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Rafa Quillon's net worth passed $1.00M, reaching $1.07M.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 1073814,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00258",
+  "month": 60,
+  "day": 1800,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1092"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00259",
+  "month": 60,
+  "day": 1800,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1093"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00260",
+  "month": 60,
+  "day": 1800,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1094"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00261",
+  "month": 60,
+  "day": 1800,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1095"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00262",
+  "month": 60,
+  "day": 1800,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1096"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00263",
+  "month": 60,
+  "day": 1800,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $15.0K campaign for Forge Ledger: “Your factory floor, finally on the books”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 15000,
+   "slogan": "Your factory floor, finally on the books."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00264",
+  "month": 60,
+  "day": 1800,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from slowdown into expansion.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "slowdown",
+   "to": "expansion"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00265",
+  "month": 60,
+  "day": 1830,
+  "type": "revenue_milestone",
+  "importance": 2,
+  "text": "Quillon Advisory passed $100.0K in monthly revenue.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "revenue": 104086,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00266",
+  "month": 60,
+  "day": 1830,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Dorian Stroud's net worth passed $10.00M, reaching $10.62M.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 10622460,
+   "mark": 10000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00267",
+  "month": 61,
+  "day": 1830,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $25.0K campaign for Forge Ledger: “Forge Ledger: the factory floor's books, finally in order”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 25000,
+   "slogan": "Forge Ledger: the factory floor's books, finally in order."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00268",
+  "month": 61,
+  "day": 1830,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $500.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1116",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00269",
+  "month": 61,
+  "day": 1830,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1119",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00270",
+  "month": 62,
+  "day": 1860,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $15.0K campaign for Forge Ledger: “Forge Ledger: Built for the shop floor”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 15000,
+   "slogan": "Forge Ledger: Built for the shop floor"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00271",
+  "month": 62,
+  "day": 1890,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k887"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00272",
+  "month": 63,
+  "day": 1890,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $8,000 campaign for Forge Ledger: “Forge Ledger: manufacturing books that close themselves”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 8000,
+   "slogan": "Forge Ledger: manufacturing books that close themselves."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00273",
+  "month": 63,
+  "day": 1920,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "contract": "k920"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00274",
+  "month": 64,
+  "day": 1920,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Quillon Advisory ran a $10.0K campaign for Deal Desk Retainer: “Deal Desk: close the deal, keep the fee”.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "spend": 10000,
+   "slogan": "Deal Desk: close the deal, keep the fee."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00275",
+  "month": 64,
+  "day": 1920,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $20.0K campaign for Forge Ledger: “Forge Ledger: Built for the shop floor”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 20000,
+   "slogan": "Forge Ledger: Built for the shop floor."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00276",
+  "month": 65,
+  "day": 1950,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1158",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00277",
+  "month": 65,
+  "day": 1950,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "offer": "o1167",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00278",
+  "month": 65,
+  "day": 1950,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1171",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00279",
+  "month": 65,
+  "day": 1950,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1174",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00280",
+  "month": 67,
+  "day": 2010,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1197",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00281",
+  "month": 67,
+  "day": 2010,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Rafa Quillon to partner Achterberg Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "offer": "o1198",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00282",
+  "month": 67,
+  "day": 2010,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1200",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00283",
+  "month": 68,
+  "day": 2040,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1197"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00284",
+  "month": 68,
+  "day": 2070,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1010"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00285",
+  "month": 69,
+  "day": 2070,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1233",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00286",
+  "month": 69,
+  "day": 2070,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1237",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00287",
+  "month": 69,
+  "day": 2100,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1027"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00288",
+  "month": 69,
+  "day": 2100,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1028"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00289",
+  "month": 69,
+  "day": 2100,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "contract": "k1039"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00290",
+  "month": 70,
+  "day": 2100,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Transportation slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "transportation",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00291",
+  "month": 70,
+  "day": 2130,
+  "type": "revenue_milestone",
+  "importance": 3,
+  "text": "Stroud Ledger Works passed $1.00M in monthly revenue.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "revenue": 1092375,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00292",
+  "month": 71,
+  "day": 2130,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 6 months, penalty $0.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1264",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00293",
+  "month": 71,
+  "day": 2130,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Plainwork Learning signed a 6-month partnership.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1274",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00294",
+  "month": 71,
+  "day": 2130,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Food slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "food",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00295",
+  "month": 71,
+  "day": 2160,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1084"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00296",
+  "month": 72,
+  "day": 2160,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1281"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00297",
+  "month": 72,
+  "day": 2160,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that capacity without staff is just expensive furniture. Expect me to keep buying equipment that pays back fast, staffing it harder, and pushing Rescue's quality up. Market share is a weapon, and I'm sharpening it.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1282"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00298",
+  "month": 72,
+  "day": 2160,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a $1,800 marketing test can lose money fast, and that loose paperwork costs more than it looks. My reach is still tiny and Dorian is far ahead. Expect no big moves until profit holds, then small tested steps, every deal confirmed in writing.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1283"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00299",
+  "month": 72,
+  "day": 2160,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me a deal isn't real until it's in writing, and the cheapest growth is the kind you don't have to explain. Expect me to keep my partners close, staff ahead of demand, and make Dorian's lead a lot shorter. Every inefficiency is still an invitation.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1284"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00300",
+  "month": 72,
+  "day": 2160,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that reach bought before quality burns cash, and that an unverified contract is not a contract. Rivals should expect me to grow slowly, confirm every deal in writing, and keep every promise. I'm in no hurry, but I'm not going away.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1285"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00301",
+  "month": 72,
+  "day": 2160,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o1287",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00302",
+  "month": 72,
+  "day": 2160,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 20 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00303",
+  "month": 72,
+  "day": 2160,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1293",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00304",
+  "month": 72,
+  "day": 2160,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1295",
+   "months": 12,
+   "penalty": 1000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00305",
+  "month": 72,
+  "day": 2160,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Abena Solheim's partnership offer.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "offer": "o1287"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00306",
+  "month": 72,
+  "day": 2160,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $500.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1297",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00307",
+  "month": 73,
+  "day": 2190,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1307",
+   "months": 12,
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00308",
+  "month": 73,
+  "day": 2220,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1119"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00309",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1314",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00310",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1319",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00311",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1321",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00312",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Abena Solheim rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1314"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00313",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Ines Kaldor rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1321"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00314",
+  "month": 74,
+  "day": 2220,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1319"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00315",
+  "month": 74,
+  "day": 2220,
+  "type": "breakthrough",
+  "importance": 2,
+  "text": "Researchers at Stroud Ledger Works achieved a technical breakthrough.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "breakthroughs": 1
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00316",
+  "month": 75,
+  "day": 2250,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 40 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00317",
+  "month": 75,
+  "day": 2250,
+  "type": "breakthrough",
+  "importance": 2,
+  "text": "Researchers at Stroud Ledger Works achieved a technical breakthrough.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "breakthroughs": 2
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00318",
+  "month": 76,
+  "day": 2280,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 50 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 50
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00319",
+  "month": 76,
+  "day": 2280,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1375",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00320",
+  "month": 76,
+  "day": 2280,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1381",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00321",
+  "month": 77,
+  "day": 2310,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1390",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00322",
+  "month": 77,
+  "day": 2310,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 60 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 60
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00323",
+  "month": 77,
+  "day": 2310,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1307",
+   "penalty": 500
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00324",
+  "month": 77,
+  "day": 2310,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1404",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00325",
+  "month": 77,
+  "day": 2310,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Abena Solheim to partner Kestrel Analog with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1406",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00326",
+  "month": 77,
+  "day": 2310,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1416",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00327",
+  "month": 77,
+  "day": 2340,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1171"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00328",
+  "month": 77,
+  "day": 2340,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1174"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00329",
+  "month": 77,
+  "day": 2340,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Abena Solheim ran its full term.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1274"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00330",
+  "month": 77,
+  "day": 2340,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Rafa Quillon's net worth passed $10.00M, reaching $12.54M.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 12540733,
+   "mark": 10000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00331",
+  "month": 78,
+  "day": 2340,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $700.0K into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 700000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00332",
+  "month": 78,
+  "day": 2340,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 30 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00333",
+  "month": 78,
+  "day": 2340,
+  "type": "dividend",
+  "importance": 2,
+  "text": "Stroud Ledger Works paid a $150.0K dividend.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 150000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00334",
+  "month": 78,
+  "day": 2370,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Dorian Stroud's net worth passed $100.00M, reaching $128.77M.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 128774945,
+   "mark": 100000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00335",
+  "month": 79,
+  "day": 2370,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 40 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00336",
+  "month": 79,
+  "day": 2400,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1200"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00337",
+  "month": 80,
+  "day": 2400,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 20 senior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00338",
+  "month": 80,
+  "day": 2400,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1471",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00339",
+  "month": 80,
+  "day": 2400,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1473",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00340",
+  "month": 80,
+  "day": 2400,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $300.0K into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 300000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00341",
+  "month": 80,
+  "day": 2400,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1478",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00342",
+  "month": 80,
+  "day": 2400,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1486",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00343",
+  "month": 80,
+  "day": 2400,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Retail slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "retail",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00344",
+  "month": 81,
+  "day": 2430,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 40 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00345",
+  "month": 81,
+  "day": 2430,
+  "type": "dividend",
+  "importance": 2,
+  "text": "Stroud Ledger Works paid a $800.0K dividend.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "amount": 800000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00346",
+  "month": 81,
+  "day": 2430,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1502",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00347",
+  "month": 81,
+  "day": 2430,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Entertainment surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "entertainment",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00348",
+  "month": 81,
+  "day": 2430,
+  "type": "breakthrough",
+  "importance": 2,
+  "text": "Researchers at Stroud Ledger Works achieved a technical breakthrough.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "breakthroughs": 3
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00349",
+  "month": 81,
+  "day": 2460,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1237"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00350",
+  "month": 81,
+  "day": 2460,
+  "type": "revenue_milestone",
+  "importance": 3,
+  "text": "Quillon Advisory passed $1.00M in monthly revenue.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "revenue": 1047060,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00351",
+  "month": 82,
+  "day": 2460,
+  "type": "anomaly",
+  "importance": 3,
+  "text": "Tickwave by Kestrel Analog unexpectedly went viral after a research breakthrough, just as interest in Technology surged. About 20,000 new buyers now know it.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "market": "technology"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00352",
+  "month": 82,
+  "day": 2460,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1509",
+   "months": 12,
+   "penalty": 1000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00353",
+  "month": 82,
+  "day": 2460,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $640.0K into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 640000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00354",
+  "month": 82,
+  "day": 2460,
+  "type": "campaign",
+  "importance": 1,
+  "text": "Stroud Ledger Works ran a $150.0K campaign for Forge Ledger: “Forge Ledger: ship more, lose less”.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 150000,
+   "slogan": "Forge Ledger: ship more, lose less."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00355",
+  "month": 82,
+  "day": 2460,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from expansion into slowdown.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "expansion",
+   "to": "slowdown"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00356",
+  "month": 82,
+  "day": 2490,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Ines Kaldor's net worth passed $100.0K, reaching $159.0K.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 158980,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00357",
+  "month": 83,
+  "day": 2490,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 20 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00358",
+  "month": 83,
+  "day": 2490,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1509",
+   "penalty": 1000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00359",
+  "month": 83,
+  "day": 2520,
+  "type": "revenue_milestone",
+  "importance": 1,
+  "text": "Kestrel Analog passed $10.0K in monthly revenue.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "revenue": 21263,
+   "mark": 10000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00360",
+  "month": 84,
+  "day": 2520,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1538"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00361",
+  "month": 84,
+  "day": 2520,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me that margin comes from staffing and capacity, not from grabbing it in the room. Rivals should expect more Forge and Tallyframe volume, fewer loose claims, and a company that stops leaning on Rescue. I'm still hungry, and the room is still in sight.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1539"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00362",
+  "month": 84,
+  "day": 2520,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a business can look busy and still be shrinking. I'm keeping fixed costs under margin and growing only once that holds. Expect small, steady moves from me, and no promises I can't check.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1540"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00363",
+  "month": 84,
+  "day": 2520,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1541"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00364",
+  "month": 84,
+  "day": 2520,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that a small, verified contract beats a large, vague promise. Demand is my limit, not capacity, so I'm building partners and reputation before spending on ads. Rivals should expect slow, clean growth from Plainwork, and I will keep every promise I make.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1542"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00365",
+  "month": 84,
+  "day": 2520,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $640.0K into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 640000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00366",
+  "month": 84,
+  "day": 2520,
+  "type": "founder_payment",
+  "importance": 1,
+  "text": "Dorian Stroud paid Rafa Quillon $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "amount": 1000,
+   "memo": "k1509 early-termination penalty, settled in full"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00367",
+  "month": 84,
+  "day": 2550,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1295"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00368",
+  "month": 84,
+  "day": 2550,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Ines Kaldor's net worth passed $1.00M, reaching $1.72M.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 1716177,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00369",
+  "month": 85,
+  "day": 2550,
+  "type": "price_change",
+  "importance": 1,
+  "text": "Kestrel Analog raised the price of Tickwave from $40 to $43.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "market": "technology",
+   "from": 40,
+   "to": 43
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00370",
+  "month": 85,
+  "day": 2550,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Entertainment slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "entertainment",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00371",
+  "month": 86,
+  "day": 2580,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Abena Solheim to partner Achterberg Learning with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "offer": "o1590",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00372",
+  "month": 86,
+  "day": 2580,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Ines Kaldor to partner Plainwork Learning with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "offer": "o1591",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00373",
+  "month": 86,
+  "day": 2580,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1598",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00374",
+  "month": 86,
+  "day": 2580,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1606",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00375",
+  "month": 86,
+  "day": 2580,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1607",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00376",
+  "month": 87,
+  "day": 2610,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 120 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 120
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00377",
+  "month": 87,
+  "day": 2610,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Ines Kaldor rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1598"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00378",
+  "month": 87,
+  "day": 2610,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Ines Kaldor broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1607",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00379",
+  "month": 88,
+  "day": 2640,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 80 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 80
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00380",
+  "month": 88,
+  "day": 2640,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $1.00M into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00381",
+  "month": 88,
+  "day": 2640,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $500.0K into new capacity for Tallyframe.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 500000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00382",
+  "month": 88,
+  "day": 2640,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Ines Kaldor broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1416",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00383",
+  "month": 88,
+  "day": 2640,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from slowdown into expansion.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "slowdown",
+   "to": "expansion"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00384",
+  "month": 88,
+  "day": 2640,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Food slumped, moving demand about -20%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "food",
+   "factor": 0.8
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00385",
+  "month": 88,
+  "day": 2670,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1381"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00386",
+  "month": 88,
+  "day": 2670,
+  "type": "revenue_milestone",
+  "importance": 2,
+  "text": "Kestrel Analog passed $100.0K in monthly revenue.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "revenue": 122526,
+   "mark": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00387",
+  "month": 89,
+  "day": 2670,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 120 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 120
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00388",
+  "month": 89,
+  "day": 2670,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1681",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00389",
+  "month": 89,
+  "day": 2670,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1685",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00390",
+  "month": 89,
+  "day": 2670,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1686",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00391",
+  "month": 89,
+  "day": 2670,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Abena Solheim offered Rafa Quillon to partner Plainwork Learning with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "abena",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "offer": "o1689",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00392",
+  "month": 89,
+  "day": 2670,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1681"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00393",
+  "month": 89,
+  "day": 2670,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1700",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00394",
+  "month": 89,
+  "day": 2700,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1404"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00395",
+  "month": 90,
+  "day": 2730,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Ines Kaldor's net worth passed $10.00M, reaching $11.95M.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 11952193,
+   "mark": 10000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00396",
+  "month": 91,
+  "day": 2730,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Abena Solheim's partnership offer.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "offer": "o1689"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00397",
+  "month": 91,
+  "day": 2730,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1685"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00398",
+  "month": 91,
+  "day": 2730,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1740",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00399",
+  "month": 91,
+  "day": 2730,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 20 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00400",
+  "month": 91,
+  "day": 2730,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1751",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00401",
+  "month": 92,
+  "day": 2760,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 40 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00402",
+  "month": 92,
+  "day": 2760,
+  "type": "economy",
+  "importance": 2,
+  "text": "The economy moved from expansion into slowdown.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "from": "expansion",
+   "to": "slowdown"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00403",
+  "month": 92,
+  "day": 2760,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Finance surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "finance",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00404",
+  "month": 92,
+  "day": 2790,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1478"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00405",
+  "month": 92,
+  "day": 2790,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1486"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00406",
+  "month": 93,
+  "day": 2790,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 40 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00407",
+  "month": 93,
+  "day": 2790,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 6 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1802",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00408",
+  "month": 94,
+  "day": 2820,
+  "type": "anomaly",
+  "importance": 3,
+  "text": "Glowing reviews put Tickwave by Kestrel Analog in front of about 60,000 new buyers.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "market": "technology"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00409",
+  "month": 94,
+  "day": 2820,
+  "type": "anomaly",
+  "importance": 2,
+  "text": "A service outage at Stroud Ledger Works dented its reputation and product quality.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {},
+  "private": false
+ },
+ {
+  "id": "EVT-00410",
+  "month": 94,
+  "day": 2820,
+  "type": "anomaly",
+  "importance": 3,
+  "text": "A dispute over shared clients split Stroud Ledger Works and Quillon Advisory, and any partnership between them ended.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {},
+  "private": false
+ },
+ {
+  "id": "EVT-00411",
+  "month": 94,
+  "day": 2820,
+  "type": "partnership",
+  "importance": 3,
+  "text": "Kestrel Analog and Quillon Advisory became partners for 24 months.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "data": {
+   "months": 24
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00412",
+  "month": 94,
+  "day": 2820,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Achterberg Learning signed a 6-month partnership.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1809",
+   "months": 6,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00413",
+  "month": 94,
+  "day": 2820,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 30 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00414",
+  "month": 94,
+  "day": 2820,
+  "type": "dividend",
+  "importance": 2,
+  "text": "Kestrel Analog paid a $150.0K dividend.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 150000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00415",
+  "month": 95,
+  "day": 2850,
+  "type": "category_invented",
+  "importance": 3,
+  "text": "Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "market": "m1831",
+   "parent": "technology",
+   "description": "Low-power mesh timing for household and small-business devices, built on Kestrel's breakthrough."
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00416",
+  "month": 95,
+  "day": 2850,
+  "type": "dividend",
+  "importance": 2,
+  "text": "Kestrel Analog paid a $100.0K dividend.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 100000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00417",
+  "month": 95,
+  "day": 2850,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 20 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00418",
+  "month": 95,
+  "day": 2850,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1842",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00419",
+  "month": 95,
+  "day": 2850,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "data": {
+   "contract": "k1847",
+   "months": 12,
+   "penalty": 1000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00420",
+  "month": 95,
+  "day": 2850,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1850",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00421",
+  "month": 96,
+  "day": 2880,
+  "type": "interview",
+  "importance": 1,
+  "text": "Ines Kaldor told Startup Wars Daily: “This year taught me that a big idea needs a boring foundation. I was careless with dates and numbers, and that cost me trust. Expect me to keep building Tickwave steadily and verifying every contract. Then, once Kestrel's cash is ready, I'll swing at something nobody has named yet. Dorian is still ahead, so I'm not sleeping.”",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1855"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00422",
+  "month": 96,
+  "day": 2880,
+  "type": "interview",
+  "importance": 1,
+  "text": "Dorian Stroud told Startup Wars Daily: “This year taught me demand is worthless until you can serve it. Rescue pays the bills, but staffing holds us back. Expect us to fill every seat we can and keep scaling Forge and Tallyframe. Expect my margins to tighten and my contracts to get cleaner.”",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1856"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00423",
+  "month": 96,
+  "day": 2880,
+  "type": "interview",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg told Startup Wars Daily: “This year taught me that a thin margin is still a margin, and that a contract without a matching ID is not a contract. Rivals should expect me to grow only after profitable months, slowly and on written terms. I'm not chasing Dorian's numbers. I'm chasing a streak.”",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1857"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00424",
+  "month": 96,
+  "day": 2880,
+  "type": "interview",
+  "importance": 1,
+  "text": "Rafa Quillon told Startup Wars Daily: “This year taught me that being underestimated is a head start if your paperwork is clean. Expect more deal-desk partnerships, tighter contracts, and me still coming for Dorian.”",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1858"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00425",
+  "month": 96,
+  "day": 2880,
+  "type": "interview",
+  "importance": 1,
+  "text": "Abena Solheim told Startup Wars Daily: “This year taught me that clean records are necessary but not sufficient. I will keep verifying every ID before I act. Rivals should expect slow, well-documented growth, and a product that has to sell more to justify it.”",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "data": {
+   "message": "g1859"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00426",
+  "month": 96,
+  "day": 2880,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1864",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00427",
+  "month": 96,
+  "day": 2880,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1868",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00428",
+  "month": 96,
+  "day": 2880,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1869",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00429",
+  "month": 96,
+  "day": 2880,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Technology surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "technology",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00430",
+  "month": 97,
+  "day": 2910,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 30 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00431",
+  "month": 98,
+  "day": 2940,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 45 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 45
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00432",
+  "month": 98,
+  "day": 2940,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Mei-Lin Achterberg offered Abena Solheim to partner Achterberg Learning with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "data": {
+   "offer": "o1888",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00433",
+  "month": 98,
+  "day": 2940,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "data": {
+   "offer": "o1892",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00434",
+  "month": 98,
+  "day": 2940,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $0.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1895",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00435",
+  "month": 98,
+  "day": 2940,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1896",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00436",
+  "month": 98,
+  "day": 2940,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1905",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00437",
+  "month": 98,
+  "day": 2940,
+  "type": "demand_shock",
+  "importance": 2,
+  "text": "Consumer interest in Technology surged, moving demand about +25%.",
+  "founders": [],
+  "companies": [],
+  "data": {
+   "market": "technology",
+   "factor": 1.25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00438",
+  "month": 98,
+  "day": 2970,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1606"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00439",
+  "month": 99,
+  "day": 2970,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1913",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00440",
+  "month": 99,
+  "day": 2970,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 25 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00441",
+  "month": 99,
+  "day": 2970,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 20 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00442",
+  "month": 99,
+  "day": 2970,
+  "type": "price_change",
+  "importance": 1,
+  "text": "Quillon Advisory raised the price of Deal Desk Retainer from $280 to $290.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "market": "services",
+   "from": 280,
+   "to": 290
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00443",
+  "month": 99,
+  "day": 2970,
+  "type": "dividend",
+  "importance": 2,
+  "text": "Kestrel Analog paid a $200.0K dividend.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "amount": 200000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00444",
+  "month": 99,
+  "day": 2970,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Dorian Stroud broke a partnership contract with Ines Kaldor.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "data": {
+   "contract": "k1700",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00445",
+  "month": 99,
+  "day": 2970,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1922",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00446",
+  "month": 99,
+  "day": 2970,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o1922"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00447",
+  "month": 100,
+  "day": 3000,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 20 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00448",
+  "month": 100,
+  "day": 3000,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 50 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 50
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00449",
+  "month": 100,
+  "day": 3000,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 150 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 150
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00450",
+  "month": 100,
+  "day": 3030,
+  "type": "contract_completed",
+  "importance": 1,
+  "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+  "founders": [
+   "ines",
+   "meilin"
+  ],
+  "companies": [
+   "c7",
+   "c10"
+  ],
+  "data": {
+   "contract": "k1809"
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00451",
+  "month": 100,
+  "day": 3030,
+  "type": "revenue_milestone",
+  "importance": 3,
+  "text": "Kestrel Analog passed $1.00M in monthly revenue.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "revenue": 1244044,
+   "mark": 1000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00452",
+  "month": 101,
+  "day": 3030,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 184 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 184
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00453",
+  "month": 101,
+  "day": 3030,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 25 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00454",
+  "month": 101,
+  "day": 3030,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 30 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00455",
+  "month": 101,
+  "day": 3030,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 184 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 184
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00456",
+  "month": 101,
+  "day": 3060,
+  "type": "revenue_milestone",
+  "importance": 3,
+  "text": "Stroud Ledger Works passed $10.00M in monthly revenue.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "revenue": 11300961,
+   "mark": 10000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00457",
+  "month": 101,
+  "day": 3060,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Rafa Quillon's net worth passed $100.00M, reaching $107.11M.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 107114164,
+   "mark": 100000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00458",
+  "month": 102,
+  "day": 3060,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $2.00M into new capacity for Tallyframe.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 2000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00459",
+  "month": 102,
+  "day": 3060,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 20 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 20
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00460",
+  "month": 102,
+  "day": 3060,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 40 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 40
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00461",
+  "month": 102,
+  "day": 3060,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 184 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 184
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00462",
+  "month": 102,
+  "day": 3090,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Ines Kaldor's net worth passed $100.00M, reaching $115.23M.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 115230722,
+   "mark": 100000000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00463",
+  "month": 103,
+  "day": 3090,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 250 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 250
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00464",
+  "month": 103,
+  "day": 3090,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 30 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00465",
+  "month": 103,
+  "day": 3090,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 25 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 25
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00466",
+  "month": 103,
+  "day": 3090,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 50 senior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 50
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00467",
+  "month": 103,
+  "day": 3090,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Rafa Quillon offered Abena Solheim to partner Quillon Advisory with Plainwork Learning for 12 months, penalty $0.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c3"
+  ],
+  "data": {
+   "offer": "o1987",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00468",
+  "month": 103,
+  "day": 3090,
+  "type": "partnership",
+  "importance": 2,
+  "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1990",
+   "months": 12,
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00469",
+  "month": 104,
+  "day": 3120,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Quillon Advisory hired 35 junior operations staff.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "data": {
+   "count": 35
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00470",
+  "month": 104,
+  "day": 3120,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $7.70M into new capacity for Forge Ledger.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 7700000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00471",
+  "month": 104,
+  "day": 3120,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Kestrel Analog hired 30 junior operations staff.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "data": {
+   "count": 30
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00472",
+  "month": 104,
+  "day": 3120,
+  "type": "expansion",
+  "importance": 2,
+  "text": "Stroud Ledger Works put $580.0K into new capacity for Ledger Rescue.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "spend": 580000
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00473",
+  "month": 104,
+  "day": 3120,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 250 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 250
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00474",
+  "month": 104,
+  "day": 3120,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 250 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 250
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00475",
+  "month": 104,
+  "day": 3120,
+  "type": "hiring",
+  "importance": 1,
+  "text": "Stroud Ledger Works hired 250 junior operations staff.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "data": {
+   "count": 250
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00476",
+  "month": 104,
+  "day": 3120,
+  "type": "offer_made",
+  "importance": 1,
+  "text": "Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o2001",
+   "kind": "partnership"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00477",
+  "month": 104,
+  "day": 3120,
+  "type": "contract_broken",
+  "importance": 3,
+  "text": "Rafa Quillon broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "data": {
+   "contract": "k1990",
+   "penalty": 0
+  },
+  "private": false
+ },
+ {
+  "id": "EVT-00478",
+  "month": 104,
+  "day": 3120,
+  "type": "offer_rejected",
+  "importance": 1,
+  "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "data": {
+   "offer": "o2001"
+  },
+  "private": true
+ },
+ {
+  "id": "EVT-00479",
+  "month": 104,
+  "day": 3150,
+  "type": "net_worth_milestone",
+  "importance": 3,
+  "text": "Dorian Stroud's net worth passed $1.00B, reaching $1.10B.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "data": {
+   "netWorth": 1103160527,
+   "mark": 1000000000
+  },
+  "private": false
+ }
+]

@@ -12,6 +12,16 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Net worth now | **$50.6K** |
 | Peak | $174.8K |
 
+## The journey
+
+Confirmed, based on the record: Mei-Lin Achterberg founded Achterberg Learning in Education in February Year 1 with $7,000, planning to sell Study Circles at $50 (EVT-00006). Partnerships with Plainwork Learning, Kestrel Analog and Quillon Advisory followed within months (EVT-00011, EVT-00019, EVT-00031). By August Year 2, the net worth had passed $100.0K, reaching $105.5K (EVT-00093). A January Year 2 reflection set the tone: "a profitable month is not yet a strategy."
+
+Contract discipline was tested along the way. Achterberg broke a partnership with Abena Solheim in June Year 2 (EVT-00087) and again in July Year 4 (EVT-00188). A Year 9 reflection put the lesson plainly: "a contract without a matching ID is not a contract." Partnership signings continued into April Year 9 with Kestrel Analog (EVT-00439), keeping the record steady rather than explosive.
+
+The company's peak value reached $174.8K, but the simulation closed with Achterberg's net worth at $50.6K, after a low of $3,893. Achterberg Learning finished with lifetime profit of $37.5K and last monthly revenue of $349. A Year 7 reflection warned that "a $1,800 marketing test can lose money fast," a warning that fits the careful approach the founder described.
+
+Analysis: Achterberg finished fourth of five, ahead of Abena Solheim's $696 and well behind Dorian Stroud's $1.10B. The record suggests discipline kept the business active through a long stretch of thin margins, though it never matched the growth rivals achieved (EVT-00093, EVT-00188).
+
 ## Where they stand
 
 - **Strategy, in their words:** Survive first. Keep fixed spend below monthly margin, grow only after profitable months, and accept only zero-penalty terms with matching contract IDs on both engines.

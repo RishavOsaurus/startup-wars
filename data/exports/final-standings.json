@@ -1,0 +1,36 @@
+{
+ "termination": "Dorian Stroud reached a verified net worth of $1.10B",
+ "months": 105,
+ "standings": [
+  {
+   "rank": 1,
+   "id": "dorian",
+   "name": "Dorian Stroud",
+   "netWorth": 1103160527
+  },
+  {
+   "rank": 2,
+   "id": "ines",
+   "name": "Ines Kaldor",
+   "netWorth": 162977717
+  },
+  {
+   "rank": 3,
+   "id": "rafa",
+   "name": "Rafa Quillon",
+   "netWorth": 116097624
+  },
+  {
+   "rank": 4,
+   "id": "meilin",
+   "name": "Mei-Lin Achterberg",
+   "netWorth": 50570
+  },
+  {
+   "rank": 5,
+   "id": "abena",
+   "name": "Abena Solheim",
+   "netWorth": 696
+  }
+ ]
+}

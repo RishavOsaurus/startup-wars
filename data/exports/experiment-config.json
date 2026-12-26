@@ -1,0 +1,453 @@
+{
+ "seed": "20727c99fc852a37",
+ "configHash": "f215e74889abaca1bb49d9e486578201a444715fcb71fa153309715b9b587ac4",
+ "codeVersion": "a8026edeb3249dfcd97caa80c8acced10cc47ff1",
+ "model": "claude-haiku-5-5",
+ "startedAt": 1798299592962,
+ "endedAt": 1798305400131,
+ "config": {
+  "version": 1,
+  "startingCash": 10000,
+  "victoryNetWorth": 1000000000,
+  "daysPerMonth": 30,
+  "markets": {
+   "technology": {
+    "name": "Technology",
+    "refPrice": 40,
+    "size": 90000000,
+    "growth": 0.011,
+    "cogs": 0.22,
+    "elasticity": 2,
+    "qualityWeight": 1.2,
+    "reachCost": 1,
+    "capex": 0.25,
+    "revPerWorker": 15000,
+    "setup": 2000,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.15,
+     "mainstream": 0.35,
+     "premium": 0.2,
+     "business": 0.3
+    }
+   },
+   "retail": {
+    "name": "Retail",
+    "refPrice": 60,
+    "size": 160000000,
+    "growth": 0.005,
+    "cogs": 0.56,
+    "elasticity": 3,
+    "qualityWeight": 0.7,
+    "reachCost": 0.35,
+    "capex": 0.35,
+    "revPerWorker": 24000,
+    "setup": 1800,
+    "devMonths": 0,
+    "segments": {
+     "budget": 0.35,
+     "mainstream": 0.4,
+     "premium": 0.2,
+     "business": 0.05
+    }
+   },
+   "entertainment": {
+    "name": "Entertainment",
+    "refPrice": 15,
+    "size": 80000000,
+    "growth": 0.008,
+    "cogs": 0.28,
+    "elasticity": 2.1,
+    "qualityWeight": 1.3,
+    "reachCost": 0.8,
+    "capex": 0.4,
+    "revPerWorker": 15000,
+    "setup": 1800,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.3,
+     "mainstream": 0.45,
+     "premium": 0.2,
+     "business": 0.05
+    }
+   },
+   "healthcare": {
+    "name": "Healthcare",
+    "refPrice": 120,
+    "size": 140000000,
+    "growth": 0.008,
+    "cogs": 0.42,
+    "elasticity": 2,
+    "qualityWeight": 1.2,
+    "reachCost": 0.65,
+    "capex": 0.6,
+    "revPerWorker": 18000,
+    "setup": 4000,
+    "devMonths": 2,
+    "segments": {
+     "budget": 0.15,
+     "mainstream": 0.4,
+     "premium": 0.3,
+     "business": 0.15
+    }
+   },
+   "transportation": {
+    "name": "Transportation",
+    "refPrice": 25,
+    "size": 100000000,
+    "growth": 0.006,
+    "cogs": 0.5,
+    "elasticity": 2.6,
+    "qualityWeight": 0.8,
+    "reachCost": 0.4,
+    "capex": 0.8,
+    "revPerWorker": 19000,
+    "setup": 3000,
+    "devMonths": 0,
+    "segments": {
+     "budget": 0.35,
+     "mainstream": 0.35,
+     "premium": 0.1,
+     "business": 0.2
+    }
+   },
+   "manufacturing": {
+    "name": "Manufacturing",
+    "refPrice": 200,
+    "size": 150000000,
+    "growth": 0.004,
+    "cogs": 0.52,
+    "elasticity": 2.6,
+    "qualityWeight": 0.9,
+    "reachCost": 0.4,
+    "capex": 0.8,
+    "revPerWorker": 24000,
+    "setup": 3600,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.15,
+     "mainstream": 0.25,
+     "premium": 0.15,
+     "business": 0.45
+    }
+   },
+   "food": {
+    "name": "Food",
+    "refPrice": 18,
+    "size": 150000000,
+    "growth": 0.004,
+    "cogs": 0.44,
+    "elasticity": 2.7,
+    "qualityWeight": 0.9,
+    "reachCost": 0.42,
+    "capex": 0.4,
+    "revPerWorker": 14500,
+    "setup": 1200,
+    "devMonths": 0,
+    "segments": {
+     "budget": 0.35,
+     "mainstream": 0.4,
+     "premium": 0.2,
+     "business": 0.05
+    }
+   },
+   "education": {
+    "name": "Education",
+    "refPrice": 50,
+    "size": 60000000,
+    "growth": 0.008,
+    "cogs": 0.25,
+    "elasticity": 2.1,
+    "qualityWeight": 1.1,
+    "reachCost": 0.95,
+    "capex": 0.2,
+    "revPerWorker": 13500,
+    "setup": 1200,
+    "devMonths": 0,
+    "segments": {
+     "budget": 0.3,
+     "mainstream": 0.35,
+     "premium": 0.15,
+     "business": 0.2
+    }
+   },
+   "energy": {
+    "name": "Energy",
+    "refPrice": 150,
+    "size": 170000000,
+    "growth": 0.007,
+    "cogs": 0.53,
+    "elasticity": 2.5,
+    "qualityWeight": 0.7,
+    "reachCost": 0.4,
+    "capex": 1,
+    "revPerWorker": 28000,
+    "setup": 4500,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.2,
+     "mainstream": 0.35,
+     "premium": 0.1,
+     "business": 0.35
+    }
+   },
+   "finance": {
+    "name": "Finance",
+    "refPrice": 80,
+    "size": 130000000,
+    "growth": 0.007,
+    "cogs": 0.25,
+    "elasticity": 2.1,
+    "qualityWeight": 1,
+    "reachCost": 1,
+    "capex": 0.25,
+    "revPerWorker": 17000,
+    "setup": 4000,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.15,
+     "mainstream": 0.35,
+     "premium": 0.25,
+     "business": 0.25
+    }
+   },
+   "realestate": {
+    "name": "Real Estate",
+    "refPrice": 900,
+    "size": 180000000,
+    "growth": 0.004,
+    "cogs": 0.62,
+    "elasticity": 2.6,
+    "qualityWeight": 0.8,
+    "reachCost": 0.3,
+    "capex": 0.7,
+    "revPerWorker": 30000,
+    "setup": 4500,
+    "devMonths": 1,
+    "segments": {
+     "budget": 0.15,
+     "mainstream": 0.35,
+     "premium": 0.3,
+     "business": 0.2
+    }
+   },
+   "services": {
+    "name": "Professional Services",
+    "refPrice": 300,
+    "size": 110000000,
+    "growth": 0.005,
+    "cogs": 0.32,
+    "elasticity": 2.2,
+    "qualityWeight": 1.1,
+    "reachCost": 0.75,
+    "capex": 0.1,
+    "revPerWorker": 13500,
+    "setup": 900,
+    "devMonths": 0,
+    "segments": {
+     "budget": 0.05,
+     "mainstream": 0.2,
+     "premium": 0.15,
+     "business": 0.6
+    }
+   }
+  },
+  "segments": {
+   "budget": {
+    "priceSens": 1.35,
+    "qualitySens": 0.6
+   },
+   "mainstream": {
+    "priceSens": 1,
+    "qualitySens": 1
+   },
+   "premium": {
+    "priceSens": 0.7,
+    "qualitySens": 1.5
+   },
+   "business": {
+    "priceSens": 0.85,
+    "qualitySens": 1.2
+   }
+  },
+  "segmentFit": 0.35,
+  "segmentMisfit": -0.35,
+  "incumbents": 4.5,
+  "incumbentResponse": 2,
+  "awarenessDecay": 0.06,
+  "wordOfMouth": 0.09,
+  "adEfficientBase": 4000,
+  "adEfficientRevenueShare": 0.4,
+  "staff": {
+   "junior": {
+    "salary": 3200,
+    "skill": 0.85
+   },
+   "senior": {
+    "salary": 5500,
+    "skill": 1.45
+   },
+   "expert": {
+    "salary": 9500,
+    "skill": 2.3
+   }
+  },
+  "founderLabour": 1.5,
+  "hiringFee": 0.3,
+  "severance": 0.5,
+  "hireCapBase": 5,
+  "hireCapGrowth": 0.4,
+  "engineerRnd": 5000,
+  "salesReach": 5500,
+  "overheadBase": 130,
+  "overheadRevenueShare": 0.03,
+  "complexity": 0.045,
+  "maintenance": 0.01,
+  "capacityDecay": 0.01,
+  "qualityDrift": 0.7,
+  "qualityGain": 2,
+  "qualityScale": 4000,
+  "breakthroughMax": 0.2,
+  "breakthroughScale": 500000,
+  "inventCost": 25000,
+  "corporateTax": 0.21,
+  "dividendTax": 0.15,
+  "living": 400,
+  "freelance": 1600,
+  "loan": {
+   "termMonths": 24,
+   "starter": 5000,
+   "ebitdaMultiple": 2,
+   "assetShare": 0.5,
+   "spread": 0.04,
+   "leverageSpread": 0.06
+  },
+  "distressLimit": 3,
+  "liquidation": 0.35,
+  "fund": {
+   "initial": 30000000,
+   "inflow": 1500000,
+   "inflowGrowth": 0.02,
+   "cooldownMonths": 6,
+   "maxShareOfValue": 0.3,
+   "seedValue": 60000,
+   "minEquity": 0.02,
+   "maxEquity": 0.4
+  },
+  "valuation": {
+   "basePE": 8,
+   "growthPE": 25,
+   "minPE": 5,
+   "maxPE": 22,
+   "revenueMultiple": 0.5,
+   "maturityMonths": 12
+  },
+  "regimes": {
+   "expansion": {
+    "demand": 1,
+    "rate": 0.06
+   },
+   "boom": {
+    "demand": 1.15,
+    "rate": 0.08
+   },
+   "slowdown": {
+    "demand": 0.93,
+    "rate": 0.055
+   },
+   "recession": {
+    "demand": 0.78,
+    "rate": 0.035
+   }
+  },
+  "regimeNext": {
+   "expansion": {
+    "boom": 0.03,
+    "slowdown": 0.025
+   },
+   "boom": {
+    "slowdown": 0.08,
+    "expansion": 0.04
+   },
+   "slowdown": {
+    "recession": 0.09,
+    "expansion": 0.12
+   },
+   "recession": {
+    "expansion": 0.13
+   }
+  },
+  "forumEveryMonths": 3,
+  "trendVol": 0.035,
+  "trendPull": 0.05,
+  "shockChance": 0.02,
+  "limits": {
+   "mainActions": 8,
+   "responseActions": 4,
+   "messageChars": 400
+  },
+  "agent": {
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "timeoutMs": 60000,
+   "retries": 1
+  },
+  "founders": [
+   {
+    "id": "ines",
+    "name": "Ines Kaldor",
+    "archetype": "The Visionary",
+    "color": "#d2a200",
+    "bio": "Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate after arguing that the thesis question was too small. Ran a hackerspace that went broke but whose alumni still quote its manifesto.",
+    "personality": "Imaginative, restless, charismatic. Bored by incremental work, stubborn about big ideas, sometimes careless with detail.",
+    "philosophy": "The future belongs to whoever is willing to look foolish first.",
+    "ambition": "To build something the world did not know it was missing.",
+    "risk": "Very high: comfortable betting nearly everything on conviction."
+   },
+   {
+    "id": "dorian",
+    "name": "Dorian Stroud",
+    "archetype": "The Capitalist",
+    "color": "#cf3f3a",
+    "bio": "Grew up above a pawn shop and learned to price anything on sight. Spent a decade on a trading desk before deciding that owning the table beats playing at it.",
+    "personality": "Competitive, blunt, tireless. Keeps score in money, respects strength, dislikes sharing control.",
+    "philosophy": "Margins are a verdict, and market share is a weapon.",
+    "ambition": "To be the richest person in the room, then buy the room.",
+    "risk": "High: takes aggressive positions when the payoff is clear."
+   },
+   {
+    "id": "meilin",
+    "name": "Mei-Lin Achterberg",
+    "archetype": "The Strategist",
+    "color": "#3a86e8",
+    "bio": "A former tournament chess player and actuary who once spent a year modelling a purchase and then declined it. The model turned out to be right.",
+    "personality": "Analytical, patient, reserved. Reads the numbers twice, changes course when evidence demands it, rarely reveals the plan.",
+    "philosophy": "Survive first. Compounding does the rest.",
+    "ambition": "To prove that discipline outlasts brilliance.",
+    "risk": "Low to moderate: wants a margin of safety before committing."
+   },
+   {
+    "id": "rafa",
+    "name": "Rafa Quillon",
+    "archetype": "The Opportunist",
+    "color": "#d97fd0",
+    "bio": "Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contract. Has lived in nine cities and has a contact in each.",
+    "personality": "Quick, charming, adaptable. Loves a deal, reads people well, loyal until a better option appears.",
+    "philosophy": "Every inefficiency is an invitation.",
+    "ambition": "To turn being underestimated into a fortune.",
+    "risk": "Moderate to high: moves fast, and exits just as fast."
+   },
+   {
+    "id": "abena",
+    "name": "Abena Solheim",
+    "archetype": "The Idealist",
+    "color": "#25b08c",
+    "bio": "Ran a cooperative clinic through two funding crises without laying anyone off. Left to find out whether a decent business could also be an enormous one.",
+    "personality": "Principled, warm, persistent. Cares how customers and staff are treated, keeps promises, slow to forgive a broken one.",
+    "philosophy": "Trust is the only asset that appreciates when you use it.",
+    "ambition": "To become a billionaire nobody resents.",
+    "risk": "Moderate: accepts slower growth to protect reputation."
+   }
+  ]
+ }
+}

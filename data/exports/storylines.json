@@ -1,0 +1,1691 @@
+[
+ {
+  "id": "story-1",
+  "key": "ties:abena:meilin",
+  "kind": "alliance",
+  "title": "Plainwork–Achterberg Partnership Ends With Contract Breach",
+  "summary": "Achterberg Learning and Plainwork Learning signed a 12-month partnership that ran its full term, and Mei-Lin Achterberg later broke a partnership contract with Abena Solheim in June, Year 2.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "startMonth": 2,
+  "lastMonth": 17,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 2,
+    "eventId": "EVT-00011",
+    "text": "Plainwork Learning and Achterberg Learning signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 8,
+    "eventId": "EVT-00037",
+    "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 8,
+    "eventId": "EVT-00038",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 8,
+    "eventId": "EVT-00045",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 17,
+    "eventId": "EVT-00087",
+    "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Mei-Lin Achterberg broke a partnership contract with Abena Solheim."
+ },
+ {
+  "id": "story-2",
+  "key": "ties:dorian:rafa",
+  "kind": "alliance",
+  "title": "Stroud and Quillon's Partnership Ends in Betrayal",
+  "summary": "The Stroud-Quillon partnership ran its full term, but Stroud later broke a partnership contract with Quillon and paid a $500 penalty.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "startMonth": 2,
+  "lastMonth": 77,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 2,
+    "eventId": "EVT-00014",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 3-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 4,
+    "eventId": "EVT-00021",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 5,
+    "eventId": "EVT-00025",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 5,
+    "eventId": "EVT-00027",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 8,
+    "eventId": "EVT-00043",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 10,
+    "eventId": "EVT-00050",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 10,
+    "eventId": "EVT-00053",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 11,
+    "eventId": "EVT-00058",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 12,
+    "eventId": "EVT-00068",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00081",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 16,
+    "eventId": "EVT-00086",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 17,
+    "eventId": "EVT-00090",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 24,
+    "eventId": "EVT-00110",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 26,
+    "eventId": "EVT-00118",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 26,
+    "eventId": "EVT-00121",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 29,
+    "eventId": "EVT-00141",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 35,
+    "eventId": "EVT-00160",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 37,
+    "eventId": "EVT-00170",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00178",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00180",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 47,
+    "eventId": "EVT-00211",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 49,
+    "eventId": "EVT-00218",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 51,
+    "eventId": "EVT-00225",
+    "text": "Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 61,
+    "eventId": "EVT-00269",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 63,
+    "eventId": "EVT-00273",
+    "text": "The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 72,
+    "eventId": "EVT-00304",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 73,
+    "eventId": "EVT-00307",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 73,
+    "eventId": "EVT-00308",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00323",
+    "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty."
+ },
+ {
+  "id": "story-3",
+  "key": "ties:abena:rafa",
+  "kind": "alliance",
+  "title": "Quillon and Plainwork Start Fresh Twelve-Month Pact",
+  "summary": "Quillon Advisory and Plainwork Learning signed a new 12-month partnership in August after a previous agreement between their founders ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "startMonth": 2,
+  "lastMonth": 104,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 2,
+    "eventId": "EVT-00015",
+    "text": "Quillon Advisory and Plainwork Learning signed a 3-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 5,
+    "eventId": "EVT-00028",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 6,
+    "eventId": "EVT-00032",
+    "text": "Quillon Advisory and Plainwork Learning signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 12,
+    "eventId": "EVT-00069",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00076",
+    "text": "Plainwork Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 26,
+    "eventId": "EVT-00120",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 26,
+    "eventId": "EVT-00122",
+    "text": "The partnership agreement between Abena Solheim and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 35,
+    "eventId": "EVT-00161",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00179",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 47,
+    "eventId": "EVT-00208",
+    "text": "Plainwork Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 47,
+    "eventId": "EVT-00212",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 57,
+    "eventId": "EVT-00245",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 59,
+    "eventId": "EVT-00256",
+    "text": "The partnership agreement between Abena Solheim and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 69,
+    "eventId": "EVT-00286",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 69,
+    "eventId": "EVT-00288",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 80,
+    "eventId": "EVT-00342",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 81,
+    "eventId": "EVT-00349",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 92,
+    "eventId": "EVT-00405",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 96,
+    "eventId": "EVT-00428",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 103,
+    "eventId": "EVT-00468",
+    "text": "Quillon Advisory and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 104,
+    "eventId": "EVT-00477",
+    "text": "Rafa Quillon broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Rafa Quillon broke a partnership contract with Abena Solheim."
+ },
+ {
+  "id": "story-4",
+  "key": "ties:ines:meilin",
+  "kind": "alliance",
+  "title": "Kestrel and Achterberg Move to Twelve-Month Partnership",
+  "summary": "Kestrel Analog and Achterberg Learning moved from a 6-month partnership to a 12-month one, after the Kaldor and Achterberg agreement ran its full term.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "startMonth": 4,
+  "lastMonth": 100,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 4,
+    "eventId": "EVT-00019",
+    "text": "Achterberg Learning and Kestrel Analog signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 10,
+    "eventId": "EVT-00051",
+    "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 10,
+    "eventId": "EVT-00052",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 20,
+    "eventId": "EVT-00097",
+    "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 22,
+    "eventId": "EVT-00102",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 32,
+    "eventId": "EVT-00153",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 33,
+    "eventId": "EVT-00154",
+    "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 45,
+    "eventId": "EVT-00200",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 46,
+    "eventId": "EVT-00202",
+    "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 56,
+    "eventId": "EVT-00241",
+    "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 58,
+    "eventId": "EVT-00250",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 65,
+    "eventId": "EVT-00279",
+    "text": "Achterberg Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 68,
+    "eventId": "EVT-00284",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00324",
+    "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00328",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 89,
+    "eventId": "EVT-00394",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 94,
+    "eventId": "EVT-00412",
+    "text": "Kestrel Analog and Achterberg Learning signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 99,
+    "eventId": "EVT-00439",
+    "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 100,
+    "eventId": "EVT-00450",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-5",
+  "key": "ties:ines:rafa",
+  "kind": "alliance",
+  "title": "Kestrel and Quillon Ink 24-Month Partnership",
+  "summary": "The earlier Kaldor and Quillon partnership ran its full term, and in November Kestrel Analog and Quillon Advisory became partners for 24 months.",
+  "founders": [
+   "ines",
+   "rafa"
+  ],
+  "companies": [
+   "c7",
+   "c3"
+  ],
+  "startMonth": 5,
+  "lastMonth": 94,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 5,
+    "eventId": "EVT-00026",
+    "text": "Kestrel Analog and Quillon Advisory signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 11,
+    "eventId": "EVT-00059",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 21,
+    "eventId": "EVT-00100",
+    "text": "Kestrel Analog and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 32,
+    "eventId": "EVT-00149",
+    "text": "Kestrel Analog and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 33,
+    "eventId": "EVT-00157",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 44,
+    "eventId": "EVT-00198",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 94,
+    "eventId": "EVT-00411",
+    "text": "Kestrel Analog and Quillon Advisory became partners for 24 months.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-6",
+  "key": "ties:meilin:rafa",
+  "kind": "alliance",
+  "title": "Quillon and Achterberg Trade Back-to-Back Twelve-Month Pacts",
+  "summary": "Quillon Advisory and Achterberg Learning have signed back-to-back 12-month partnerships, and an earlier Quillon–Achterberg term ran its full course.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "startMonth": 6,
+  "lastMonth": 96,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 6,
+    "eventId": "EVT-00031",
+    "text": "Quillon Advisory and Achterberg Learning signed a 3-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 9,
+    "eventId": "EVT-00046",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 15,
+    "eventId": "EVT-00084",
+    "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 27,
+    "eventId": "EVT-00133",
+    "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 27,
+    "eventId": "EVT-00136",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00176",
+    "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 39,
+    "eventId": "EVT-00183",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 50,
+    "eventId": "EVT-00221",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 57,
+    "eventId": "EVT-00244",
+    "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 67,
+    "eventId": "EVT-00282",
+    "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 69,
+    "eventId": "EVT-00287",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 79,
+    "eventId": "EVT-00336",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 80,
+    "eventId": "EVT-00341",
+    "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 92,
+    "eventId": "EVT-00404",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 96,
+    "eventId": "EVT-00427",
+    "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-7",
+  "key": "ties:dorian:ines",
+  "kind": "alliance",
+  "title": "Kestrel and Stroud Deals End in Contract Breach",
+  "summary": "Stroud Ledger Works and Kestrel Analog signed back-to-back 12-month partnerships, but Dorian Stroud broke a partnership contract with Ines Kaldor in April.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "startMonth": 8,
+  "lastMonth": 99,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 8,
+    "eventId": "EVT-00041",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00078",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00079",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 26,
+    "eventId": "EVT-00124",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 27,
+    "eventId": "EVT-00131",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00177",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 39,
+    "eventId": "EVT-00182",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 50,
+    "eventId": "EVT-00220",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 50,
+    "eventId": "EVT-00222",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 57,
+    "eventId": "EVT-00248",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 62,
+    "eventId": "EVT-00271",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 65,
+    "eventId": "EVT-00278",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 69,
+    "eventId": "EVT-00289",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 76,
+    "eventId": "EVT-00320",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00327",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 88,
+    "eventId": "EVT-00385",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 89,
+    "eventId": "EVT-00393",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 98,
+    "eventId": "EVT-00436",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 99,
+    "eventId": "EVT-00444",
+    "text": "Dorian Stroud broke a partnership contract with Ines Kaldor.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Dorian Stroud broke a partnership contract with Ines Kaldor."
+ },
+ {
+  "id": "story-8",
+  "key": "ties:abena:ines",
+  "kind": "alliance",
+  "title": "Kaldor and Solheim Partnership Ends in Contract Breach",
+  "summary": "Plainwork Learning and Kestrel Analog signed a 12-month partnership, which ran its full term for Ines Kaldor and Abena Solheim before Abena Solheim broke a partnership contract with Ines Kaldor in July, Year 2.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "startMonth": 8,
+  "lastMonth": 18,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 8,
+    "eventId": "EVT-00042",
+    "text": "Kestrel Analog and Plainwork Learning signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 12,
+    "eventId": "EVT-00067",
+    "text": "Kestrel Analog and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00077",
+    "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 14,
+    "eventId": "EVT-00080",
+    "text": "The partnership agreement between Ines Kaldor and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 18,
+    "eventId": "EVT-00091",
+    "text": "Abena Solheim broke a partnership contract with Ines Kaldor.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Abena Solheim broke a partnership contract with Ines Kaldor."
+ },
+ {
+  "id": "story-9",
+  "key": "rise:dorian",
+  "kind": "ascent",
+  "title": "The Rise of Dorian Stroud",
+  "summary": "Stroud's net worth passed $1.00M, then $10.00M, then $100.00M, reaching $128.77M in July and standing at $159.64M now.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [],
+  "startMonth": 10,
+  "lastMonth": 104,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 10,
+    "eventId": "EVT-00055",
+    "text": "Dorian Stroud's net worth passed $100.0K, reaching $172.2K.",
+    "turning": true
+   },
+   {
+    "month": 24,
+    "eventId": "EVT-00111",
+    "text": "Dorian Stroud's net worth passed $1.00M, reaching $1.05M.",
+    "turning": true
+   },
+   {
+    "month": 60,
+    "eventId": "EVT-00266",
+    "text": "Dorian Stroud's net worth passed $10.00M, reaching $10.62M.",
+    "turning": true
+   },
+   {
+    "month": 78,
+    "eventId": "EVT-00334",
+    "text": "Dorian Stroud's net worth passed $100.00M, reaching $128.77M.",
+    "turning": true
+   },
+   {
+    "month": 104,
+    "eventId": "EVT-00479",
+    "text": "Dorian Stroud's net worth passed $1.00B, reaching $1.10B.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-10",
+  "key": "cycle:EVT-00085",
+  "kind": "economy",
+  "title": "Economy Slides From Boom Into Slowdown",
+  "summary": "The economy moved from expansion into boom earlier, then shifted from boom into slowdown in May, Year 3.",
+  "founders": [],
+  "companies": [],
+  "startMonth": 16,
+  "lastMonth": 28,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 16,
+    "eventId": "EVT-00085",
+    "text": "The economy moved from expansion into boom.",
+    "turning": false
+   },
+   {
+    "month": 28,
+    "eventId": "EVT-00138",
+    "text": "The economy moved from boom into slowdown.",
+    "turning": false
+   }
+  ],
+  "ending": "The economy moved from boom into slowdown."
+ },
+ {
+  "id": "story-11",
+  "key": "feud:abena:meilin",
+  "kind": "betrayal",
+  "title": "Achterberg's Breach Tests Solheim's Partnership Ties",
+  "summary": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim in July, Year 4, adding to the breaches Solheim faced that month.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "startMonth": 17,
+  "lastMonth": 42,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 17,
+    "eventId": "EVT-00087",
+    "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+    "turning": true
+   },
+   {
+    "month": 42,
+    "eventId": "EVT-00188",
+    "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-12",
+  "key": "feud:abena:ines",
+  "kind": "betrayal",
+  "title": "Kaldor Breaks Contract With Solheim, Pays $100 Penalty",
+  "summary": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty, and broke the same contract again in May.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "startMonth": 18,
+  "lastMonth": 88,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 18,
+    "eventId": "EVT-00091",
+    "text": "Abena Solheim broke a partnership contract with Ines Kaldor.",
+    "turning": true
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00173",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+    "turning": true
+   },
+   {
+    "month": 42,
+    "eventId": "EVT-00190",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+    "turning": true
+   },
+   {
+    "month": 42,
+    "eventId": "EVT-00191",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+    "turning": true
+   },
+   {
+    "month": 87,
+    "eventId": "EVT-00378",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim.",
+    "turning": true
+   },
+   {
+    "month": 88,
+    "eventId": "EVT-00382",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-13",
+  "key": "rise:meilin",
+  "kind": "ascent",
+  "title": "The Rise of Mei-Lin Achterberg",
+  "summary": "Mei-Lin Achterberg's net worth passed $100.0K in August, Year 2, reaching $105.5K, up from $62.6K at the start of the period.",
+  "founders": [
+   "meilin"
+  ],
+  "companies": [],
+  "startMonth": 19,
+  "lastMonth": 19,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 19,
+    "eventId": "EVT-00093",
+    "text": "Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-14",
+  "key": "ties:abena:meilin",
+  "kind": "alliance",
+  "title": "Solheim and Achterberg's Alliance Ended in Breach",
+  "summary": "Plainwork Learning and Achterberg Learning signed a 12-month partnership in June, Year 4, which Mei-Lin Achterberg broke in July.",
+  "founders": [
+   "abena",
+   "meilin"
+  ],
+  "companies": [
+   "c1",
+   "c10"
+  ],
+  "startMonth": 20,
+  "lastMonth": 42,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 20,
+    "eventId": "EVT-00095",
+    "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 20,
+    "eventId": "EVT-00098",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 32,
+    "eventId": "EVT-00152",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 33,
+    "eventId": "EVT-00155",
+    "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 41,
+    "eventId": "EVT-00187",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 42,
+    "eventId": "EVT-00188",
+    "text": "Mei-Lin Achterberg broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Mei-Lin Achterberg broke a partnership contract with Abena Solheim."
+ },
+ {
+  "id": "story-15",
+  "key": "ties:abena:ines",
+  "kind": "alliance",
+  "title": "Plainwork and Kestrel Sign Back-to-Back Twelve-Month Partnerships",
+  "summary": "Plainwork Learning and Kestrel Analog have signed repeated 12-month partnerships, including one in September.",
+  "founders": [
+   "abena",
+   "ines"
+  ],
+  "companies": [
+   "c1",
+   "c7"
+  ],
+  "startMonth": 26,
+  "lastMonth": 38,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 26,
+    "eventId": "EVT-00123",
+    "text": "The partnership agreement between Abena Solheim and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 29,
+    "eventId": "EVT-00140",
+    "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 31,
+    "eventId": "EVT-00144",
+    "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 32,
+    "eventId": "EVT-00151",
+    "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 38,
+    "eventId": "EVT-00173",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty."
+ },
+ {
+  "id": "story-16",
+  "key": "cycle:EVT-00156",
+  "kind": "economy",
+  "title": "Recession Gives Way to Expansion in July",
+  "summary": "The economy slid from slowdown into recession before moving back into expansion in July, Year 4.",
+  "founders": [],
+  "companies": [],
+  "startMonth": 33,
+  "lastMonth": 42,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 33,
+    "eventId": "EVT-00156",
+    "text": "The economy moved from slowdown into recession.",
+    "turning": false
+   },
+   {
+    "month": 42,
+    "eventId": "EVT-00192",
+    "text": "The economy moved from recession into expansion.",
+    "turning": false
+   }
+  ],
+  "ending": "The economy moved from recession into expansion."
+ },
+ {
+  "id": "story-17",
+  "key": "rise:rafa",
+  "kind": "ascent",
+  "title": "Quillon Climbs From $1.00M to $100.00M",
+  "summary": "Rafa Quillon's net worth passed $1.00M, then $10.00M, and in June passed $100.00M to reach $107.11M.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [],
+  "startMonth": 46,
+  "lastMonth": 101,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 46,
+    "eventId": "EVT-00205",
+    "text": "Rafa Quillon's net worth passed $100.0K, reaching $129.9K.",
+    "turning": true
+   },
+   {
+    "month": 59,
+    "eventId": "EVT-00257",
+    "text": "Rafa Quillon's net worth passed $1.00M, reaching $1.07M.",
+    "turning": true
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00330",
+    "text": "Rafa Quillon's net worth passed $10.00M, reaching $12.54M.",
+    "turning": true
+   },
+   {
+    "month": 101,
+    "eventId": "EVT-00457",
+    "text": "Rafa Quillon's net worth passed $100.00M, reaching $107.11M.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-18",
+  "key": "ties:abena:meilin",
+  "kind": "alliance",
+  "title": "Achterberg and Solheim's Partnership Reaches Full Term",
+  "summary": "Achterberg Learning and Plainwork Learning signed a 12-month partnership in March, after an earlier Achterberg–Solheim agreement ran its full term.",
+  "founders": [
+   "meilin",
+   "abena"
+  ],
+  "companies": [
+   "c10",
+   "c1"
+  ],
+  "startMonth": 53,
+  "lastMonth": 98,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 53,
+    "eventId": "EVT-00234",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 59,
+    "eventId": "EVT-00254",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 71,
+    "eventId": "EVT-00295",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 86,
+    "eventId": "EVT-00374",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 98,
+    "eventId": "EVT-00435",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 98,
+    "eventId": "EVT-00438",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-19",
+  "key": "courtship:ines:meilin",
+  "kind": "courtship",
+  "title": "Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection",
+  "summary": "Mei-Lin Achterberg rejected a partnership offer from Ines Kaldor, the latest rebuff in their ongoing courtship.",
+  "founders": [
+   "meilin",
+   "ines"
+  ],
+  "companies": [
+   "c10",
+   "c7"
+  ],
+  "startMonth": 55,
+  "lastMonth": 91,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 55,
+    "eventId": "EVT-00238",
+    "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 74,
+    "eventId": "EVT-00314",
+    "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 91,
+    "eventId": "EVT-00397",
+    "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-20",
+  "key": "courtship:meilin:rafa",
+  "kind": "courtship",
+  "title": "Achterberg Rejects Quillon's Partnership Offer",
+  "summary": "Mei-Lin Achterberg rejected a partnership offer from Rafa Quillon, though the two have signed partnerships before in the record.",
+  "founders": [
+   "meilin",
+   "rafa"
+  ],
+  "companies": [
+   "c10",
+   "c3"
+  ],
+  "startMonth": 68,
+  "lastMonth": 68,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 68,
+    "eventId": "EVT-00283",
+    "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-21",
+  "key": "ties:abena:ines",
+  "kind": "alliance",
+  "title": "Kestrel and Plainwork Sign Twelve-Month Partnership",
+  "summary": "The partnership agreement between Ines Kaldor and Abena Solheim ran its full term, and in March, Year 8, Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c7",
+   "c1"
+  ],
+  "startMonth": 71,
+  "lastMonth": 87,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 71,
+    "eventId": "EVT-00293",
+    "text": "Kestrel Analog and Plainwork Learning signed a 6-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00326",
+    "text": "Kestrel Analog and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 77,
+    "eventId": "EVT-00329",
+    "text": "The partnership agreement between Ines Kaldor and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 86,
+    "eventId": "EVT-00375",
+    "text": "Plainwork Learning and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 87,
+    "eventId": "EVT-00378",
+    "text": "Ines Kaldor broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Ines Kaldor broke a partnership contract with Abena Solheim."
+ },
+ {
+  "id": "story-22",
+  "key": "feud:dorian:rafa",
+  "kind": "betrayal",
+  "title": "Dorian Stroud Breaks Faith With Rafa Quillon",
+  "summary": "Dorian Stroud has broken a partnership contract with Rafa Quillon twice, paying penalties of $500 and then $1,000.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "startMonth": 77,
+  "lastMonth": 83,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 77,
+    "eventId": "EVT-00323",
+    "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty.",
+    "turning": true
+   },
+   {
+    "month": 83,
+    "eventId": "EVT-00358",
+    "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-23",
+  "key": "ties:dorian:rafa",
+  "kind": "alliance",
+  "title": "Stroud and Quillon's 12-Month Alliance Ends in Breach",
+  "summary": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership in November, which Dorian Stroud broke in December with a $1,000 penalty.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "startMonth": 82,
+  "lastMonth": 83,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 82,
+    "eventId": "EVT-00352",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 83,
+    "eventId": "EVT-00358",
+    "text": "Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty.",
+    "turning": true
+   }
+  ],
+  "ending": "The relationship ruptured. Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty."
+ },
+ {
+  "id": "story-24",
+  "key": "rise:ines",
+  "kind": "ascent",
+  "title": "Kaldor Passes $100.00M in Net Worth",
+  "summary": "Ines Kaldor's net worth passed $1.00M, $10.00M and then $100.00M, reaching $115.23M in July and ranking second at $137.98M.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [],
+  "startMonth": 82,
+  "lastMonth": 102,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 82,
+    "eventId": "EVT-00356",
+    "text": "Ines Kaldor's net worth passed $100.0K, reaching $159.0K.",
+    "turning": true
+   },
+   {
+    "month": 84,
+    "eventId": "EVT-00368",
+    "text": "Ines Kaldor's net worth passed $1.00M, reaching $1.72M.",
+    "turning": true
+   },
+   {
+    "month": 90,
+    "eventId": "EVT-00395",
+    "text": "Ines Kaldor's net worth passed $10.00M, reaching $11.95M.",
+    "turning": true
+   },
+   {
+    "month": 102,
+    "eventId": "EVT-00462",
+    "text": "Ines Kaldor's net worth passed $100.00M, reaching $115.23M.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-25",
+  "key": "ties:dorian:rafa",
+  "kind": "alliance",
+  "title": "Stroud and Quillon Split, Then Re-sign Twelve-Month Deal",
+  "summary": "Their partnership ran its full term, a November client dispute ended it, and in December Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "startMonth": 84,
+  "lastMonth": 95,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 84,
+    "eventId": "EVT-00367",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 91,
+    "eventId": "EVT-00400",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 95,
+    "eventId": "EVT-00419",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-26",
+  "key": "courtship:dorian:rafa",
+  "kind": "courtship",
+  "title": "Stroud's Partnership Pursuit of Quillon Hits Rejection",
+  "summary": "Rafa Quillon has rejected Dorian Stroud's partnership offer on two recorded occasions.",
+  "founders": [
+   "rafa",
+   "dorian"
+  ],
+  "companies": [
+   "c3",
+   "c5"
+  ],
+  "startMonth": 89,
+  "lastMonth": 104,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 89,
+    "eventId": "EVT-00392",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 99,
+    "eventId": "EVT-00446",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 104,
+    "eventId": "EVT-00478",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-27",
+  "key": "industry:m1831",
+  "kind": "new industry",
+  "title": "Kestrel Analog Invents Ambient Timekeeping Networks",
+  "summary": "In December Kestrel Analog created an entirely new market category, Ambient Timekeeping Networks, as an offshoot of Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c7"
+  ],
+  "startMonth": 95,
+  "lastMonth": 95,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 95,
+    "eventId": "EVT-00415",
+    "text": "Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-28",
+  "key": "feud:dorian:ines",
+  "kind": "betrayal",
+  "title": "Dorian Stroud Breaks Faith With Ines Kaldor",
+  "summary": "Dorian Stroud broke a partnership contract with Ines Kaldor in April, after the Stroud–Kestrel alliance signed in March.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c7"
+  ],
+  "startMonth": 99,
+  "lastMonth": 99,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 99,
+    "eventId": "EVT-00444",
+    "text": "Dorian Stroud broke a partnership contract with Ines Kaldor.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-29",
+  "key": "feud:abena:rafa",
+  "kind": "betrayal",
+  "title": "Rafa Quillon breaks faith with Abena Solheim",
+  "summary": "Rafa Quillon broke a partnership contract with Abena Solheim.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1"
+  ],
+  "startMonth": 104,
+  "lastMonth": 104,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 104,
+    "eventId": "EVT-00477",
+    "text": "Rafa Quillon broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ }
+]

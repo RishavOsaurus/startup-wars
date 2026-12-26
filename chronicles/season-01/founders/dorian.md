@@ -12,6 +12,16 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Net worth now | **$1.10B** |
 | Peak | $1.10B |
 
+## The journey
+
+Dorian Stroud opened in January Year 1 by founding Stroud Ledger Works in Professional Services, planning to sell Ledger Rescue at $300 (EVT-00003), from a $10.0K start. Its net worth passed $100.0K in November Year 1 (EVT-00055) and $1.00M in January Year 3 (EVT-00111), a climb built on a string of partnerships with Quillon Advisory and Kestrel Analog (EVT-00014, EVT-00041). Passing $10.00M followed in January Year 6 (EVT-00266).
+
+The second act came from new products. Tallyframe, priced at $40, arrived in April Year 5 (EVT-00224), and Forge Ledger, priced at $200, in June Year 5 (EVT-00231). Dorian's net worth passed $100.00M in July Year 7 (EVT-00334), after a $150.0K dividend that month (EVT-00333). The road was not clean. Dorian paid a $500 penalty for breaking a contract with Quillon (EVT-00323), a $1,000 penalty followed in December Year 7 (EVT-00358), and a service outage dented reputation in November Year 8 (EVT-00409).
+
+Staffing and capacity carried the company's final stretch. Monthly revenue passed $10.00M in June Year 9 (EVT-00456), and a $7.70M expansion for Forge Ledger followed in September (EVT-00470). Net worth passed $1.00B in September Year 9, reaching $1.10B (EVT-00479), ending the 105-month experiment above its $1.00B goal. Dorian finished with $48.26M in lifetime profit and $31.14M in last monthly revenue. Dorian's own words capture the shift: "capacity without staff is just expensive furniture," stated in January Year 7.
+
+Confirmed: the figures and event references above come from the supplied record. Analysis: the late gains tracked staffing catching up with capacity, though the record alone cannot prove cause.
+
 ## Where they stand
 
 - **Strategy, in their words:** Fund equipment and operations staff so all three products serve demand. Forge's margin is the biggest lever. Keep Rescue profitable and every contract exact.

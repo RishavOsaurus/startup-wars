@@ -12,6 +12,14 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Net worth now | **$696** |
 | Peak | $18.9K |
 
+## The journey
+
+Abena Solheim began with $10.0K and, in January, Year 1, founded Plainwork Learning in Education with $6,000, planning to sell Tutor Circles at $50 (EVT-00001). This is a confirmed account drawn from the record. Plainwork signed partnerships early and often, including with Achterberg Learning, Quillon Advisory and Kestrel Analog (EVT-00011, EVT-00015, EVT-00042), but several agreements broke down. Mei-Lin Achterberg broke a contract in June, Year 2 (EVT-00087), and Ines Kaldor broke one in March, Year 4, paying a $100 penalty (EVT-00173). Achterberg and Kaldor broke further terms in July, Year 4 (EVT-00188, EVT-00190, EVT-00191), Kaldor did so again in Year 8 (EVT-00378, EVT-00382), and Rafa Quillon broke a contract in September, Year 9 (EVT-00477).
+
+Net worth swung sharply. In January, Year 3, Abena wrote, "Net worth is down to $1,678, so I'm not claiming progress yet." A year later it had grown "from $1,678 to $9,854." By January, Year 5, it had fallen back to $4,074. Plainwork peaked at $18.9K and finished at $696, its lowest figure. In January, Year 9, Abena concluded that "clean records are necessary but not sufficient." The company's lifetime profit stands at -$3,987, with last monthly revenue of $64, and Plainwork finished fifth of five while remaining active.
+
+Analysis: Abena's careful contract habits protected the record but did not generate growth. With each buyer wanting only 0.03 units a month, the product appears to have lacked the fit its lessons say it needed before reach could help.
+
 ## Where they stand
 
 - **Strategy, in their words:** Protect runway while R&D lifts Tutor Circles quality. Expand marketing or capacity only after several months of steady sales. Accept only offers verified on my list.
