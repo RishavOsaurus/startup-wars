@@ -9,31 +9,29 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$2.98M** |
-| Peak | $2.98M |
+| Net worth now | **$6.58M** |
+| Peak | $6.58M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Deal Desk demand with funded marketing, keep ops staffed ahead of demand, keep quality above 50, and renew partnerships on paper before they lapse.
-- **Next objective:** Get Mei-Lin and Abena to confirm contract IDs in writing before October.
-- **How they see themselves:** Still behind Dorian, but cleaner. Quality and capacity move together now, and every deal gets confirmed in writing before I sign.
+- **Strategy, in their words:** Match ops staffing and equipment to demand, keep quality above 50, confirm every contract in writing, and close the gap on Dorian through verified partnerships.
+- **Next objective:** Get Dorian's written confirmation of the live partnership contract set on both engines.
+- **How they see themselves:** Cleaner and sharper than last year. Still behind Dorian, but the ops bottleneck is under control and my deals are confirmed in writing.
 
 ## Lessons they recorded
 
-- Reconcile unverified contract IDs early, before they become risk.
-- Hold a contract open until its replacement shows active on the engine, and ask for that status before breaking anything.
-- Renew an expiring partnership on paper before it lapses, and keep the old contract live until the replacement shows active.
-- Ops staff are the bottleneck, so hire before demand backs up. Hold contracts open until the engine confirms their replacements.
-- Unverified contracts create risk. Reconcile IDs with each partner in writing before acting on any of them.
-- Demand, not capacity, is my ceiling now; fund marketing before shortages appear.
-- Marketing spend should rise to meet a demand gap, and contract status should be confirmed in writing before any break.
-- Verify every contract ID with the counterparty in writing before acting on it. Never break a live contract on an unverified replacement.
-- A partner's silence on an ID is not confirmation. Get matching terms in writing before any break.
-- Two live records can cover one renewal. Confirm which contract is live before opening a new offer.
+- Verify every contract ID with the counterparty in writing before acting.
+- Never break a live contract on an unverified replacement.
+- Check the bottleneck before spending on marketing; staff capacity often binds first.
+- Confirm which contract is live on both engines before any renewal.
+- Reject buyouts priced below value.
+- Capacity binds before marketing does. Check the bottleneck before spending on demand.
+- A signed partnership can still show an open offer on my side; confirm on both engines whether it's the same contract before accepting.
+- Contract records can diverge between engines. Confirm which contract is live on both before accepting or renewing anything.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $4.37M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $9.67M.
 
 ## Key moments
 
@@ -73,15 +71,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **January, Year 6**: Quillon Advisory passed $100.0K in monthly revenue. `EVT-00265`
 - **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
 - **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
+- **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
+- **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
+- **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 77 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | April, Year 6: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 70 | September, Year 6: rejected my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 80 | October, Year 6: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -95,31 +96,29 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 
 > “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.” (January, Year 6)
 
+> “This year taught me a deal isn't real until it's in writing, and the cheapest growth is the kind you don't have to explain. Expect me to keep my partners close, staff ahead of demand, and make Dorian's lead a lot shorter. Every inefficiency is still an invitation.” (January, Year 7)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| March, Year 1 | $6,062 |
-| June, Year 1 | $5,703 |
-| September, Year 1 | $25.2K |
+| April, Year 1 | $5,709 |
+| August, Year 1 | $20.3K |
 | December, Year 1 | $48.0K |
-| March, Year 2 | $61.0K |
-| June, Year 2 | $41.5K |
-| September, Year 2 | $9,857 |
+| April, Year 2 | $51.5K |
+| August, Year 2 | $11.1K |
 | December, Year 2 | $18.3K |
-| March, Year 3 | $45.8K |
-| June, Year 3 | $24.7K |
-| September, Year 3 | $32.6K |
+| April, Year 3 | $27.5K |
+| August, Year 3 | $30.6K |
 | December, Year 3 | $33.1K |
-| March, Year 4 | $29.1K |
-| June, Year 4 | $31.6K |
-| September, Year 4 | $46.5K |
+| April, Year 4 | $21.1K |
+| August, Year 4 | $35.9K |
 | December, Year 4 | $234.5K |
-| March, Year 5 | $354.9K |
-| June, Year 5 | $522.1K |
-| September, Year 5 | $499.1K |
+| April, Year 5 | $366.9K |
+| August, Year 5 | $523.4K |
 | December, Year 5 | $1.07M |
-| March, Year 6 | $1.88M |
-| June, Year 6 | $2.17M |
-| September, Year 6 | $2.98M |
+| April, Year 6 | $2.17M |
+| August, Year 6 | $2.42M |
+| December, Year 6 | $3.58M |
+| March, Year 7 | $6.58M |

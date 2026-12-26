@@ -1,8 +1,8 @@
-# Rafa Quillon keeps knocking on Mei-Lin Achterberg's door
+# Achterberg Rejects Quillon's Partnership Offer
 
 **Type:** courtship. **Status:** active. **Began:** September, Year 6.
 
-Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.
+Mei-Lin Achterberg rejected a partnership offer from Rafa Quillon, though the two have signed partnerships before in the record.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Achterberg Learning, Quillon Advisory

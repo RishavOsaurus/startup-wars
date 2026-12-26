@@ -9,31 +9,29 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$77.0K** |
+| Net worth now | **$57.1K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first, then add reach in small measured steps from the cash buffer. Keep partnerships zero-cost and settle every contract in writing.
-- **Next objective:** Hold a third profitable month at $550 marketing and clear the k656 reference with Rafa.
-- **How they see themselves:** Profitable and steady, still small. I trust process over pace and will not spend margin until reach grows.
+- **Strategy, in their words:** Survive first. Hold marketing at $550 until a third profitable month is confirmed, then test reach in small steps. Keep partnerships zero-cost and settled in writing.
+- **Next objective:** Confirm a third profitable month, then test a small marketing increase.
+- **How they see themselves:** Steady and small, but still solvent and profitable. I trust process over pace and will not spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Survive first; compounding does the rest.
-- A contract only one side can see stays unsettled until both records agree.
-- Doing nothing is a valid decision when no visible offer or unmatched record requires action.
-- Reach, not profit, is the constraint. Spend modestly on it once cash has a clear safety buffer.
-- Cash buffer now clearly exceeds monthly needs, so modest reach spending is justified.
-- Reach is the constraint, so spend on it in measured steps while the buffer holds.
-- A closure announced by one side is not settled until the other side confirms it in writing.
-- Raising marketing before profit is proven turned small losses into a failed test. Test increases only on margins that already hold.
-- A contract should only be re-signed once both sides have confirmed the dates in writing. Overlaps are fixed first, then accepted.
-- A superseded offer must be declined explicitly, or the record stays open and invites a double contract.
+- Test spending increases only on margins that already hold.
+- Settle every contract in writing before counting it as closed.
+- Decline superseded offers explicitly to avoid double contracts.
+- Confirm renewal dates against the expiring contract before signing.
+- Unmatched records stay open until counterparty terms arrive in writing.
+- Confirm renewal offer IDs on my own engine before signing; counterparty confirmations do not replace my records.
+- A counterparty's correction is a prompt to verify, not a signed term. Check offer IDs on my own engine before signing or declining.
+- A counterparty's ID is only a lead until I find it on my own engine.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $77.0K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $57.1K.
 
 ## Key moments
 
@@ -67,9 +65,9 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 95 | September, Year 6: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -38 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 70 | August, Year 6: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 75 | December, Year 5: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | -39 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 80 | October, Year 6: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 85 | December, Year 6: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -83,31 +81,29 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 > “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (January, Year 6)
 
+> “This year taught me that a $1,800 marketing test can lose money fast, and that loose paperwork costs more than it looks. My reach is still tiny and Dorian is far ahead. Expect no big moves until profit holds, then small tested steps, every deal confirmed in writing.” (January, Year 7)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| March, Year 1 | $6,616 |
-| June, Year 1 | $4,911 |
-| September, Year 1 | $3,893 |
+| April, Year 1 | $5,961 |
+| August, Year 1 | $4,162 |
 | December, Year 1 | $7,647 |
-| March, Year 2 | $47.7K |
-| June, Year 2 | $84.9K |
-| September, Year 2 | $124.2K |
+| April, Year 2 | $62.6K |
+| August, Year 2 | $105.5K |
 | December, Year 2 | $124.9K |
-| March, Year 3 | $174.8K |
-| June, Year 3 | $136.5K |
-| September, Year 3 | $140.5K |
+| April, Year 3 | $169.0K |
+| August, Year 3 | $133.3K |
 | December, Year 3 | $115.3K |
-| March, Year 4 | $118.5K |
-| June, Year 4 | $104.5K |
-| September, Year 4 | $138.4K |
+| April, Year 4 | $117.8K |
+| August, Year 4 | $125.3K |
 | December, Year 4 | $130.1K |
-| March, Year 5 | $124.3K |
-| June, Year 5 | $136.0K |
-| September, Year 5 | $102.4K |
+| April, Year 5 | $128.4K |
+| August, Year 5 | $113.3K |
 | December, Year 5 | $97.6K |
-| March, Year 6 | $98.8K |
-| June, Year 6 | $46.1K |
-| September, Year 6 | $77.0K |
+| April, Year 6 | $93.4K |
+| August, Year 6 | $65.1K |
+| December, Year 6 | $70.6K |
+| March, Year 7 | $57.1K |

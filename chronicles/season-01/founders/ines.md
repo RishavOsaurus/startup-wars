@@ -9,31 +9,29 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$6,055** |
+| Net worth now | **$5,058** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel cash-neutral with clean, dated contracts. Use R&D to lift Tickwave quality, build retained earnings, then fund the big idea.
+- **Strategy, in their words:** Keep Kestrel near cash-neutral with dated, non-overlapping partnerships. Sustain steady R&D to lift Tickwave quality, build retained earnings, then fund the big idea.
 - **Next objective:** Raise Tickwave quality above 25 while keeping monthly burn under $200.
-- **How they see themselves:** Still restless and still dreaming big, but I now respect small margins. Kestrel pays its way, and I want its profits to fund the big idea.
+- **How they see themselves:** Restless as ever, but I now respect small margins. Kestrel pays its way, and I want its profits to fund the big idea. I was too quick to dream and too careless with dates.
 
 ## Lessons they recorded
 
-- Vague offers cost more trust than they save time.
-- Demand, not capacity, limits Kestrel. Cutting R&D buys profit but lets quality decay, so I need to watch quality at 19/100.
-- Marketing at $40 per buyer barely pays back when each buyer buys 0.05 units a month. Quality, not awareness, is the cheaper lever right now.
-- Quality, not awareness, is the cheaper lever when each buyer wants only 0.05 units a month. Shift spend from marketing to R&D.
-- Quality decays faster than $175 of R&D holds it, so I need to watch the trend before setting budgets.
-- Marketing at $50 barely reaches buyers for Tickwave. Quality is the cheaper lever, so spend there first.
-- Renew partnerships by message before expiry, not with overlapping offers.
-- Renewals need explicit start dates so partnerships don't overlap, which avoids the trust damage I caused earlier.
-- Check contracts before responding to offers. Offer o1158 was already accepted, so respond\_offer was rejected.
-- Clean dates on contracts protect trust. Quality is the lever that unlocks demand here, so R&D spend has to be sustained.
+- Name every contract by ID and give each renewal an explicit start date.
+- Check existing contracts before answering any offer.
+- Quality is the lever here, so sustain R&D rather than starting and stopping it.
+- Clean, dated deals keep trust at 100 with rivals.
+- Watch the quality trend before changing R&D.
+- Steady R&D beats stop-start spending, and checking existing contracts before accepting offers keeps the books clean.
+- Steady R&D matters more than big spikes, but a sustained budget has to fit inside the burn limit.
+- Steady R&D within the burn limit beats spikes. Renew partnerships before they lapse in June.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $6,374.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $5,324.
 
 ## Key moments
 
@@ -69,15 +67,16 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **October, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00248`
 - **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
 - **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
+- **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 2 | 85 | June, Year 6: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 95 | September, Year 6: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 2 | 95 | October, Year 6: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 95 | March, Year 7: rejected my partnership offer |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 17 | 25 | September, Year 3: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 99 | 15 | 30 | March, Year 7: rejected my partnership offer |
 
 ## Said in public
 
@@ -95,31 +94,29 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 
 > “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (January, Year 6)
 
+> “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (January, Year 7)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| March, Year 1 | $2,968 |
-| June, Year 1 | $3,225 |
-| September, Year 1 | $3,546 |
+| April, Year 1 | $2,957 |
+| August, Year 1 | $3,430 |
 | December, Year 1 | $3,748 |
-| March, Year 2 | $21.2K |
-| June, Year 2 | $21.4K |
-| September, Year 2 | $15.6K |
+| April, Year 2 | $21.4K |
+| August, Year 2 | $18.6K |
 | December, Year 2 | $17.5K |
-| March, Year 3 | $49.0K |
-| June, Year 3 | $12.4K |
-| September, Year 3 | $7,513 |
+| April, Year 3 | $38.7K |
+| August, Year 3 | $6,463 |
 | December, Year 3 | $18.0K |
-| March, Year 4 | $11.6K |
-| June, Year 4 | $20.3K |
-| September, Year 4 | $22.5K |
+| April, Year 4 | $10.3K |
+| August, Year 4 | $25.8K |
 | December, Year 4 | $21.4K |
-| March, Year 5 | $19.8K |
-| June, Year 5 | $17.1K |
-| September, Year 5 | $12.1K |
+| April, Year 5 | $18.4K |
+| August, Year 5 | $13.0K |
 | December, Year 5 | $10.3K |
-| March, Year 6 | $12.1K |
-| June, Year 6 | $6,487 |
-| September, Year 6 | $6,055 |
+| April, Year 6 | $8,238 |
+| August, Year 6 | $6,197 |
+| December, Year 6 | $5,548 |
+| March, Year 7 | $5,058 |

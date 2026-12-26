@@ -1,6 +1,6 @@
 # Quillon Crosses $1.00M Net Worth in December
 
-**Type:** ascent. **Status:** active. **Began:** November, Year 4.
+**Type:** ascent. **Status:** dormant. **Began:** November, Year 4.
 
 Rafa Quillon's net worth passed $100.0K earlier in the period and passed $1.00M in December, reaching $1.07M.
 

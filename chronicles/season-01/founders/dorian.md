@@ -9,31 +9,27 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$19.19M** |
-| Peak | $19.19M |
+| Net worth now | **$45.30M** |
+| Peak | $45.30M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund Ledger Rescue's cash engine, staff ops against combined demand across all products, scale Forge, and push Rescue quality up to cut single-product dependence.
-- **Next objective:** Close Rescue and Forge capacity gaps and hold ops staffing at combined demand.
-- **How they see themselves:** Ahead on paper and still hungry. Ledger Rescue's margins are real, but it's a single point of failure I haven't fixed yet.
+- **Strategy, in their words:** Fund equipment and ops headcount ahead of demand. Diversify profit beyond Rescue, scale Forge, and lift Rescue quality to reduce single-product risk.
+- **Next objective:** Clear the Rescue, Tallyframe and Forge backlogs, then grow Forge share.
+- **How they see themselves:** Richer than I've ever been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
 
 ## Lessons they recorded
 
-- Count ops staff against total demand, because headcount is shared across products.
-- Awareness decays monthly, so fund campaigns continuously rather than in bursts.
-- Trust is built in written contracts; a broken deal follows you for years.
-- Cheap capacity is worth buying while demand is ahead of supply. Staff it, or it sits idle.
-- Headcount is shared across products, so count ops staff against total demand, not one product at a time.
-- Shared ops headcount has to be sized against total demand across all products, not one product at a time.
-- Capacity that pays back in under two months is worth buying the moment demand outruns supply.
-- Shared ops headcount has to keep pace with combined demand, because each product's growth draws on the same pool of workers.
-- Shared ops headcount must be sized against combined demand across all products, not one product at a time.
-- Capacity buys only pay off once ops headcount is added to staff them.
+- Capacity that pays back in under two months is worth buying when demand outruns supply.
+- Size ops headcount and equipment together against combined demand; unstaffed capacity earns nothing.
+- One product carrying most of the profit is a single point of failure.
+- Contracts kept build trust; contracts broken stay broken.
+- Hiring ahead of demand costs a fraction of the margin it unlocks. Idle capacity without staff earns nothing.
+- Two live contracts with one partner is a bookkeeping mess. Check the contract list before agreeing to anything new.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $19.19M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $45.30M.
 
 ## Key moments
 
@@ -64,15 +60,19 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **January, Year 6**: Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266`
 - **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
 - **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
+- **November, Year 6**: Stroud Ledger Works passed $1.00M in monthly revenue. `EVT-00291`
+- **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
+- **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
+- **March, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00315`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 85 | June, Year 6: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 1 | 95 | March, Year 7: rejected my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | April, Year 6: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -85 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | -93 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -86,31 +86,29 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 
 > “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.” (January, Year 6)
 
+> “This year taught me that capacity without staff is just expensive furniture. Expect me to keep buying equipment that pays back fast, staffing it harder, and pushing Rescue's quality up. Market share is a weapon, and I'm sharpening it.” (January, Year 7)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| March, Year 1 | $4,667 |
-| June, Year 1 | $1,831 |
-| September, Year 1 | $9,284 |
+| April, Year 1 | $3,361 |
+| August, Year 1 | $2,724 |
 | December, Year 1 | $170.7K |
-| March, Year 2 | $364.4K |
-| June, Year 2 | $467.4K |
-| September, Year 2 | $771.4K |
+| April, Year 2 | $428.6K |
+| August, Year 2 | $621.5K |
 | December, Year 2 | $823.5K |
-| March, Year 3 | $1.02M |
-| June, Year 3 | $848.9K |
-| September, Year 3 | $972.7K |
+| April, Year 3 | $842.6K |
+| August, Year 3 | $957.0K |
 | December, Year 3 | $976.2K |
-| March, Year 4 | $887.5K |
-| June, Year 4 | $1.89M |
-| September, Year 4 | $3.73M |
+| April, Year 4 | $1.11M |
+| August, Year 4 | $3.02M |
 | December, Year 4 | $5.41M |
-| March, Year 5 | $5.95M |
-| June, Year 5 | $6.61M |
-| September, Year 5 | $7.46M |
+| April, Year 5 | $7.72M |
+| August, Year 5 | $6.53M |
 | December, Year 5 | $8.56M |
-| March, Year 6 | $12.97M |
-| June, Year 6 | $15.73M |
-| September, Year 6 | $19.19M |
+| April, Year 6 | $14.23M |
+| August, Year 6 | $17.12M |
+| December, Year 6 | $30.31M |
+| March, Year 7 | $45.30M |

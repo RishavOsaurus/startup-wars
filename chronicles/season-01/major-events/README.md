@@ -14,3 +14,4 @@
 - **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
 - **December, Year 5**: Rafa Quillon's net worth passed $1.00M, reaching $1.07M. `EVT-00257`
 - **January, Year 6**: Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266`
+- **November, Year 6**: Stroud Ledger Works passed $1.00M in monthly revenue. `EVT-00291`

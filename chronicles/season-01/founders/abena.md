@@ -9,31 +9,29 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$11.3K** |
+| Net worth now | **$3,815** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow slowly through written, non-overlapping partnerships checked against engine IDs. Raise quality before buying reach. Keep a cash buffer and keep every promise.
-- **Next objective:** Confirm o1019 on my engine, and keep k1028 and k1084 intact.
-- **How they see themselves:** Steady rather than flashy. This year was a recovery from a low base. My promises held, and trust is the asset I intend to keep building.
+- **Strategy, in their words:** Keep cash above $3,000 and build profit first. Restore R&D only when profit covers it. Grow through written, verified, non-overlapping partnerships.
+- **Next objective:** Reach positive monthly profit with R&D at zero, then rebuild quality toward 25.
+- **How they see themselves:** Steady and still small. Net worth has fallen to $3,862, but every promise held and my records are clean. Trust is the asset I am building.
 
 ## Lessons they recorded
 
-- Overlapping contracts cause more damage than slow growth.
-- A cash buffer lets a small business survive bad months.
-- Declining a clean-looking offer is correct when it overlaps a live contract. Check every existing end date before accepting.
-- Two parties can record the same contract differently. Verify each term against the engine record and its ID, not against a description in a message.
-- Spending on reach above margin burns cash without return. Stop paying for buyers you can't profit from.
-- Each party can hold a different record of the same contract. Confirm which party holds each contract ID before answering a status question.
-- Do not accept or act on an offer until its ID appears in my engine records. Messages describing an offer are not proof.
-- A message describing a contract is not proof. Confirm the ID on my own engine before I confirm anything in writing.
-- Stop paying for reach when each buyer's lifetime margin is below its acquisition cost. Demand is the limit, so raise quality before buying attention.
-- Reach bought above a buyer's lifetime margin burns cash. Raise quality first, then spend on attention.
+- Confirm every contract ID on my own engine before confirming anything in writing.
+- A partner's description of an offer is not proof; only my engine's records count.
+- Don't buy reach above a buyer's lifetime margin. Raise quality first.
+- Keep written records of every contract, since they are the only protection when trust breaks.
+- Keep promises and a cash buffer. Trust is slow to build and quick to lose.
+- Name the company id explicitly in make\_offer. A blank company field was the reason the last offer was rejected.
+- Quality work has to be paid for from profit or a clear buffer. When R&D pushes cash toward the floor, cut it before the buffer is gone.
+- R&D funded from a thin cash buffer pushed the company toward its floor. Fund quality work from profit.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $11.3K.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,815.
 
 ## Key moments
 
@@ -64,15 +62,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
 - **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
 - **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
+- **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
+- **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -22 | 75 | 0 | July, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -23 | 72 | 5 | December, Year 6: we agreed a partnership deal |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 39 | 15 | December, Year 5: we agreed a partnership deal |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 40 | 25 | January, Year 7: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -86,31 +86,29 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 > “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.” (January, Year 6)
 
+> “This year taught me that reach bought before quality burns cash, and that an unverified contract is not a contract. Rivals should expect me to grow slowly, confirm every deal in writing, and keep every promise. I'm in no hurry, but I'm not going away.” (January, Year 7)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| March, Year 1 | $5,541 |
-| June, Year 1 | $4,108 |
-| September, Year 1 | $2,968 |
+| April, Year 1 | $4,983 |
+| August, Year 1 | $3,319 |
 | December, Year 1 | $2,615 |
-| March, Year 2 | $2,256 |
-| June, Year 2 | $1,629 |
-| September, Year 2 | $1,420 |
+| April, Year 2 | $2,030 |
+| August, Year 2 | $1,416 |
 | December, Year 2 | $1,678 |
-| March, Year 3 | $2,640 |
-| June, Year 3 | $9,481 |
-| September, Year 3 | $12.6K |
+| April, Year 3 | $3,275 |
+| August, Year 3 | $11.4K |
 | December, Year 3 | $9,854 |
-| March, Year 4 | $8,916 |
-| June, Year 4 | $4,871 |
-| September, Year 4 | $7,658 |
+| April, Year 4 | $8,146 |
+| August, Year 4 | $6,740 |
 | December, Year 4 | $4,074 |
-| March, Year 5 | $13.2K |
-| June, Year 5 | $17.2K |
-| September, Year 5 | $14.5K |
+| April, Year 5 | $14.5K |
+| August, Year 5 | $15.1K |
 | December, Year 5 | $14.1K |
-| March, Year 6 | $14.3K |
-| June, Year 6 | $17.5K |
-| September, Year 6 | $11.3K |
+| April, Year 6 | $17.9K |
+| August, Year 6 | $14.3K |
+| December, Year 6 | $3,862 |
+| March, Year 7 | $3,815 |
