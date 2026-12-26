@@ -9,31 +9,28 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$46.5K** |
-| Peak | $63.8K |
+| Net worth now | **$358.9K** |
+| Peak | $358.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Lift Deal Desk quality to 50 with steady R&D, match capacity to demand, and grow reach through clean written partnerships while keeping cash above $8K.
-- **Next objective:** Hit Deal Desk quality 50 by March Y5 with company cash above $8K.
-- **How they see themselves:** Quicker than I was, but I waited too long. Steady profit won't catch Dorian, so I need to move faster and stop letting contracts and quality stall me.
+- **Strategy, in their words:** Raise Deal Desk to quality 50, keep capacity ahead of demand, and renew partnerships only by confirmed contract ID in writing.
+- **Next objective:** Deal Desk quality 50 by March Year 5, with company cash above $8K.
+- **How they see themselves:** Still behind Dorian, but cleaner. I'm done waiting: quality and capacity move together, and every deal gets confirmed in writing before I sign.
 
 ## Lessons they recorded
 
-- Settle overlapping contracts in writing before they cause confusion.
-- A duplicate offer creates more confusion than it saves time. Check existing contract IDs before sending anything.
-- Equity raised at the outsiders' quoted valuation costs less than stalling for a better price.
-- Decline duplicate renewal offers when an existing contract already covers the term.
-- Confirm each contract by ID in writing right after it is accepted, so partners never have to guess which terms are live.
-- Confirming each contract by ID in writing keeps partners aligned and avoids the confusion that duplicate offers create.
-- Confirm each live contract by ID in writing and check existing IDs before sending any new offer.
-- Being underestimated is useful only if I deliver on written promises, so the R&D numbers have to be shared before anyone asks twice.
-- Capacity expansion is cheap ($30 per unit). Staffing, not equipment, was the real bottleneck, so I should check the limiting factor before spending.
-- Check the real limiting factor before spending. Cheap capacity that matches demand beats idle R&D cash.
+- Check the limiting factor before spending; this year it was staffing, then equipment.
+- Confirm contract IDs in writing before every renewal.
+- Share progress reports before partners ask.
+- Decline duplicate offers and state the reason in writing.
+- Being underestimated only pays if you keep your written promises.
+- Declining a duplicate offer in writing, with the contract IDs that prove it, keeps partners aligned and costs nothing.
+- Renewals that run out on the calendar need an offer sent before expiry, not after.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $68.4K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $527.3K.
 
 ## Key moments
 
@@ -64,15 +61,17 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
 - **March, Year 4**: Quillon Advisory raised $10.0K from outside investors for 15.0% of the company. `EVT-00171`
 - **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
+- **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
+- **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 64 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 70 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | February, Year 5: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
-| [Abena Solheim](abena.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -82,31 +81,27 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 
 > “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.” (January, Year 4)
 
+> “This year taught me that being underestimated is a head start, but only if you deliver on written promises. Quillon's profits are real now. Dorian's ahead, sure. Expect me to move faster, hire sooner, and stop waiting on perfect terms. Watch quality hit 50 by March.” (January, Year 5)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| February, Year 1 | $6,509 |
-| April, Year 1 | $5,709 |
+| March, Year 1 | $6,062 |
 | June, Year 1 | $5,703 |
-| August, Year 1 | $20.3K |
-| October, Year 1 | $34.9K |
+| September, Year 1 | $25.2K |
 | December, Year 1 | $48.0K |
-| February, Year 2 | $53.6K |
-| April, Year 2 | $51.5K |
+| March, Year 2 | $61.0K |
 | June, Year 2 | $41.5K |
-| August, Year 2 | $11.1K |
-| October, Year 2 | $8,557 |
+| September, Year 2 | $9,857 |
 | December, Year 2 | $18.3K |
-| February, Year 3 | $28.1K |
-| April, Year 3 | $27.5K |
+| March, Year 3 | $45.8K |
 | June, Year 3 | $24.7K |
-| August, Year 3 | $30.6K |
-| October, Year 3 | $33.1K |
+| September, Year 3 | $32.6K |
 | December, Year 3 | $33.1K |
-| February, Year 4 | $28.9K |
-| April, Year 4 | $21.1K |
+| March, Year 4 | $29.1K |
 | June, Year 4 | $31.6K |
-| August, Year 4 | $35.9K |
 | September, Year 4 | $46.5K |
+| December, Year 4 | $234.5K |
+| February, Year 5 | $358.9K |

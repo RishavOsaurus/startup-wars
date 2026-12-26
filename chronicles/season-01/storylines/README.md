@@ -2,17 +2,18 @@
 
 ## Active
 
-- [Stroud and Quillon Finish Term, Then Re-sign](story-2-ties-dorian-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.
-- [Quillon Renews Plainwork Partnership for Another Term](story-3-ties-abena-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.
-- [Kaldor and Quillon's Partnership Ran Its Full Term](story-5-ties-ines-rafa.md) (alliance): The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.
-- [Quillon and Achterberg Extend Their Pact to Twelve Months](story-6-ties-meilin-rafa.md) (alliance): The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.
-- [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](story-7-ties-dorian-ines.md) (alliance): The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.
+- [Stroud and Quillon's Partnership Completes Full Term](story-2-ties-dorian-rafa.md) (alliance): The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.
+- [Quillon and Plainwork Sign New 12-Month Partnership](story-3-ties-abena-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.
+- [Achterberg Learning and Kestrel Analog Sign 12-Month Partnership](story-4-ties-ines-meilin.md) (alliance): Achterberg Learning and Kestrel Analog signed a 12-month partnership.
+- [Kaldor and Quillon's Partnership Completes Full Term](story-5-ties-ines-rafa.md) (alliance): The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.
 - [Achterberg's Breach Tests Solheim's Partnership Ties](story-11-feud-abena-meilin.md) (betrayal): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [Solheim and Kaldor's Partnership Ends in Mutual Breach](story-12-feud-abena-ines.md) (betrayal): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.
+- [Rafa Quillon's Net Worth Passes $100.0K](story-17-rise-rafa.md) (ascent): Rafa Quillon's net worth passed $100.0K, reaching $129.9K.
 
 ## Quiet
 
-- [Achterberg and Kaldor's Partnership Ran Its Full Term](story-4-ties-ines-meilin.md) (alliance): Kestrel Analog and Achterberg Learning signed a 12-month partnership.
+- [Quillon and Achterberg Extend Their Pact to Twelve Months](story-6-ties-meilin-rafa.md) (alliance): The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.
+- [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](story-7-ties-dorian-ines.md) (alliance): The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.
 - [The Rise of Dorian Stroud](story-9-rise-dorian.md) (ascent): Dorian Stroud's net worth passed $1.00M, reaching $1.05M.
 - [The Rise of Mei-Lin Achterberg](story-13-rise-meilin.md) (ascent): Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.
 

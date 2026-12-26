@@ -1,8 +1,8 @@
-# Kaldor and Quillon's Partnership Ran Its Full Term
+# Kaldor and Quillon's Partnership Completes Full Term
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Ines Kaldor and Rafa Quillon's partnership, signed in September as a 12-month deal, ran its full term.
+The agreement between Ines Kaldor and Rafa Quillon ran its full term, following a 12-month partnership between Kestrel Analog and Quillon Advisory.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory

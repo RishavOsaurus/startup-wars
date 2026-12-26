@@ -9,31 +9,27 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$3.73M** |
-| Peak | $3.73M |
+| Net worth now | **$5.35M** |
+| Peak | $5.41M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Ledger Rescue with staffed capacity leading demand, fund reach only where units can sell, keep contracts clean, and buy weakened rivals cheaply.
-- **Next objective:** Reach 400+ units of staffed capacity while holding monthly profit above $3K.
-- **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure.
+- **Strategy, in their words:** Keep staffed capacity ahead of Ledger Rescue demand, let reach follow capacity, and use spare cash to find and fund a second product before rivals do.
+- **Next objective:** Reach 675 staffed units while keeping monthly profit above $20K.
+- **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure, and I know it.
 
 ## Lessons they recorded
 
-- Judge rivals by what they do under contract, not by what they say.
-- Demand, not capacity, now limits sales, so reach spending pays before more staff or equipment does.
-- When demand is the bottleneck, marketing is the lever. Keep spending inside the profit floor and let clean partners carry the rest.
-- Staffed headroom, not demand, is the limit now. Add junior ops before buying more reach.
-- Capacity has to lead marketing. Reach spending only pays once there are units to sell.
-- Staffed headroom gates reach spending. Adding one junior ops is cheaper than losing sales to a bottleneck.
-- Equipment caps sales too, not just staff. Check both limits before buying reach.
-- Capacity and staffing must lead marketing, so every reach dollar should follow an added ops hire or equipment unit.
-- Staff and equipment have to move together. Each new ops hire buys about 45 units of headroom, and reach spending should follow that headroom.
-- Equipment and staffing must both lead demand. Check the tighter limit before buying reach.
+- Staff and equipment must lead demand; marketing follows whichever limit binds first.
+- Clean contracts keep partners. Broken ones follow you for years.
+- One product is a single point of failure. Diversify before it bites.
+- Cheap rivals with weak products stay cheap. Buy only when the price is clear.
+- Expansion costs about $30 per unit against roughly $200 margin, so capacity should lead demand rather than trail it.
+- Hiring is capped at five per action, so plan headcount in steps and check the batch limit first.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $3.73M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $5.35M.
 
 ## Key moments
 
@@ -63,8 +59,8 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -39 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | February, Year 5: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | -51 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -74,31 +70,27 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 
 > “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.” (January, Year 4)
 
+> “This year taught me that capacity wins fights before marketing does. Every dollar of reach needs headroom behind it. Expect me to keep Ledger Rescue ahead of demand and hunt for a second product. Mei-Lin should expect nothing from me but a long memory.” (January, Year 5)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| February, Year 1 | $6,138 |
-| April, Year 1 | $3,361 |
+| March, Year 1 | $4,667 |
 | June, Year 1 | $1,831 |
-| August, Year 1 | $2,724 |
-| October, Year 1 | $70.6K |
+| September, Year 1 | $9,284 |
 | December, Year 1 | $170.7K |
-| February, Year 2 | $317.5K |
-| April, Year 2 | $428.6K |
+| March, Year 2 | $364.4K |
 | June, Year 2 | $467.4K |
-| August, Year 2 | $621.5K |
-| October, Year 2 | $739.3K |
+| September, Year 2 | $771.4K |
 | December, Year 2 | $823.5K |
-| February, Year 3 | $1.06M |
-| April, Year 3 | $842.6K |
+| March, Year 3 | $1.02M |
 | June, Year 3 | $848.9K |
-| August, Year 3 | $957.0K |
-| October, Year 3 | $947.2K |
+| September, Year 3 | $972.7K |
 | December, Year 3 | $976.2K |
-| February, Year 4 | $886.7K |
-| April, Year 4 | $1.11M |
+| March, Year 4 | $887.5K |
 | June, Year 4 | $1.89M |
-| August, Year 4 | $3.02M |
 | September, Year 4 | $3.73M |
+| December, Year 4 | $5.41M |
+| February, Year 5 | $5.35M |

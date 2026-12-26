@@ -11,3 +11,4 @@
 - **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
+- **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`

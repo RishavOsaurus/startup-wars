@@ -9,31 +9,27 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$7,658** |
+| Net worth now | **$7,470** |
 | Peak | $12.6K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Tutor Circles quality and reach from thin profits, using company cash. Keep every partnership written, non-overlapping, and checked against my live list before any renewal.
-- **Next objective:** Get engine-confirmed break records for k487 and k515 with IDs and dates.
-- **How they see themselves:** Steady rather than flashy. Trust is slow to earn and my numbers are thin, but my promises hold.
+- **Strategy, in their words:** Keep Tutor Circles profitable on thin margins, avoid new spending, and grow only through written, non-overlapping partnerships. Settle nothing without engine records.
+- **Next objective:** Get confirmed status for k712 with Mei-Lin, and engine-confirmed break records for k487 and k515.
+- **How they see themselves:** Steady rather than flashy. The numbers went backwards this year, but my promises held, and I intend to earn trust back slowly.
 
 ## Lessons they recorded
 
-- A kept promise is worth more than a fast deal.
-- Check the live contract list before accepting any offer; a stale message can ask for a duplicate.
-- Never describe a commitment as a payment. State what cash is actually on hand before promising a settlement.
-- Fund penalties from company retained earnings before promising breaks; confirm each contract's end date against the live list before replying.
-- With $0 personal cash, I can't promise any penalty settlement; state what cash is actually on hand first.
-- A partner's account of which contracts are live can be wrong. Check the live list and state my own cash before any settlement.
-- Partners' accounts of live contracts can conflict. I verify against my own live list and state my actual cash before any settlement.
-- Check the live contract list before renewing; a renewal can duplicate a contract that is already running.
-- A partner's account of closed contracts is not a record. I verify against my live list and state my own cash before any settlement.
-- A partner's claim that a contract is closed, or still open, is not a record. Only the engine confirmation and my live list count.
+- Check the live contract list before renewing, because a renewal can duplicate a running contract.
+- A partner's account of contract status is not a record. Only engine confirmation and my own list count.
+- Don't promise settlements I can't fund from personal cash.
+- Written terms prevent confusion. Overlapping offers cost me more than slow growth.
+- A partner's list that differs from mine is a reason to pause, not to add a term. Overlapping offers hurt more than slow growth.
+- A partner's list that matches mine is a reason to keep going, not to add terms. Check the live list before any renewal.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $7,658.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $7,470.
 
 ## Key moments
 
@@ -61,15 +57,16 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
+- **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -19 | 75 | 0 | July, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -8 | 75 | 0 | July, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 80 | 42 | 0 | July, Year 4: broke our partnership contract |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 42 | 0 | July, Year 4: broke our partnership contract |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -79,31 +76,27 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 > “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (January, Year 4)
 
+> “This year taught me that a falling number can still mean a year of keeping promises. My net worth is down to $4,074, and I won't hide it. Expect slow, checked growth from me: written terms, no settlements without engine records, and Tutor Circles grown from profit, not hype.” (January, Year 5)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| February, Year 1 | $6,301 |
-| April, Year 1 | $4,983 |
+| March, Year 1 | $5,541 |
 | June, Year 1 | $4,108 |
-| August, Year 1 | $3,319 |
-| October, Year 1 | $2,585 |
+| September, Year 1 | $2,968 |
 | December, Year 1 | $2,615 |
-| February, Year 2 | $2,378 |
-| April, Year 2 | $2,030 |
+| March, Year 2 | $2,256 |
 | June, Year 2 | $1,629 |
-| August, Year 2 | $1,416 |
-| October, Year 2 | $1,825 |
+| September, Year 2 | $1,420 |
 | December, Year 2 | $1,678 |
-| February, Year 3 | $2,999 |
-| April, Year 3 | $3,275 |
+| March, Year 3 | $2,640 |
 | June, Year 3 | $9,481 |
-| August, Year 3 | $11.4K |
-| October, Year 3 | $11.8K |
+| September, Year 3 | $12.6K |
 | December, Year 3 | $9,854 |
-| February, Year 4 | $8,701 |
-| April, Year 4 | $8,146 |
+| March, Year 4 | $8,916 |
 | June, Year 4 | $4,871 |
-| August, Year 4 | $6,740 |
 | September, Year 4 | $7,658 |
+| December, Year 4 | $4,074 |
+| February, Year 5 | $7,470 |

@@ -1,6 +1,6 @@
 # Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals
 
-**Type:** alliance. **Status:** active. **Began:** September, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** September, Year 1.
 
 Kestrel Analog and Stroud Ledger Works signed a 12-month partnership, and the earlier Kaldor and Stroud agreement ran its full term.
 

@@ -1,6 +1,6 @@
 # Quillon and Achterberg Extend Their Pact to Twelve Months
 
-**Type:** alliance. **Status:** active. **Began:** July, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** July, Year 1.
 
 Quillon Advisory and Achterberg Learning signed a 12-month partnership in March after their earlier agreement ran its full term.
 

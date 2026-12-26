@@ -9,31 +9,28 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$22.5K** |
+| Net worth now | **$19.5K** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel profitable and cash-positive, hold personal reserves for exit fees, and fund the big idea from dependable dividends once retained earnings exist.
-- **Next objective:** Get Kestrel retained earnings above zero so a dividend can be paid.
-- **How they see themselves:** Still restless and dreaming big, but I respect small margins now. Kestrel pays its way; I want it to pay more, then fund the big idea from dependable cash.
+- **Strategy, in their words:** Keep Kestrel cash-positive, build a personal fee reserve from dividends, renew partnerships in writing, then fund the big idea from dependable cash.
+- **Next objective:** Reach $500 personal cash from Kestrel dividends without breaking any contract.
+- **How they see themselves:** Restless and still dreaming big, but I now respect small margins. Kestrel pays its way; I want it to fund the big idea from dependable cash.
 
 ## Lessons they recorded
 
-- Fix the books before chasing the big idea.
-- Counterparty claims of waived fees mean nothing; only the contract terms and my own cash settle a break.
-- A counterparty's payment doesn't close a contract on my books. Only my own cash and the engine's break action do.
-- Personal cash for exit fees has to exist before the break. If it doesn't, sell a sliver of equity rather than leave a contract open.
-- Dividends from retained cash can fund exit fees without diluting at a discount. Check that the cash exists before the break is queued.
-- Dividends need retained earnings, not just profit. Raise exit fees through a small equity sale before queuing a break.
-- Dividends need retained cash, and the cash must be checked before the break is queued.
-- Fees need personal cash on hand before the break is queued. A small equity sale is cheaper than leaving a contract open.
-- Confirm a break in the engine and send the confirmation before relying on it. Keep personal cash for fees before queuing any break.
-- A written renewal sent before expiry, citing the contract ID, is the cheapest way to keep a partnership alive.
+- Raise fee cash before queuing any break.
+- Check my own live contract list before trusting anyone's.
+- Renew partnerships in writing before expiry, citing the contract ID.
+- Ask whether a renewal replaces or stacks before accepting it.
+- Label figures carefully; sloppy numbers cost trust.
+- Dividends are capped by retained earnings, so reserves have to grow gradually from profit.
+- Ask whether a renewal replaces or stacks, and state it in the offer itself.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $23.4K.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $20.5K.
 
 ## Key moments
 
@@ -62,13 +59,15 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **July, Year 4**: Ines Kaldor sold 2.0% of Kestrel Analog to outside investors for $373. `EVT-00189`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
+- **October, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $210. `EVT-00199`
+- **November, Year 4**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00202`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Dorian Stroud](dorian.md) | 100 | 0 | 50 | April, Year 4: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 50 | September, Year 4: rejected my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 65 | November, Year 4: we agreed a partnership deal |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
@@ -84,31 +83,27 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 
 > “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.” (January, Year 4)
 
+> “This year taught me that big ideas need dependable cash underneath them, and that trust is lost in small paperwork. Rivals should expect me to stop promising fees I can't pay and to raise the cash first. The moonshot is still coming, funded from profit rather than hope.” (January, Year 5)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| February, Year 1 | $3,588 |
-| April, Year 1 | $2,957 |
+| March, Year 1 | $2,968 |
 | June, Year 1 | $3,225 |
-| August, Year 1 | $3,430 |
-| October, Year 1 | $3,616 |
+| September, Year 1 | $3,546 |
 | December, Year 1 | $3,748 |
-| February, Year 2 | $16.2K |
-| April, Year 2 | $21.4K |
+| March, Year 2 | $21.2K |
 | June, Year 2 | $21.4K |
-| August, Year 2 | $18.6K |
-| October, Year 2 | $15.5K |
+| September, Year 2 | $15.6K |
 | December, Year 2 | $17.5K |
-| February, Year 3 | $39.9K |
-| April, Year 3 | $38.7K |
+| March, Year 3 | $49.0K |
 | June, Year 3 | $12.4K |
-| August, Year 3 | $6,463 |
-| October, Year 3 | $14.0K |
+| September, Year 3 | $7,513 |
 | December, Year 3 | $18.0K |
-| February, Year 4 | $13.7K |
-| April, Year 4 | $10.3K |
+| March, Year 4 | $11.6K |
 | June, Year 4 | $20.3K |
-| August, Year 4 | $25.8K |
 | September, Year 4 | $22.5K |
+| December, Year 4 | $21.4K |
+| February, Year 5 | $19.5K |
