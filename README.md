@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $10.0K | none |
-| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $10.0K | none |
-| 3 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $10.0K | none |
-| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $10.0K | none |
-| 5 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $10.0K | none |
+| 1 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $5,703 | Quillon Advisory |
+| 2 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $4,911 | Achterberg Learning |
+| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $4,108 | Plainwork Learning |
+| 4 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $3,225 | Kestrel Analog |
+| 5 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $1,831 | Stroud Ledger Works |
 
 | | |
 |---|---|
-| Simulated date | January, Year 1 (0 months completed) |
-| Real time elapsed | 0h 00m 04s |
-| Real time remaining | 1h 59m 55s |
-| Active companies | 0 of 0 founded |
-| Total economic output | $0 |
+| Simulated date | June, Year 1 (6 months completed) |
+| Real time elapsed | 0h 05m 16s |
+| Real time remaining | 1h 54m 43s |
+| Active companies | 5 of 5 founded |
+| Total economic output | $17.5K |
 | Latest major event | none yet |
-| Last update | 2026-12-26T15:39:57.857Z |
+| Last update | 2026-12-26T15:45:09.442Z |
 
-**Storylines:** none yet ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Plainwork and Achterberg Lock Six-Month Education Partnership](chronicles/season-01/storylines/story-1-ties-abena-meilin.md) · [Quillon and Stroud Team Up for Three-Month Partnership](chronicles/season-01/storylines/story-2-ties-dorian-rafa.md) · [Quillon Advisory Links Plainwork in Second Short Deal](chronicles/season-01/storylines/story-3-ties-abena-rafa.md) · [Mei-Lin Achterberg and Ines Kaldor do business](chronicles/season-01/storylines/story-4-ties-ines-meilin.md) · [Ines Kaldor and Rafa Quillon do business](chronicles/season-01/storylines/story-5-ties-ines-rafa.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** none yet ([all](chronicles/season-01/updates))
+**Reports:** [update-001](chronicles/season-01/updates/update-001.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why
