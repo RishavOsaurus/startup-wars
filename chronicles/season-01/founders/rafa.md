@@ -9,31 +9,29 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$32.6K** |
+| Net worth now | **$29.1K** |
 | Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund R&D from retained cash to reach quality 50, then scale reach through clean partnerships. Avoid overpriced equity. Track runway monthly.
-- **Next objective:** Reach quality 50 by Year 4 while keeping company cash above $8K.
-- **How they see themselves:** Still quick and charming, but I waited too long. Steady profit won't catch Dorian, so I need to move faster.
+- **Strategy, in their words:** Fund R&D to quality 50 with equity at outsiders' valuation, then scale reach through clean written partnerships while keeping company cash above $8K.
+- **Next objective:** Reach quality 50 by the March review; keep company cash above $8K.
+- **How they see themselves:** Quicker than I was, but I waited too long. Steady profit won't catch Dorian, so I need to move faster and stop letting contracts and quality stall me.
 
 ## Lessons they recorded
 
-- Borrow for reach only when it pays back faster than waiting on profit.
-- Contracts that expire naturally carry no penalty, so confirm that in writing before a renewal conversation.
-- Quality is the ceiling on demand. Fund R&D before spending more on reach.
-- Quality caps demand, so R&D has to come before extra marketing spend.
-- Verbal renewal promises can be confused with live contracts. Always check contract IDs and terms against my own records before acting.
-- Verify contract IDs and offer IDs against my own records before acting on renewal messages.
-- Quality sets the demand ceiling, so R&D should come before more marketing spend.
-- Quality climbs cost cash every month. Track runway in months, not just monthly profit.
-- Raise equity at the valuation outsiders quote, not my own, so the cash funds quality instead of stalling.
-- A renewal is only real once it appears as an open offer with a matching ID and terms. Check both before accepting.
+- Quality sets the demand ceiling, so R&D is an investment, not overhead to trim.
+- Track runway in months, not monthly profit.
+- Raise equity at the valuation outsiders quote, not my own.
+- A renewal only counts as an open offer with matching ID and terms.
+- Settle overlapping contracts in writing before they cause confusion.
+- A duplicate offer creates more confusion than it saves time. Check existing contract IDs before sending anything.
+- Equity raised at the outsiders' quoted valuation costs less than stalling for a better price.
+- Decline duplicate renewal offers when an existing contract already covers the term.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $40.8K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $42.7K.
 
 ## Key moments
 
@@ -59,21 +57,28 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **April, Year 3**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00133`
 - **August, Year 3**: Quillon Advisory raised $8,000 from outside investors for 12.0% of the company. `EVT-00145`
 - **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
+- **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
+- **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
+- **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
+- **March, Year 4**: Quillon Advisory raised $10.0K from outside investors for 15.0% of the company. `EVT-00171`
+- **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 64 | 0 | 25 | September, Year 3: we agreed a partnership deal |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 3: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 38 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 69 | 0 | 35 | March, Year 4: broke a contract with Abena Solheim |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 76 | 0 | 40 | March, Year 4: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
 
 ## Said in public
 
 > “This year taught me that partnerships beat paid ads when everyone keeps their word, and that's how we stayed profitable. Next year, expect me to move faster. Deal Desk is heading for five clients a month, and I'll be watching for the next deal worth grabbing. Dorian's ahead for now, but not for long.” (January, Year 2)
 
 > “This year taught me that being underestimated only helps if I act on it. I waited too long and let cheap reach sit idle. Clear contracts are cheap insurance. Expect me to raise money in May and spend it quickly. Dorian's lead is real, but I intend to close the gap.” (January, Year 3)
+
+> “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.” (January, Year 4)
 
 ## Net worth
 
@@ -96,4 +101,7 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | April, Year 3 | $27.5K |
 | June, Year 3 | $24.7K |
 | August, Year 3 | $30.6K |
-| September, Year 3 | $32.6K |
+| October, Year 3 | $33.1K |
+| December, Year 3 | $33.1K |
+| February, Year 4 | $28.9K |
+| March, Year 4 | $29.1K |

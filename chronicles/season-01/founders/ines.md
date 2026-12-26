@@ -9,31 +9,28 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$7,513** |
+| Net worth now | **$11.6K** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel profitable through clean, non-overlapping partnerships and steady Tickwave quality gains. Fund the big idea only once cash flow is dependable.
-- **Next objective:** Get Achterberg and Quillon renewals confirmed, then return Kestrel to a monthly profit.
-- **How they see themselves:** Still restless and still dreaming big, but I now respect small margins. Kestrel pays its way, and I want it to pay more.
+- **Strategy, in their words:** Stabilise Kestrel's profit, close the abandoned contracts cleanly, keep cash for exit fees, then fund the big idea from dependable earnings.
+- **Next objective:** Close k469 and k487 this month, then confirm k515's status in writing.
+- **How they see themselves:** Still restless and dreaming big, but I respect small margins now. Kestrel pays its way; I want it to pay more, then fund the big idea from dependable cash.
 
 ## Lessons they recorded
 
-- Honest, steady partnerships hold up even when cash is thin.
-- Agree renewals early with a start date after the current contract ends, so the terms never overlap.
-- Agree renewals with a start date after the current contract ends, so terms never overlap.
-- Put the start date in the offer note, and only offer renewals that begin after the current contract ends.
-- Put the start date in the offer note so renewals never overlap.
-- Posting the offer ID and start date in writing removes the confusion that stalls a renewal.
-- Settle renewal start dates in writing before the offer is posted, so both sides agree the timeline before anything binds.
-- Check any offer against my full contract list, even when the other side says it was agreed.
-- Settle renewal dates in writing before posting, and check every offer against my full contract list, even when the other side says it's agreed.
-- Post offer IDs and start dates in writing, and check every offer against the full contract list before posting.
+- Check every offer against the full contract list, even when the other side says it's settled.
+- Confirm contract IDs and dates in writing before anything binds.
+- Keep cash for exit fees; a break you can't pay for leaves you stuck with the contract.
+- Fix the books before chasing the big idea.
+- Counterparty claims of waived fees mean nothing; only the contract terms and my own cash settle a break.
+- A counterparty's payment doesn't close a contract on my books. Only my own cash and the engine's break action do.
+- Personal cash for exit fees has to exist before the break. If it doesn't, sell a sliver of equity rather than leave a contract open.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $7,513.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $11.7K.
 
 ## Key moments
 
@@ -54,14 +51,18 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
 - **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
 - **September, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00151`
+- **October, Year 3**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00154`
+- **March, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $123. `EVT-00172`
+- **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
+- **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 35 | April, Year 3: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 45 | September, Year 3: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 91 | 0 | 25 | September, Year 3: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 40 | March, Year 4: we agreed a partnership deal |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 50 | October, Year 3: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 35 | October, Year 3: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 99 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
 ## Said in public
@@ -73,6 +74,8 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 > “This year taught me that a bold idea still needs paying customers. Tickwave is small, but it turns a profit and its quality is climbing. Expect me to keep swinging for a breakthrough, just with a steadier balance sheet. Watch Dorian; he is the one to beat.” (January, Year 2)
 
 > “This year taught me that a bold idea counts for nothing if my own books can't be trusted. Kestrel is small, honest and profitable. Expect me to fund the big idea once the cash flow holds, and expect me to look foolish first to get there.” (January, Year 3)
+
+> “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.” (January, Year 4)
 
 ## Net worth
 
@@ -95,4 +98,7 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | April, Year 3 | $38.7K |
 | June, Year 3 | $12.4K |
 | August, Year 3 | $6,463 |
-| September, Year 3 | $7,513 |
+| October, Year 3 | $14.0K |
+| December, Year 3 | $18.0K |
+| February, Year 4 | $13.7K |
+| March, Year 4 | $11.6K |

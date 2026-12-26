@@ -1,8 +1,8 @@
-# Kaldor and Quillon's Six-Month Deal Ran Its Term
+# Kaldor and Quillon's Partnership Ran Its Full Term
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Kestrel Analog and Quillon Advisory signed a six-month partnership that ran its full term, followed by a 12-month partnership in October (EVT-00026, EVT-00059, EVT-00100).
+Ines Kaldor and Rafa Quillon's partnership, signed in September as a 12-month deal, ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory
@@ -17,11 +17,12 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **December, Year 1**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00059`
 - **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 - **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
+- **October, Year 3**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00157`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $7,513 at the latest development.
-- Rafa Quillon: $5,476 when it began, $32.6K at the latest development.
+- Ines Kaldor: $3,088 when it began, $14.0K at the latest development.
+- Rafa Quillon: $5,476 when it began, $33.1K at the latest development.
 
 ## Public statements at the time
 

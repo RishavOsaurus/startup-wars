@@ -9,31 +9,29 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$972.7K** |
+| Net worth now | **$887.5K** |
 | Peak | $1.06M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Lift Ledger Rescue quality through R&D while holding profit near $4K. Add staff and capacity together, then widen reach and buy weaker services rivals.
-- **Next objective:** Reach Ledger Rescue quality 45 while keeping monthly profit near $3-4K.
-- **How they see themselves:** Still blunt and hungry, but I lead on paper with a thin cushion. The margins are finally real, and the next job is making them scale.
+- **Strategy, in their words:** Build Ledger Rescue to quality 50 and lead its category. Spend on reach only where staffed capacity exists, keep contracts clean, and buy weak rivals cheaply when they fail.
+- **Next objective:** Reach Ledger Rescue quality 50 while keeping monthly profit above $3K.
+- **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure.
 
 ## Lessons they recorded
 
-- Partners who deliver on every term are worth more than cheap promises.
-- Quality is now the cheapest lever once reach is saturated. Fund R&D from profit before raising marketing.
-- Quality is the cheapest lever once reach saturates, so fund R&D from profit before adding marketing.
-- Output is capped by staff as well as equipment. Check staffing before adding capacity spend.
-- Match capacity spend to real staffing headroom. Adding equipment without people wastes cash.
-- Demand that staff cannot serve is wasted reach. Check operations headroom before adding marketing or equipment.
-- Adding equipment without matching staff headroom wastes cash, so hire and expand together.
-- Once reach is partly saturated, shifting marketing money into R&D raises quality without adding new capacity or headcount.
-- Trimming marketing slightly while R&D rises keeps profit steady, as long as staffed capacity still covers demand.
-- Once reach is partly saturated, moving marketing money into R&D lifts quality without adding headcount.
+- Hire and add equipment together, or cash sits idle.
+- Once reach saturates, move marketing into R&D to lift quality.
+- Clean contracts beat cheap ones; partners who keep their word are worth more than discounts.
+- Demand sets capacity. Check staffed headroom before buying reach.
+- Judge rivals by what they do under contract, not by what they say.
+- Demand, not capacity, now limits sales, so reach spending pays before more staff or equipment does.
+- When demand is the bottleneck, marketing is the lever. Keep spending inside the profit floor and let clean partners carry the rest.
+- Staffed headroom, not demand, is the limit now. Add junior ops before buying more reach.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $970.6K.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $887.5K.
 
 ## Key moments
 
@@ -52,21 +50,26 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **March, Year 3**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00118`
 - **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
+- **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
+- **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
+- **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 35 | April, Year 3: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | -63 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | June, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -15 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Ines Kaldor](ines.md) | 100 | 0 | 40 | March, Year 4: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | -95 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | -26 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
 > “This year taught me awareness beats everything. Nobody buys what they've never heard of, so I bought reach and kept cash ahead of it. Expect me to tighten spending once margins justify it, then go shopping for weaker competitors. Watch the room; I am.” (January, Year 2)
 
 > “This year taught me that reach is the lever and quality caps everything. Rivals should expect Ledger Rescue to get better and reach more buyers, and I'll be buying in markets I know. I'm not waiting for permission.” (January, Year 3)
+
+> “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.” (January, Year 4)
 
 ## Net worth
 
@@ -89,4 +92,7 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | April, Year 3 | $842.6K |
 | June, Year 3 | $848.9K |
 | August, Year 3 | $957.0K |
-| September, Year 3 | $972.7K |
+| October, Year 3 | $947.2K |
+| December, Year 3 | $976.2K |
+| February, Year 4 | $886.7K |
+| March, Year 4 | $887.5K |

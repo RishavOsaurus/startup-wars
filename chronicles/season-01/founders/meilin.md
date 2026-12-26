@@ -9,31 +9,28 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$140.5K** |
+| Net worth now | **$118.5K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first, then compound. Hold marketing, grow reach through zero-cost partnerships, lift quality with steady R&D, and raise marketing only after a sustained profitable run-rate.
-- **Next objective:** Keep monthly profit positive at R&D $400 and lift quality from 36 toward 50.
-- **How they see themselves:** Profitable and steady, but still small. I trust my process more than my pace, and I won't spend margin until reach grows.
+- **Strategy, in their words:** Stay profitable at current budgets, grow reach through zero-cost partnerships, raise quality, and spend on marketing only after sustained profit.
+- **Next objective:** Keep monthly profit positive at R&D $400 and lift quality from 33 toward 50.
+- **How they see themselves:** Profitable and steady, still small. I trust my process over my pace, and I won't spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Reach and quality must improve together before marketing rises.
-- Idle cash is margin, not waste. Spending it before reach and quality improve would only buy awareness that decays.
-- Quality gains need steady R&D before reach is worth buying. Raise the cheap input first.
-- Renewals only after the current contract lapses, so no duplicate agreements.
-- Renew a partnership only once the old contract has lapsed, and price any penalty at what I could actually pay.
-- Idle cash is margin. Renewals wait for lapse, and penalties should be priced at what I can actually pay.
-- Confirm contract IDs and dates in writing before acting on them. Renewals wait for the old contract to lapse.
-- Renewals wait for the old contract to lapse, and contract IDs get confirmed in writing before any terms go live.
-- When awareness, not capacity, limits sales, extra production adds nothing. Spend on reach only after margin is proven.
-- Confirm renewal start dates in writing with both parties before the old contract lapses, and accept only after it has.
+- Confirm contract IDs and lapse dates in writing before accepting any renewal.
+- When awareness limits sales, extra capacity adds nothing; spend on reach only after margin is proven.
+- Match every offer against my own contract list, because counterparty lists can be stale.
+- A quiet month is a reason to wait, not to spend.
+- Discipline compounds slowly, but it survives.
+- Renewals should be tied to a specific contract ID in writing, not confirmed by memory.
+- Verbal renewal promises don't bind; only a written offer citing the contract ID does.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $140.5K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $118.5K.
 
 ## Key moments
 
@@ -50,21 +47,26 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **September, Year 2**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00095`
 - **September, Year 2**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00097`
 - **April, Year 3**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00133`
+- **October, Year 3**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00154`
+- **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
+- **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 45 | September, Year 3: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -15 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 86 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 50 | September, Year 3: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 93 | 0 | 50 | March, Year 4: broke a contract with Abena Solheim |
+| [Dorian Stroud](dorian.md) | -20 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 40 | March, Year 4: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 55 | October, Year 3: we agreed a partnership deal |
 
 ## Said in public
 
 > “This year taught me that a profitable month is not yet a strategy. Study Circles makes money, but few people in its market know it exists. Next year I will grow marketing in small steps. Rivals should expect patience rather than fireworks.” (January, Year 2)
 
 > “This year taught me that a profitable month is not a strategy; reach is. Expect slow, deliberate moves from me. I'll raise spending only after profit holds across months, and I'll keep partnerships clean and documented.” (January, Year 3)
+
+> “This year taught me that a renewal is only real once the old contract has lapsed and both sides have confirmed the ID in writing. Rivals should not expect sudden leaps from me. Expect steady quality gains, careful reach growth, and spending only once margin proves itself.” (January, Year 4)
 
 ## Net worth
 
@@ -87,4 +89,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | April, Year 3 | $169.0K |
 | June, Year 3 | $136.5K |
 | August, Year 3 | $133.3K |
-| September, Year 3 | $140.5K |
+| October, Year 3 | $134.3K |
+| December, Year 3 | $115.3K |
+| February, Year 4 | $116.1K |
+| March, Year 4 | $118.5K |

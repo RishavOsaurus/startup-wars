@@ -2,7 +2,7 @@
 
 **Type:** alliance. **Status:** active. **Began:** September, Year 2.
 
-Plainwork Learning and Achterberg Learning signed a 12-month partnership in September, and the Solheim and Achterberg agreement ran its full term (EVT-00095, EVT-00098).
+Abena Solheim and Mei-Lin Achterberg's partnership ran its full term, and Plainwork Learning then signed a 12-month partnership with Achterberg Learning in October.
 
 **Founders:** [Abena Solheim](../founders/abena.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Plainwork Learning, Achterberg Learning
@@ -16,11 +16,12 @@ Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-0
 - **September, Year 2**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00095`
 - **September, Year 2**: The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term. `EVT-00098`
 - **September, Year 3**: The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term. `EVT-00152`
+- **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
 
 ## Money
 
-- Abena Solheim: $1,416 when it began, $12.6K at the latest development.
-- Mei-Lin Achterberg: $105.5K when it began, $140.5K at the latest development.
+- Abena Solheim: $1,416 when it began, $11.8K at the latest development.
+- Mei-Lin Achterberg: $105.5K when it began, $134.3K at the latest development.
 
 ## Public statements at the time
 

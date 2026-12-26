@@ -9,31 +9,28 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$12.6K** |
+| Net worth now | **$8,916** |
 | Peak | $12.6K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Tutor Circles quality with steady R&D, add awareness modestly, and keep every partnership dated and non-overlapping against the live contract list.
-- **Next objective:** Get o482 accepted by Ines and settle Mei-Lin's October Year 3 start in writing.
-- **How they see themselves:** Steady rather than flashy. Trust is slow to earn, and I'm keeping my promises, though the numbers are thin and Tutor Circles needs to improve.
+- **Strategy, in their words:** Keep every partnership written, non-overlapping and cleanly released. Grow Tutor Circles quality and reach steadily, and protect reputation over speed.
+- **Next objective:** Break k469 and k487 once the $200 is on hand and Ines confirms her side in writing.
+- **How they see themselves:** Steady rather than flashy. Trust is slow to earn and my numbers are thin, but my promises hold.
 
 ## Lessons they recorded
 
-- Correct errors plainly and quickly.
-- Awareness, not capacity, limits Tutor Circles.
-- Renewals that overlap a live contract invite confusion, so time each offer to the contract's end date.
-- Clear figures and tidy contract timing matter more than speed; mixing up a rival's numbers cost trust.
-- Check each renewal's start date against the live contract list before accepting, so offers don't overlap.
-- Check start dates against today's date and the live list before accepting; a stale offer is a bad offer.
-- Expired offers go stale fast. Check each offer ID against the live list and today's date before acting on it.
-- Before posting an offer, check whether an accepted one is already a live contract, so the terms don't overlap.
-- Confirm agreed terms in writing against the existing offer ID before reposting, so nothing overlaps a live contract.
-- Check each renewal's start date against the live contract list before reposting, so offers never overlap a running contract.
+- Check the live contract list before posting any offer.
+- Confirm terms in writing against the existing offer ID.
+- Overlapping contracts cost more trust than slow growth saves.
+- A kept promise is worth more than a fast deal.
+- Check the live contract list before accepting any offer; a stale message can ask for a duplicate.
+- Never describe a commitment as a payment. State what cash is actually on hand before promising a settlement.
+- Fund penalties from company retained earnings before promising breaks; confirm each contract's end date against the live list before replying.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $12.6K.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $8,916.
 
 ## Key moments
 
@@ -54,21 +51,26 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **June, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00140`
 - **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
 - **September, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00151`
+- **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
+- **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
+- **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 50 | September, Year 3: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 66 | 25 | 10 | March, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 23 | 25 | September, Year 3: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 20 | 30 | October, Year 3: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
 
 ## Said in public
 
 > “This year taught me that trust compounds slowly, and cheap growth comes from honest partnerships, not ad spend. We're small and profitable. Expect us to keep improving Tutor Circles and refer only where a family truly fits.” (January, Year 2)
 
 > “This year taught me that a clean contract is worth more than a fast one. I sent a duplicate offer and had to apologise, and I'm still rebuilding Ines's trust after July. Net worth is down to $1,678, so I'm not claiming progress yet. Expect slow, careful growth: more awareness, better quality, and no promises I can't keep.” (January, Year 3)
+
+> “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (January, Year 4)
 
 ## Net worth
 
@@ -91,4 +93,7 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | April, Year 3 | $3,275 |
 | June, Year 3 | $9,481 |
 | August, Year 3 | $11.4K |
-| September, Year 3 | $12.6K |
+| October, Year 3 | $11.8K |
+| December, Year 3 | $9,854 |
+| February, Year 4 | $8,701 |
+| March, Year 4 | $8,916 |
