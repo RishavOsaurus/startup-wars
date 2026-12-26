@@ -1,4 +1,5 @@
 import { World, clamp } from './engine/world.ts';
+import { execute } from './engine/actions.ts';
 
 /** One-off event, applied with --trigger-break when resuming a run. Moves no money. */
 export function triggerBreak(w: World, founderId: string): void {
@@ -56,5 +57,26 @@ export function triggerTakeover(w: World): void {
   const n = Math.min(dorian.shares.dorian ?? 0, Math.round(w.totalShares(dorian) * 0.05));
   dorian.shares.dorian = (dorian.shares.dorian ?? 0) - n; dorian.shares.ines = (dorian.shares.ines ?? 0) + n;
   w.event('anomaly', 3, `${w.fname('ines')} took a 5% stake in ${dorian.name} out of ${w.fname('dorian')}'s shares.`, ['ines', 'dorian'], [dorian.id], { pct: 5 });
+  w.revalue();
+}
+
+/** Fourth one-off event set, applied with --trigger-break breach. Any money moved goes through the ordinary ledger. */
+export function triggerBreach(w: World): void {
+  const dorian = w.owned('dorian').sort((a, b) => b.valuation - a.valuation)[0], old = w.owned('ines').sort((a, b) => b.valuation - a.valuation)[0], p = old?.products.find(x => x.active);
+  if (!dorian || !old || !p) throw new Error('Ines and Dorian each need an active company');
+  const buyers = (x: { market: string }) => { const m = w.s.markets[x.market]!; return m.size / m.refPrice; };
+  let lost = 0;
+  for (const x of dorian.products) if (x.active) { lost += x.awareness * 0.35 * buyers(x); x.awareness *= 0.65; x.quality = clamp(x.quality - 12, 5, 98); }
+  dorian.reputation = clamp(dorian.reputation - 25, 0, 100);
+  w.event('anomaly', 3, `An unexpected data breach at ${dorian.name} drove away about ${Math.round(lost).toLocaleString('en-US')} customers.`, ['dorian'], [dorian.id]);
+
+  const capital = Math.floor(w.ledger.balance('f:ines') * 0.7);
+  const r = execute(w, 'ines', { type: 'found_company', name: 'Kestrel Energy', tagline: 'Power that keeps time with your day', description: 'Home batteries that charge when power is cheap and run the house when it is not.', market: 'energy', capital, product_name: 'Daybank', segment: 'mainstream', price: 150, quality_tier: 4, equipment_budget: Math.floor(capital * 0.4) });
+  if (!r.ok) throw new Error(r.detail);
+  const c = Object.values(w.s.companies).find(x => x.name === 'Kestrel Energy')!, q = c.products[0]!;
+  q.quality = 85; q.launchMonth = w.s.month; q.capacity = Math.max(q.capacity, 40_000); c.reputation = 75; c.breakthroughs = 2;
+  q.awareness = clamp(q.awareness + lost * 0.6 / buyers(q), 0, 0.98); p.awareness = clamp(p.awareness + lost * 0.4 / buyers(p), 0, 0.98);
+  c.staff.push({ role: 'operations', level: 'senior', count: 110, salaryMult: 1 });
+  w.event('anomaly', 3, `Many of those customers moved to Ines Kaldor's ${old.name} and to the new ${c.name}, whose first product, ${q.name}, opened to strong demand.`, ['ines', 'dorian'], [old.id, c.id, dorian.id]);
   w.revalue();
 }
