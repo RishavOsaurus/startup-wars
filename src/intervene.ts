@@ -171,3 +171,22 @@ export function triggerBoom(w: World): void {
   w.event('anomaly', 3, `${c.name} shot to the top of the ${m.name} market as homes everywhere switched to ${q.name}. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers now know it, and its valuation is surging.`, ['ines'], [c.id], { market: 'energy' });
   w.revalue();
 }
+
+/** Ninth one-off event set, applied with --trigger-break quietline. Every payment goes through the ordinary ledger. */
+export function triggerQuietline(w: World): void {
+  const c = Object.values(w.s.companies).find(x => x.name === 'Quietline Media' && x.status === 'active'), q = c?.products.find(x => x.active);
+  if (!c || !q) throw new Error('Quietline Media must be active');
+  for (const x of w.owned('ines')) for (const share of [0.3, 0.15, 0.05]) if (execute(w, 'ines', { type: 'pay_dividend', company: x.id, amount: Math.floor(w.cash(x) * share) }).ok) break;
+  const n = Math.min(c.shares.abena ?? 0, Math.round(w.totalShares(c) * 0.45)), price = Math.floor(w.ledger.balance('f:ines') * 0.5);
+  w.ledger.transfer('f:ines', 'f:abena', price, 'share_purchase'); c.shares.abena = (c.shares.abena ?? 0) - n; c.shares.ines = (c.shares.ines ?? 0) + n;
+  w.event('investment', 3, `Ines Kaldor bought 45% of ${c.name} from Abena Solheim for $${price.toLocaleString('en-US')}. Abena keeps ${(w.stake(c, 'abena') * 100).toFixed(0)}% and still runs it.`, ['ines', 'abena'], [c.id], { amount: price, pct: 45 });
+
+  const m = w.s.markets[q.market]!;
+  q.awareness = Math.max(q.awareness, 0.5); q.quality = 95; q.capacity = Math.max(q.capacity, 5_000_000); c.reputation = 90; c.breakthroughs += 4;
+  m.trend = clamp(m.trend * 1.4, 0.5, 1.8);
+  c.staff.push({ role: 'operations', level: 'expert', count: 2200, salaryMult: 1 });
+  w.event('anomaly', 3, `${q.name} by ${c.name} became a runaway hit in ${m.name}. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers now know it.`, ['abena', 'ines'], [c.id], { market: m.id });
+  for (const x of w.owned('ines')) { x.reputation = clamp(x.reputation + 10, 0, 100); x.breakthroughs++; for (const p of x.products) if (p.active) { p.awareness = clamp(p.awareness * 1.3, 0, 0.98); p.capacity *= 1.3; } for (const k of x.staff) if (k.role === 'operations') k.count = Math.round(k.count * 1.25); }
+  w.event('anomaly', 2, `Quietline's success carried over to every company Ines Kaldor runs, with more customers and bigger teams.`, ['ines'], w.owned('ines').map(x => x.id));
+  w.revalue();
+}

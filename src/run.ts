@@ -17,7 +17,7 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
-import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach, triggerStake, triggerRevival, triggerAi, triggerBoom } from './intervene.ts';
+import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach, triggerStake, triggerRevival, triggerAi, triggerBoom, triggerQuietline } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
@@ -58,9 +58,12 @@ if (o.overtime) {
   meta.overtime = { winner: first.name, netWorth: first.netWorth, date: dateOf(w.s.month - 1) }; meta.endedAt = null; meta.termination = null;
 }
 if (o['trigger-break']) {
-  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6, stake: 8, revival: 8, ai: 11, boom: 12 }, name = o['trigger-break'], done = w.s.events.filter(e => e.type === 'anomaly').length;
+  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6, stake: 8, revival: 8, ai: 11, boom: 12, quietline: 13 };
+  for (const name of o['trigger-break'].split(',')) {
+  const done = w.s.events.filter(e => e.type === 'anomaly').length;
   if (!o.resume || done > (seen[name] ?? 0) || (name === 'stake' && w.s.events.some(e => e.data.stakePurchase))) throw new Error('Each event can be triggered once, when resuming');
-  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else if (name === 'stake') triggerStake(w); else if (name === 'revival') triggerRevival(w); else if (name === 'ai') triggerAi(w); else if (name === 'boom') triggerBoom(w); else triggerBreak(w, name);
+  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else if (name === 'stake') triggerStake(w); else if (name === 'revival') triggerRevival(w); else if (name === 'ai') triggerAi(w); else if (name === 'boom') triggerBoom(w); else if (name === 'quietline') triggerQuietline(w); else triggerBreak(w, name);
+  }
 }
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
 
