@@ -9,63 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.10B** |
-| Peak | $1.10B |
-
-## The journey
-
-Dorian Stroud opened in January Year 1 by founding Stroud Ledger Works in Professional Services, planning to sell Ledger Rescue at $300 (EVT-00003), from a $10.0K start. Its net worth passed $100.0K in November Year 1 (EVT-00055) and $1.00M in January Year 3 (EVT-00111), a climb built on a string of partnerships with Quillon Advisory and Kestrel Analog (EVT-00014, EVT-00041). Passing $10.00M followed in January Year 6 (EVT-00266).
-
-The second act came from new products. Tallyframe, priced at $40, arrived in April Year 5 (EVT-00224), and Forge Ledger, priced at $200, in June Year 5 (EVT-00231). Dorian's net worth passed $100.00M in July Year 7 (EVT-00334), after a $150.0K dividend that month (EVT-00333). The road was not clean. Dorian paid a $500 penalty for breaking a contract with Quillon (EVT-00323), a $1,000 penalty followed in December Year 7 (EVT-00358), and a service outage dented reputation in November Year 8 (EVT-00409).
-
-Staffing and capacity carried the company's final stretch. Monthly revenue passed $10.00M in June Year 9 (EVT-00456), and a $7.70M expansion for Forge Ledger followed in September (EVT-00470). Net worth passed $1.00B in September Year 9, reaching $1.10B (EVT-00479), ending the 105-month experiment above its $1.00B goal. Dorian finished with $48.26M in lifetime profit and $31.14M in last monthly revenue. Dorian's own words capture the shift: "capacity without staff is just expensive furniture," stated in January Year 7.
-
-Confirmed: the figures and event references above come from the supplied record. Analysis: the late gains tracked staffing catching up with capacity, though the record alone cannot prove cause.
+| Net worth now | **$1.57B** |
+| Peak | $1.57B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund equipment and operations staff so all three products serve demand. Forge's margin is the biggest lever. Keep Rescue profitable and every contract exact.
-- **Next objective:** Add capacity for Forge Ledger and staff to match demand by year end.
-- **How they see themselves:** Richest I've been and still hungry. Rescue carries too much of the profit, and fixing that is the job. Staffing is the choke point, not demand.
+- **Strategy, in their words:** Close the operations gap in Forge, Rescue and Tallyframe, spread margin across the lineup, and open new categories with breakthroughs. Keep partnership dates explicit and non-overlapping.
+- **Next objective:** Push Tallyframe aware buyers past 800K by year end.
+- **How they see themselves:** Richest I've been and still hungry. Profit is strong, but Rescue carries too much of it, and margins need to spread across the lineup. Demand isn't the problem. Execution is.
 
 ## Lessons they recorded
 
-- Check reported hire limits before planning; rejected actions change nothing.
-- Never overstate a penalty claim. Trust lost that way is hard to win back.
-- Per-action hire caps mean large staffing gaps close over several months. Stack hires across actions and track the constraint each month.
-- Per-action hire caps mean large staffing gaps close over several months; stack hires across actions and track the binding constraint each month.
-- Per-action hire caps can be stacked in one month to close large gaps faster.
-- Per-action hire caps can be stacked in one month to close large gaps faster, provided cash covers the payroll.
-- Per-action hire caps can be stacked in one month, but payroll and one-off hiring costs must be checked against profit first.
-- Check the binding constraint each month: equipment now limits sales, not staff. Also, cite contract IDs exactly.
-- Stacked hires close large staffing gaps in one month when payroll and hiring cost are covered by profit.
-- Once staffing is fixed, equipment becomes the binding constraint. Re-check the limiter each month, and size capacity from the unmet-demand gap times the per-unit expansion cost.
+- Acquisition payback beats single-product margin; move capacity and awareness together.
+- Put dates and penalties in the offer note, since the engine does not set start dates. Keep renewals from overlapping live contracts.
+- Per-worker margin dwarfs junior pay, so hire ahead of the gap in stacks rather than trickling in.
+- Ambiguous dates in an offer note cost a deal. State the start and end days exactly, and check that they don't overlap live contracts.
+- Renewal offers need an explicit with\_company field; a missing one causes rejection. Ambiguous dates cost trust with partners.
+- Headcount can outrun demand. Check units per worker against actual sales before hiring.
+- Check overlaps against every live contract before offering, and state start and end dates explicitly.
+- Hiring to fill a measured gap in units per worker pays back quickly, but only after checking unit demand against staffing.
+- Hire in large stacks against measured unit gaps; the per-worker margin makes small trickles a waste.
+- Demand gaps measured per worker justify large hiring stacks, but awareness spending only pays once staff can serve the extra demand.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $1.10B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $1.64B.
 
 ## Key moments
 
-- **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
-- **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
-- **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
-- **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
-- **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
-- **August, Year 4**: Stroud Ledger Works passed $100.0K in monthly revenue. `EVT-00193`
-- **March, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00220`
-- **April, Year 5**: Stroud Ledger Works announced Tallyframe, a Technology product priced at $40. `EVT-00224`
-- **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
-- **June, Year 5**: Stroud Ledger Works announced Forge Ledger, a Manufacturing product priced at $200. `EVT-00231`
-- **October, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00248`
-- **January, Year 6**: Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266`
-- **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
-- **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
-- **November, Year 6**: Stroud Ledger Works passed $1.00M in monthly revenue. `EVT-00291`
-- **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
-- **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
-- **March, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00315`
-- **April, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00317`
 - **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
 - **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
 - **July, Year 7**: Stroud Ledger Works put $700.0K into new capacity for Forge Ledger. `EVT-00331`
@@ -92,19 +63,36 @@ Confirmed: the figures and event references above come from the supplied record.
 - **September, Year 9**: Stroud Ledger Works put $7.70M into new capacity for Forge Ledger. `EVT-00470`
 - **September, Year 9**: Stroud Ledger Works put $580.0K into new capacity for Ledger Rescue. `EVT-00472`
 - **September, Year 9**: Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479`
+- **October, Year 9**: A marketing push built on customer trust helped Kestrel Analog win over about 57,441 buyers from Stroud Ledger Works. `EVT-00480`
+- **October, Year 9**: Ines Kaldor took a 5% stake in Stroud Ledger Works out of Dorian Stroud's shares. `EVT-00481`
+- **October, Year 9**: Stroud Ledger Works put $800.0K into new capacity for Forge Ledger. `EVT-00484`
+- **December, Year 9**: Stroud Ledger Works put $600.0K into new capacity for Tallyframe. `EVT-00494`
+- **December, Year 9**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495`
+- **January, Year 10**: Stroud Ledger Works put $1.50M into new capacity for Forge Ledger. `EVT-00510`
+- **January, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00514`
+- **February, Year 10**: Stroud Ledger Works put $1.50M into new capacity for Tallyframe. `EVT-00521`
+- **February, Year 10**: Stroud Ledger Works put $2.00M into new capacity for Forge Ledger. `EVT-00523`
+- **February, Year 10**: Stroud Ledger Works put $600.0K into new capacity for Ledger Rescue. `EVT-00524`
+- **April, Year 10**: An unexpected data breach at Stroud Ledger Works drove away about 225,000 customers. `EVT-00534`
+- **April, Year 10**: Many of those customers moved to Ines Kaldor's Kestrel Analog and to the new Kestrel Energy, whose first product, Daybank, opened to strong demand. `EVT-00536`
+- **April, Year 10**: Stroud Ledger Works put $1.60M into new capacity for Tallyframe. `EVT-00543`
+- **April, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00547`
+- **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
+- **July, Year 10**: Stroud Ledger Works paid a $8.00M dividend. `EVT-00578`
+- **August, Year 10**: Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40. `EVT-00584`
+- **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
+- **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 9: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | August, Year 10: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 28 | 59 | 45 | September, Year 9: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 49 | 59 | 60 | September, Year 10: rejected my partnership offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
-
-> “This year taught me awareness beats everything. Nobody buys what they've never heard of, so I bought reach and kept cash ahead of it. Expect me to tighten spending once margins justify it, then go shopping for weaker competitors. Watch the room; I am.” (January, Year 2)
 
 > “This year taught me that reach is the lever and quality caps everything. Rivals should expect Ledger Rescue to get better and reach more buyers, and I'll be buying in markets I know. I'm not waiting for permission.” (January, Year 3)
 
@@ -119,6 +107,8 @@ Confirmed: the figures and event references above come from the supplied record.
 > “This year taught me that margin comes from staffing and capacity, not from grabbing it in the room. Rivals should expect more Forge and Tallyframe volume, fewer loose claims, and a company that stops leaning on Rescue. I'm still hungry, and the room is still in sight.” (January, Year 8)
 
 > “This year taught me demand is worthless until you can serve it. Rescue pays the bills, but staffing holds us back. Expect us to fill every seat we can and keep scaling Forge and Tallyframe. Expect my margins to tighten and my contracts to get cleaner.” (January, Year 9)
+
+> “This year taught me the market rewards whoever keeps capacity ahead of demand, and punishes sloppy paperwork. I'm at $1.49 billion and not slowing down. Expect Forge margins to climb, Rescue to shrink as a share of profit, and me to keep closing the gap at the top.” (January, Year 10)
 
 ## Net worth
 
@@ -146,3 +136,6 @@ Confirmed: the figures and event references above come from the supplied record.
 | November, Year 8 | $169.16M |
 | April, Year 9 | $175.56M |
 | September, Year 9 | $1.10B |
+| February, Year 10 | $831.16M |
+| July, Year 10 | $894.01M |
+| September, Year 10 | $1.57B |

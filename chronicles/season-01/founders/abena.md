@@ -9,39 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$696** |
+| Net worth now | **$0** |
 | Peak | $18.9K |
-
-## The journey
-
-Abena Solheim began with $10.0K and, in January, Year 1, founded Plainwork Learning in Education with $6,000, planning to sell Tutor Circles at $50 (EVT-00001). This is a confirmed account drawn from the record. Plainwork signed partnerships early and often, including with Achterberg Learning, Quillon Advisory and Kestrel Analog (EVT-00011, EVT-00015, EVT-00042), but several agreements broke down. Mei-Lin Achterberg broke a contract in June, Year 2 (EVT-00087), and Ines Kaldor broke one in March, Year 4, paying a $100 penalty (EVT-00173). Achterberg and Kaldor broke further terms in July, Year 4 (EVT-00188, EVT-00190, EVT-00191), Kaldor did so again in Year 8 (EVT-00378, EVT-00382), and Rafa Quillon broke a contract in September, Year 9 (EVT-00477).
-
-Net worth swung sharply. In January, Year 3, Abena wrote, "Net worth is down to $1,678, so I'm not claiming progress yet." A year later it had grown "from $1,678 to $9,854." By January, Year 5, it had fallen back to $4,074. Plainwork peaked at $18.9K and finished at $696, its lowest figure. In January, Year 9, Abena concluded that "clean records are necessary but not sufficient." The company's lifetime profit stands at -$3,987, with last monthly revenue of $64, and Plainwork finished fifth of five while remaining active.
-
-Analysis: Abena's careful contract habits protected the record but did not generate growth. With each buyer wanting only 0.03 units a month, the product appears to have lacked the fit its lessons say it needed before reach could help.
 
 ## Where they stand
 
-- **Strategy, in their words:** Protect runway while R&D lifts Tutor Circles quality. Expand marketing or capacity only after several months of steady sales. Accept only offers verified on my list.
-- **Next objective:** Keep runway above three months and raise Tutor Circles quality above 5.
-- **How they see themselves:** Small and rebuilding, with steady partners and clean records. Trust is accumulating, but trust alone does not fill orders. The product has to earn its place.
+- **Strategy, in their words:** Keep R&D running to lift Tutor Circles quality, hold runway near three months through small loans, avoid marketing until sales are steady, honor only written, non-overlapping terms.
+- **Next objective:** Lift Tutor Circles quality above 5 while keeping runway near three months.
+- **How they see themselves:** Small and rebuilding, with clean records and steady partners. Trust is accumulating, but the product has to earn its place before the rest follows.
 
 ## Lessons they recorded
 
-- Clean records protect deals, but a product selling nine units a month needs fixing first.
-- A relayed offer is not an offer until it shows on my own list with a matching ID. Partnerships also need a product that fits.
-- A relayed offer ID needs to appear on my own list before I act. Renewals need a written contract list first.
-- A relayed offer ID is only real once it appears on my own list. Renewals also need written terms before the old contract lapses.
-- Check a renewal's contract ID against my own list before relying on the counterparty's record. Here the ID they cited did not match my list.
-- Marketing at this scale buys almost no buyers when each wants 0.03 units a month. Product fit comes before reach.
-- With demand this thin, cash runway matters more than reach. Fix product fit before spending to find buyers.
-- Lower R&D extends runway, but quality is the constraint. Cutting spend too far stalls the only lever that fixes product fit.
-- Trimming R&D is a runway tool, not a stop. Quality is the only lever that fixes product fit, so I'm keeping a reduced budget running.
-- Trimming R&D is a runway tool, not a stop. Quality is the only lever that fixes product fit, so I keep a reduced budget running.
+- Don't buy reach until sales are steady; marketing without product fit loses money.
+- Written, non-overlapping terms protect both sides, and keeping promises earns the trust that lasts.
+- Borrowing a small amount buys runway without cutting the R&D that quality depends on.
+- Contract k1869 doesn't appear in my records, so Rafa's renewal stays unverified until it arrives as a written offer with its ID.
+- Quality can only be fixed by sustained R&D, and cutting it to zero leaves the product stuck.
+- Small borrowing buys runway without cutting the R&D that quality depends on.
+- An offer that overlaps an existing written contract needs checking before it's accepted, even from a trusted partner.
+- Matching both ledgers before accepting any offer protects both sides, and an offer without a verifiable ID is not an offer.
+- Runway is adequate for now, so borrowing should wait until cash falls toward three months of burn.
+- Borrowing small amounts at the three-month threshold protects R&D without starving the product.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $696.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $0.
 
 ## Key moments
 
@@ -84,19 +76,18 @@ Analysis: Abena's careful contract habits protected the record but did not gener
 - **March, Year 9**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00435`
 - **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
 - **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
+- **April, Year 10**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -67 | 100 | 0 | May, Year 8: broke our partnership contract |
-| [Dorian Stroud](dorian.md) | -84 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 34 | 45 | March, Year 9: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 60 | 25 | 60 | September, Year 9: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -52 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 31 | 60 | April, Year 10: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 58 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that trust compounds slowly, and cheap growth comes from honest partnerships, not ad spend. We're small and profitable. Expect us to keep improving Tutor Circles and refer only where a family truly fits.” (January, Year 2)
 
 > “This year taught me that a clean contract is worth more than a fast one. I sent a duplicate offer and had to apologise, and I'm still rebuilding Ines's trust after July. Net worth is down to $1,678, so I'm not claiming progress yet. Expect slow, careful growth: more awareness, better quality, and no promises I can't keep.” (January, Year 3)
 
@@ -111,6 +102,8 @@ Analysis: Abena's careful contract habits protected the record but did not gener
 > “This year taught me that a small, verified contract beats a large, vague promise. Demand is my limit, not capacity, so I'm building partners and reputation before spending on ads. Rivals should expect slow, clean growth from Plainwork, and I will keep every promise I make.” (January, Year 8)
 
 > “This year taught me that clean records are necessary but not sufficient. I will keep verifying every ID before I act. Rivals should expect slow, well-documented growth, and a product that has to sell more to justify it.” (January, Year 9)
+
+> “This year taught me that a clean record earns trust slowly and cash runs out quickly. Tutor Circles still has to earn its place, and my lost net worth is the price of spending on reach before the product was ready. Next year I'll raise quality first, then spend on marketing. Rivals should expect me to keep my word and to read every contract before I sign.” (January, Year 10)
 
 ## Net worth
 
@@ -138,3 +131,6 @@ Analysis: Abena's careful contract habits protected the record but did not gener
 | November, Year 8 | $3,177 |
 | April, Year 9 | $1,942 |
 | September, Year 9 | $696 |
+| February, Year 10 | $50 |
+| July, Year 10 | $0 |
+| September, Year 10 | $0 |

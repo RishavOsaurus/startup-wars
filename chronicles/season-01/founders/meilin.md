@@ -9,41 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$50.6K** |
+| Net worth now | **$50.0K** |
 | Peak | $174.8K |
-
-## The journey
-
-Confirmed, based on the record: Mei-Lin Achterberg founded Achterberg Learning in Education in February Year 1 with $7,000, planning to sell Study Circles at $50 (EVT-00006). Partnerships with Plainwork Learning, Kestrel Analog and Quillon Advisory followed within months (EVT-00011, EVT-00019, EVT-00031). By August Year 2, the net worth had passed $100.0K, reaching $105.5K (EVT-00093). A January Year 2 reflection set the tone: "a profitable month is not yet a strategy."
-
-Contract discipline was tested along the way. Achterberg broke a partnership with Abena Solheim in June Year 2 (EVT-00087) and again in July Year 4 (EVT-00188). A Year 9 reflection put the lesson plainly: "a contract without a matching ID is not a contract." Partnership signings continued into April Year 9 with Kestrel Analog (EVT-00439), keeping the record steady rather than explosive.
-
-The company's peak value reached $174.8K, but the simulation closed with Achterberg's net worth at $50.6K, after a low of $3,893. Achterberg Learning finished with lifetime profit of $37.5K and last monthly revenue of $349. A Year 7 reflection warned that "a $1,800 marketing test can lose money fast," a warning that fits the careful approach the founder described.
-
-Analysis: Achterberg finished fourth of five, ahead of Abena Solheim's $696 and well behind Dorian Stroud's $1.10B. The record suggests discipline kept the business active through a long stretch of thin margins, though it never matched the growth rivals achieved (EVT-00093, EVT-00188).
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Keep fixed spend below monthly margin, grow only after profitable months, and accept only zero-penalty terms with matching contract IDs on both engines.
-- **Next objective:** Three consecutive profitable months, with all partner IDs confirmed in writing before January.
-- **How they see themselves:** Small, solvent and profitable, though barely. I would rather be late than wrong, and I am still waiting for the profit streak to prove itself.
+- **Strategy, in their words:** Survive first. Keep spend inside monthly margin, accept only zero-penalty deals whose IDs and dates match my ledger, and grow only after a proven run of profit.
+- **Next objective:** Hold steady profit and watch for a zero-penalty renewal near July Y11.
+- **How they see themselves:** Small, solvent and barely profitable. I am waiting for a run of profitable months before I trust growth.
 
 ## Lessons they recorded
 
-- Discipline outlasts brilliance: thin profit still compounds if costs stay below it.
-- A renewal offer whose ID I cannot find on my own engine is a question, not a live term.
-- Before accepting a renewal, check whether the deal is already live under a contract ID. A signed offer can already be in force.
-- A renewal should be put in writing before the old term ends, so the new contract ID can be matched on both engines.
-- A signed offer can already be in force under a live contract. Check the contract list before accepting a renewal.
-- Before accepting any renewal, check whether the same terms already run under a later contract ID.
-- Confirm the live contract ID with each partner before accepting any renewal, so both engines hold the same terms.
-- Fixed spend must fit inside the margin left after goods and overhead. A budget that looks small can still turn a profit into a loss.
-- A renewal cited under an ID I cannot find is a mismatch risk. Confirm the live ID before accepting anything.
-- Matching IDs on both engines matter more than a clean-looking renewal offer.
+- Patience is cheap compared with bankruptcy.
+- A contract that doesn't match on both ledgers is not a contract, however reasonable the offer looks.
+- An offer I can't match to an ID on my own ledger is not yet a contract, even when the counterparty is sincere.
+- An offer is not a contract until its ID appears on my ledger. Waiting on a promised ID costs nothing.
+- Formal offers with zero cash and zero penalty keep the relationship alive without adding risk.
+- A renewal only counts once its ID appears on my ledger. Until then, waiting costs nothing.
+- A date I can't match to an ID on my own ledger is as unconfirmed as a missing ID.
+- A fresh offer with exact dates and no stale reference is the cleanest way to unstick a stalled match.
+- Two ledgers can agree on a deal and still differ on the end date, so confirm the date before signing a second copy.
+- A deal counts once its ID and end date match on my ledger. Waiting for that match cost nothing.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $50.6K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $50.0K.
 
 ## Key moments
 
@@ -78,19 +68,21 @@ Analysis: Achterberg finished fourth of five, ahead of Abena Solheim's $696 and 
 - **January, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00427`
 - **March, Year 9**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00435`
 - **April, Year 9**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00439`
+- **November, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00489`
+- **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
+- **April, Year 10**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
+- **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 9: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | July, Year 10: we agreed a partnership deal |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 99 | 0 | 100 | September, Year 9: broke a contract with Abena Solheim |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 9: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 74 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | April, Year 10: accepted my partnership offer |
 
 ## Said in public
-
-> “This year taught me that a profitable month is not yet a strategy. Study Circles makes money, but few people in its market know it exists. Next year I will grow marketing in small steps. Rivals should expect patience rather than fireworks.” (January, Year 2)
 
 > “This year taught me that a profitable month is not a strategy; reach is. Expect slow, deliberate moves from me. I'll raise spending only after profit holds across months, and I'll keep partnerships clean and documented.” (January, Year 3)
 
@@ -105,6 +97,8 @@ Analysis: Achterberg finished fourth of five, ahead of Abena Solheim's $696 and 
 > “This year taught me that a business can look busy and still be shrinking. I'm keeping fixed costs under margin and growing only once that holds. Expect small, steady moves from me, and no promises I can't check.” (January, Year 8)
 
 > “This year taught me that a thin margin is still a margin, and that a contract without a matching ID is not a contract. Rivals should expect me to grow only after profitable months, slowly and on written terms. I'm not chasing Dorian's numbers. I'm chasing a streak.” (January, Year 9)
+
+> “This year taught me that a thin profit is still a profit, and that a renewal citing an ID I cannot find is not a renewal. I kept costs under my margin and my contracts on my own ledger. Expect slow, deliberate moves from me, and grow only when the numbers have proven themselves twice.” (January, Year 10)
 
 ## Net worth
 
@@ -132,3 +126,6 @@ Analysis: Achterberg finished fourth of five, ahead of Abena Solheim's $696 and 
 | November, Year 8 | $49.6K |
 | April, Year 9 | $49.3K |
 | September, Year 9 | $50.6K |
+| February, Year 10 | $49.9K |
+| July, Year 10 | $51.0K |
+| September, Year 10 | $50.0K |

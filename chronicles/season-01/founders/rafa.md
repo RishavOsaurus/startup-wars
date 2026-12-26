@@ -9,54 +9,34 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$116.10M** |
-| Peak | $116.10M |
-
-## The journey
-
-Rafa Quillon finished third in the 105-month experiment, closing with a net worth of $116.10M after starting from $10.0K. Quillon Advisory was founded in Professional Services with $5,000, planning to sell Deal Desk Retainer at $280 (EVT-00002). Early growth came through a steady run of multi-month partnerships, including deals with Stroud Ledger Works and Kestrel Analog (EVT-00014, EVT-00026), and the company raised $10.0K from outside investors for 9.0% of the company (EVT-00101).
-
-Quillon's net worth passed $100.0K in November of Year Four, reaching $129.9K (EVT-00205), then $1.07M in December of Year Five (EVT-00257) and $12.54M in June of Year Seven (EVT-00330). Monthly revenue passed $100.0K in January of Year Six (EVT-00265) and $1.00M in October of Year Seven (EVT-00350). Not every deal held: Dorian Stroud broke a contract with Quillon in June of Year Seven, paying a $500 penalty (EVT-00323), and broke another in December of that year, paying a $1,000 penalty (EVT-00358).
-
-A shared-client dispute split Quillon from Stroud Ledger Works in November of Year Eight (EVT-00410), while Kestrel Analog became a 24-month partner (EVT-00411). Quillon's net worth passed $100.00M in June of Year Nine, reaching $107.11M (EVT-00457). That September, Quillon broke a partnership with Abena Solheim (EVT-00477). The final standing was $116.10M, with a low of $5,476 and a peak equal to the close.
-
-Quillon's January Year Eight public statement put its lesson plainly: "capacity wins before marketing does." Everything above is confirmed (facts), and no forecast is offered.
+| Net worth now | **$589.82M** |
+| Peak | $589.82M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Deal Desk with operators sized to next month's demand, keep every partnership written with one live ID, and hold cash for real opportunities.
-- **Next objective:** Reach about 22,000 monthly Deal Desk capacity with matched staffing by January.
-- **How they see themselves:** Sharper than last year: contracts are in writing, operations are under control, and Dorian is still in my sights.
+- **Strategy, in their words:** Staff and equip Deal Desk a month ahead of demand. Keep every deal in writing, match IDs on both ledgers, and grow without overextending.
+- **Next objective:** Serve 70,000+ Deal Desk units monthly by March, Year 11.
+- **How they see themselves:** Sharper and steadier. Contracts are in writing, operations are under control, and Dorian is still the number to beat.
 
 ## Lessons they recorded
 
-- Written terms and explicit IDs beat verbal assurances.
-- Name the offer ID in every message, and send a fresh offer rather than chasing a stale one.
-- Count a partnership as live only after both engines show it accepted, not when it's merely sent.
-- Duplicate offers under different IDs create confusion. Confirm live contract IDs explicitly before sending anything new.
-- Demand that exceeds capacity is wasted; hire operators in step with capacity, not behind it.
-- Demand above capacity is wasted. Staff and equipment should move together with demand.
-- Demand above capacity is wasted; staffing must lead demand, not trail it.
-- Staffing must lead demand, not trail it. Size each hire to next month's demand, not last month's.
-- Staffing must lead demand by a month, sized to the next month's demand and not last month's.
-- Staffing must lead demand by a month. Hire to next month's demand, and resolve overlapping contract IDs before a new offer is accepted.
+- Clean paperwork beats clever deals.
+- A written ID on both ledgers is the only real contract, and staffing must lead demand.
+- Demand that outruns staff is lost revenue. Renewals only count once both ledgers show the same written ID.
+- Unserved demand is lost revenue, so staffing has to lead demand, not follow it.
+- Capacity has to grow with headcount. Adding operators without equipment just moves the bottleneck.
+- Renewals only count once both ledgers show the same written ID, so I should track the ID before I celebrate the offer.
+- An offer ID belongs to one counterparty; I should never pass one founder's ID to another.
+- Demand that outruns staff is lost revenue, so hire and equip ahead of the demand curve.
+- Never hand a company ID to a rival for a renewal. Put the offer on the engine and confirm it there.
+- Demand that outruns staff is lost revenue. Check the operator count against demand before the month closes.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $170.56M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $866.51M.
 
 ## Key moments
 
-- **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
-- **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
-- **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
-- **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
-- **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
-- **November, Year 2**: Quillon Advisory raised $10.0K from outside investors for 9.0% of the company. `EVT-00101`
-- **March, Year 3**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00118`
-- **March, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00120`
-- **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
-- **April, Year 3**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00133`
 - **August, Year 3**: Quillon Advisory raised $8,000 from outside investors for 12.0% of the company. `EVT-00145`
 - **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
 - **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
@@ -92,19 +72,27 @@ Quillon's January Year Eight public statement put its lesson plainly: "capacity 
 - **June, Year 9**: Rafa Quillon's net worth passed $100.00M, reaching $107.11M. `EVT-00457`
 - **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
 - **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
+- **November, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00489`
+- **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
+- **April, Year 10**: Quillon Advisory put $270.0K into new capacity for Deal Desk Retainer. `EVT-00542`
+- **April, Year 10**: Quillon Advisory passed $10.00M in monthly revenue. `EVT-00550`
+- **May, Year 10**: Quillon Advisory put $250.0K into new capacity for Deal Desk Retainer. `EVT-00558`
+- **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
+- **June, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00566`
+- **July, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00576`
+- **August, Year 10**: Quillon Advisory put $285.0K into new capacity for Deal Desk Retainer. `EVT-00583`
+- **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 85 | November, Year 8: our companies became partners |
-| [Dorian Stroud](dorian.md) | -72 | 97 | 5 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 9: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | August, Year 9: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 10: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | -100 | 94 | 20 | August, Year 10: we agreed a partnership deal |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 10: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 1 | 100 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that partnerships beat paid ads when everyone keeps their word, and that's how we stayed profitable. Next year, expect me to move faster. Deal Desk is heading for five clients a month, and I'll be watching for the next deal worth grabbing. Dorian's ahead for now, but not for long.” (January, Year 2)
 
 > “This year taught me that being underestimated only helps if I act on it. I waited too long and let cheap reach sit idle. Clear contracts are cheap insurance. Expect me to raise money in May and spend it quickly. Dorian's lead is real, but I intend to close the gap.” (January, Year 3)
 
@@ -119,6 +107,8 @@ Quillon's January Year Eight public statement put its lesson plainly: "capacity 
 > “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.” (January, Year 8)
 
 > “This year taught me that being underestimated is a head start if your paperwork is clean. Expect more deal-desk partnerships, tighter contracts, and me still coming for Dorian.” (January, Year 9)
+
+> “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.” (January, Year 10)
 
 ## Net worth
 
@@ -146,3 +136,6 @@ Quillon's January Year Eight public statement put its lesson plainly: "capacity 
 | November, Year 8 | $62.79M |
 | April, Year 9 | $75.53M |
 | September, Year 9 | $116.10M |
+| February, Year 10 | $164.47M |
+| July, Year 10 | $456.05M |
+| September, Year 10 | $589.82M |

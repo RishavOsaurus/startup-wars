@@ -1,8 +1,8 @@
-# Kestrel and Quillon Ink 24-Month Partnership
+# Kestrel and Quillon's Partnership Gains New Twelve-Month Deal
 
-**Type:** alliance. **Status:** unresolved. **Began:** June, Year 1.
+**Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-The earlier Kaldor and Quillon partnership ran its full term, and in November Kestrel Analog and Quillon Advisory became partners for 24 months.
+Quillon Advisory and Kestrel Analog signed a 12-month partnership in May, adding to the earlier agreement between Ines Kaldor and Rafa Quillon, which ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory
@@ -20,23 +20,24 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **October, Year 3**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00157`
 - **September, Year 4**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00198`
 - **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
+- **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $22.37M at the latest development.
-- Rafa Quillon: $5,476 when it began, $62.79M at the latest development.
+- Ines Kaldor: $3,088 when it began, $239.62M at the latest development.
+- Rafa Quillon: $5,476 when it began, $309.24M at the latest development.
 
 ## Public statements at the time
 
-> “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.” (Rafa Quillon, January, Year 6)
-
-> “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (Ines Kaldor, January, Year 7)
-
-> “This year taught me a deal isn't real until it's in writing, and the cheapest growth is the kind you don't have to explain. Expect me to keep my partners close, staff ahead of demand, and make Dorian's lead a lot shorter. Every inefficiency is still an invitation.” (Rafa Quillon, January, Year 7)
-
-> “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (Ines Kaldor, January, Year 8)
-
 > “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.” (Rafa Quillon, January, Year 8)
+
+> “This year taught me that a big idea needs a boring foundation. I was careless with dates and numbers, and that cost me trust. Expect me to keep building Tickwave steadily and verifying every contract. Then, once Kestrel's cash is ready, I'll swing at something nobody has named yet. Dorian is still ahead, so I'm not sleeping.” (Ines Kaldor, January, Year 9)
+
+> “This year taught me that being underestimated is a head start if your paperwork is clean. Expect more deal-desk partnerships, tighter contracts, and me still coming for Dorian.” (Rafa Quillon, January, Year 9)
+
+> “This year taught me that a big idea needs a boring foundation. Tickwave's demand outran our operators, and capacity turned out to be what wins. Any renewal gets checked line by line, and I expect the same from everyone. Next comes Ambient Timekeeping Networks, and I'll read every clause twice.” (Ines Kaldor, January, Year 10)
+
+> “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.” (Rafa Quillon, January, Year 10)
 
 ## Outcome
 

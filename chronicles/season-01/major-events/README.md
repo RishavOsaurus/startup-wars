@@ -37,3 +37,11 @@
 - **July, Year 9**: Ines Kaldor's net worth passed $100.00M, reaching $115.23M. `EVT-00462`
 - **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 - **September, Year 9**: Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479`
+- **October, Year 9**: A marketing push built on customer trust helped Kestrel Analog win over about 57,441 buyers from Stroud Ledger Works. `EVT-00480`
+- **October, Year 9**: Ines Kaldor took a 5% stake in Stroud Ledger Works out of Dorian Stroud's shares. `EVT-00481`
+- **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
+- **April, Year 10**: An unexpected data breach at Stroud Ledger Works drove away about 225,000 customers. `EVT-00534`
+- **April, Year 10**: Many of those customers moved to Ines Kaldor's Kestrel Analog and to the new Kestrel Energy, whose first product, Daybank, opened to strong demand. `EVT-00536`
+- **April, Year 10**: Quillon Advisory passed $10.00M in monthly revenue. `EVT-00550`
+- **April, Year 10**: Kestrel Energy passed $1.00M in monthly revenue. `EVT-00553`
+- **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
