@@ -1,6 +1,6 @@
 # Achterberg and Plainwork's Partnership Follows Solheim Pact
 
-**Type:** alliance. **Status:** active. **Began:** June, Year 5.
+**Type:** alliance. **Status:** dormant. **Began:** June, Year 5.
 
 Achterberg Learning and Plainwork Learning signed a 12-month partnership, and the Achterberg and Solheim partnership agreement later ran its full term.
 

@@ -1,8 +1,8 @@
-# Boom times
+# Economy Cools From Boom Back to Expansion
 
 **Type:** economy. **Status:** resolved. **Began:** September, Year 11.
 
-The economy moved from expansion into boom.
+The economy moved from boom back into expansion in February Year 12, following an earlier move from expansion into boom.
 
 **Founders:** the whole economy
 **Companies:** none

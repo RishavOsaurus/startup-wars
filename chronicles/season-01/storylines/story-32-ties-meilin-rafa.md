@@ -1,8 +1,8 @@
-# Achterberg and Quillon Sign Eight-Month Partnership
+# Achterberg and Quillon Back-to-Back Partnerships
 
-**Type:** alliance. **Status:** active. **Began:** January, Year 10.
+**Type:** alliance. **Status:** dormant. **Began:** January, Year 10.
 
-Achterberg Learning and Quillon Advisory signed an 8-month partnership after the earlier Quillon and Achterberg agreement ran its full term.
+Achterberg Learning and Quillon Advisory signed an eight-month partnership that ran its full term, then a 12-month partnership in January.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Quillon Advisory, Achterberg Learning

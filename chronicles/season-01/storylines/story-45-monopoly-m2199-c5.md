@@ -1,8 +1,8 @@
-# Stroud Ledger Works takes over Ledger Audit Automation
+# Stroud Ledger Works Takes 27% of Audit Automation
 
 **Type:** monopoly. **Status:** active. **Began:** April, Year 12.
 
-Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation.
+Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation, a category where consumer demand surged about 25% in March.
 
 **Founders:** [Dorian Stroud](../founders/dorian.md)
 **Companies:** Stroud Ledger Works
@@ -17,7 +17,7 @@ Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation. `E
 
 ## Money
 
-- Dorian Stroud: $5.60B when it began, $5.60B at the latest development.
+- Dorian Stroud: $5.60B when it began, $7.13B at the latest development.
 
 ## Public statements at the time
 

@@ -9,65 +9,32 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$4.45B** |
-| Peak | $4.45B |
+| Net worth now | **$18.77B** |
+| Peak | $18.77B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Use margins to clear ops bottlenecks, fund breakthrough categories from cash flow, and renew contracts only once IDs match on both engines.
-- **Next objective:** Confirm the Rafa partnership is accepted and the new ops hires land at all four companies.
-- **How they see themselves:** Still restless, but I respect margins now. Profits fund the big bets, and I check every ID before I sign.
+- **Strategy, in their words:** Ride Plainwork and Lumen margins into Daybank and new categories. Close ops gaps in waves, and renew partnerships only on IDs I can confirm myself.
+- **Next objective:** Close Daybank and Lumen ops gaps; land Dorian's 18-month renewal on matched IDs.
+- **How they see themselves:** Still restless, but I respect margins now. Profit funds the big bets, and I verify every contract ID before I sign.
 
 ## Lessons they recorded
 
-- Demand becomes revenue only when operations and capacity can serve it.
-- Check each company's limiting factor before spending on marketing.
-- Verify every contract ID against the engine before renewing or filing.
-- Reconcile stakes and terms in writing early, before deadlines force the issue.
-- Big dreams move fast; margins keep the lights on.
-- Hiring is capped per company per action, so large ramps have to be split across months.
-- Verify the contract ID and owner company on both engines before renewing; a wrong ID can cost a whole renewal cycle.
-- Fresh, clean offers beat renewing a contract whose company ID I can't verify; a wrong ID costs a whole cycle.
+- Unmet demand pays back ops hires within weeks, so hire in waves.
+- Per-action hiring caps mean ramps must be split across months.
+- Never renew a partnership on contract IDs I cannot see on my own engine.
+- Ops staffing, not capital, was the real ceiling on growth.
+- Unverified deals wait; patience costs less than a dispute.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.45B.
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $923.27M.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $178.58M.
-- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $640.47M.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.93B.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.63B.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $6.49B.
+- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $5.23B.
 
 ## Key moments
 
-- **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
-- **June, Year 10**: Kestrel Analog paid a $2.50M dividend. `EVT-00567`
-- **June, Year 10**: Kestrel Energy put $2.50M into new capacity for Daybank. `EVT-00568`
-- **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
-- **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
-- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
-- **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
-- **April, Year 11**: Kestrel Analog paid a $11.00M dividend. `EVT-00637`
-- **April, Year 11**: Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%. `EVT-00638`
-- **April, Year 11**: Plainwork Learning announced Openbook, a Education product priced at $50. `EVT-00639`
-- **April, Year 11**: Openbook by Plainwork Learning became a worldwide hit. About 1,279,048 buyers now know it, and the company is back from the brink. `EVT-00640`
-- **April, Year 11**: Openbook's success lifted sales interest across Ines Kaldor's other companies. `EVT-00641`
-- **April, Year 11**: Ines Kaldor bought 0.7% more of Stroud Ledger Works from Dorian Stroud for $6,685,299. `EVT-00642`
-- **April, Year 11**: Plainwork Learning passed $100.0K in monthly revenue. `EVT-00650`
-- **April, Year 11**: Plainwork Learning passed $1.00M in monthly revenue. `EVT-00651`
-- **April, Year 11**: Plainwork Learning passed $10.00M in monthly revenue. `EVT-00652`
-- **May, Year 11**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00661`
-- **May, Year 11**: Plainwork Learning put $2.00M into new capacity for Openbook. `EVT-00662`
-- **June, Year 11**: Ines Kaldor's net worth passed $1.00B, reaching $1.30B. `EVT-00675`
-- **August, Year 11**: Kestrel Energy put $5.00M into new capacity for Daybank. `EVT-00697`
-- **August, Year 11**: Researchers at Plainwork Learning achieved a technical breakthrough. `EVT-00699`
-- **September, Year 11**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-00708`
-- **September, Year 11**: Researchers at Plainwork Learning achieved a technical breakthrough. `EVT-00710`
-- **October, Year 11**: Plainwork Learning put $5.00M into new capacity for Openbook. `EVT-00711`
-- **October, Year 11**: Kestrel Analog passed $10.00M in monthly revenue. `EVT-00721`
-- **November, Year 11**: Plainwork Learning paid a $14.02M dividend. `EVT-00722`
-- **November, Year 11**: Kestrel Analog paid a $17.39M dividend. `EVT-00723`
-- **November, Year 11**: Kestrel Energy paid a $6.59M dividend. `EVT-00724`
-- **November, Year 11**: Ines Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%. `EVT-00725`
-- **November, Year 11**: Ines Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,026, taking the stake to 90.0%. `EVT-00726`
 - **November, Year 11**: Ines Kaldor founded Lumen AI in Technology with $8.50M, planning to sell Lumen at $40. `EVT-00727`
 - **November, Year 11**: Lumen AI, backed by Ines Kaldor with an 80% stake, took off at launch. About 3,265,132 buyers already know its AI assistant, and its valuation is climbing fast. `EVT-00728`
 - **November, Year 11**: Kestrel Analog put $1.00M into new capacity for Tickwave. `EVT-00731`
@@ -83,19 +50,47 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **March, Year 12**: Plainwork Learning created an entirely new market category: Living Curriculum Graphs, an offshoot of Education. `EVT-00799`
 - **March, Year 12**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00803`
 - **March, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00806`
+- **April, Year 12**: Kestrel Analog put $1.00M into new capacity for Tickwave. `EVT-00822`
+- **April, Year 12**: Plainwork Learning announced Curriculum Graph Studio, a Living Curriculum Graphs product priced at $50. `EVT-00823`
+- **April, Year 12**: Kestrel Energy passed $10.00M in monthly revenue. `EVT-00824`
+- **May, Year 12**: Kestrel Energy put $8.00M into new capacity for Daybank. `EVT-00835`
+- **June, Year 12**: Plainwork Learning put $1.50M into new capacity for Openbook. `EVT-00847`
+- **July, Year 12**: Plainwork Learning now takes 26% of all spending in Education. `EVT-00849`
+- **August, Year 12**: Plainwork Learning paid a $36.83M dividend. `EVT-00858`
+- **August, Year 12**: Kestrel Analog paid a $27.33M dividend. `EVT-00859`
+- **August, Year 12**: Kestrel Energy paid a $4.73M dividend. `EVT-00860`
+- **August, Year 12**: Lumen AI paid a $33.94M dividend. `EVT-00861`
+- **August, Year 12**: Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. `EVT-00862`
+- **August, Year 12**: Kestrel Energy shot to the top of the Energy market as homes everywhere switched to Daybank. About 1,793,103 buyers now know it, and its valuation is surging. `EVT-00863`
+- **August, Year 12**: Plainwork Learning paid a $16.57M dividend. `EVT-00864`
+- **August, Year 12**: Kestrel Analog paid a $12.30M dividend. `EVT-00865`
+- **August, Year 12**: Kestrel Energy paid a $2.13M dividend. `EVT-00866`
+- **August, Year 12**: Lumen AI paid a $15.27M dividend. `EVT-00867`
+- **August, Year 12**: Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727. Abena keeps 55% and still runs it. `EVT-00868`
+- **August, Year 12**: Quietline Pass by Quietline Media became a runaway hit in Entertainment. About 8,072,029 buyers now know it. `EVT-00869`
+- **August, Year 12**: Quietline's success carried over to every company Ines Kaldor runs, with more customers and bigger teams. `EVT-00870`
+- **August, Year 12**: Kestrel Energy passed $100.00M in monthly revenue. `EVT-00878`
+- **September, Year 12**: Stroud Ledger Works and Plainwork Learning signed a 18-month partnership. `EVT-00896`
+- **October, Year 12**: Kestrel Energy put $12.00M into new capacity for Daybank. `EVT-00905`
+- **October, Year 12**: Kestrel Analog put $350.0K into new capacity for Tickwave. `EVT-00907`
+- **October, Year 12**: Kestrel Analog put $700.0K into new capacity for Ambient Timekeeping. `EVT-00908`
+- **October, Year 12**: Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology. `EVT-00909`
+- **November, Year 12**: Kestrel Energy now takes 27% of all spending in Energy. `EVT-00910`
+- **November, Year 12**: Kestrel Energy put $60.00M into new capacity for Daybank. `EVT-00911`
+- **December, Year 12**: Kestrel Energy put $6.00M into new capacity for Daybank. `EVT-00933`
+- **December, Year 12**: Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy. `EVT-00935`
+- **December, Year 12**: Lumen AI passed $100.00M in monthly revenue. `EVT-00942`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 6 | 100 | March, Year 12: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 3 | 100 | September, Year 12: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 12: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
-
-> “This year taught me that big ideas need dependable cash underneath them, and that trust is lost in small paperwork. Rivals should expect me to stop promising fees I can't pay and to raise the cash first. The moonshot is still coming, funded from profit rather than hope.” (January, Year 5)
 
 > “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (January, Year 6)
 
@@ -111,31 +106,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 
 > “This year taught me that a big idea needs a boring foundation: operations, verified contracts and honest numbers. I hired hard to chase demand, and sometimes faster than my limits allowed. Expect me to keep building new categories. Expect verified IDs before anyone signs with me. Looking foolish is still allowed. Sloppy paperwork isn't.” (January, Year 12)
 
+> “This year taught me that big ideas only survive if the boring ledger holds. Daybank and Lumen have the demand, and we are staffing to meet it faster than you expect. Grid Settlement Ledger is open ground, so come claim it. Expect us to be bold, and expect us to check every ID first.” (January, Year 13)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| June, Year 1 | $3,225 |
-| December, Year 1 | $3,748 |
-| June, Year 2 | $21.4K |
-| December, Year 2 | $17.5K |
-| June, Year 3 | $12.4K |
-| December, Year 3 | $18.0K |
+| July, Year 1 | $3,342 |
+| February, Year 2 | $16.2K |
+| September, Year 2 | $15.6K |
+| April, Year 3 | $38.7K |
+| November, Year 3 | $18.0K |
 | June, Year 4 | $20.3K |
-| December, Year 4 | $21.4K |
-| June, Year 5 | $17.1K |
-| December, Year 5 | $10.3K |
-| June, Year 6 | $6,487 |
-| December, Year 6 | $5,548 |
-| June, Year 7 | $4,563 |
+| January, Year 5 | $21.3K |
+| August, Year 5 | $13.0K |
+| March, Year 6 | $12.1K |
+| October, Year 6 | $5,910 |
+| May, Year 7 | $4,737 |
 | December, Year 7 | $835.2K |
-| June, Year 8 | $9.40M |
-| December, Year 8 | $25.65M |
-| June, Year 9 | $94.48M |
-| December, Year 9 | $185.70M |
-| June, Year 10 | $363.19M |
-| December, Year 10 | $600.01M |
+| July, Year 8 | $11.95M |
+| February, Year 9 | $34.88M |
+| September, Year 9 | $162.98M |
+| April, Year 10 | $164.02M |
+| November, Year 10 | $646.80M |
 | June, Year 11 | $1.30B |
-| December, Year 11 | $3.07B |
-| March, Year 12 | $4.45B |
+| January, Year 12 | $3.29B |
+| August, Year 12 | $11.36B |
+| December, Year 12 | $18.77B |

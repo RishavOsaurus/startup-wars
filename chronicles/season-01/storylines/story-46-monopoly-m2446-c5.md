@@ -1,4 +1,4 @@
-# Stroud Ledger Works takes over Inventory Ledger Automation
+# Stroud Takes 35% of Inventory Automation Spending
 
 **Type:** monopoly. **Status:** active. **Began:** April, Year 12.
 
@@ -17,7 +17,7 @@ Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation
 
 ## Money
 
-- Dorian Stroud: $5.60B when it began, $5.60B at the latest development.
+- Dorian Stroud: $5.60B when it began, $7.13B at the latest development.
 
 ## Public statements at the time
 

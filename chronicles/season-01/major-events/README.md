@@ -72,3 +72,19 @@
 - **March, Year 12**: Plainwork Learning created an entirely new market category: Living Curriculum Graphs, an offshoot of Education. `EVT-00799`
 - **April, Year 12**: Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation. `EVT-00812`
 - **April, Year 12**: Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation. `EVT-00813`
+- **April, Year 12**: Kestrel Energy passed $10.00M in monthly revenue. `EVT-00824`
+- **May, Year 12**: Stroud Ledger Works now takes 26% of all spending in Manufacturing. `EVT-00825`
+- **July, Year 12**: Plainwork Learning now takes 26% of all spending in Education. `EVT-00849`
+- **August, Year 12**: Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. `EVT-00862`
+- **August, Year 12**: Kestrel Energy shot to the top of the Energy market as homes everywhere switched to Daybank. About 1,793,103 buyers now know it, and its valuation is surging. `EVT-00863`
+- **August, Year 12**: Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727. Abena keeps 55% and still runs it. `EVT-00868`
+- **August, Year 12**: Quietline Pass by Quietline Media became a runaway hit in Entertainment. About 8,072,029 buyers now know it. `EVT-00869`
+- **August, Year 12**: Kestrel Energy passed $100.00M in monthly revenue. `EVT-00878`
+- **August, Year 12**: Quietline Media passed $1.00M in monthly revenue. `EVT-00880`
+- **August, Year 12**: Quietline Media passed $10.00M in monthly revenue. `EVT-00881`
+- **September, Year 12**: Abena Solheim's net worth passed $1.00B, reaching $1.24B. `EVT-00900`
+- **October, Year 12**: Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology. `EVT-00909`
+- **November, Year 12**: Kestrel Energy now takes 27% of all spending in Energy. `EVT-00910`
+- **November, Year 12**: Quillon Advisory created an entirely new market category: Deal Clearing Services, an offshoot of Professional Services. `EVT-00916`
+- **December, Year 12**: Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy. `EVT-00935`
+- **December, Year 12**: Lumen AI passed $100.00M in monthly revenue. `EVT-00942`

@@ -1,6 +1,6 @@
 # Kaldor Clears $1.00B in Net Worth Milestone
 
-**Type:** ascent. **Status:** active. **Began:** November, Year 7.
+**Type:** ascent. **Status:** dormant. **Began:** November, Year 7.
 
 Ines Kaldor's net worth passed $100.00M reaching $115.23M before passing $1.00B to reach $1.30B.
 

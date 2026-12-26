@@ -1,8 +1,8 @@
-# Lumen AI invents Autonomous Reasoning Agents
+# Lumen AI Creates Autonomous Reasoning Agents Category
 
-**Type:** new industry. **Status:** active. **Began:** January, Year 12.
+**Type:** new industry. **Status:** dormant. **Began:** January, Year 12.
 
-Lumen AI created an entirely new market category: Autonomous Reasoning Agents, an offshoot of Technology.
+Lumen AI created the Autonomous Reasoning Agents category, a Technology offshoot, and announced Lumen Agents priced at $40.
 
 **Founders:** [Ines Kaldor](../founders/ines.md)
 **Companies:** Lumen AI

@@ -1,8 +1,8 @@
-# Stroud's Repeated Offers to Kaldor Keep Getting Rejected
+# Kaldor Keeps Refusing Stroud's Offers
 
 **Type:** courtship. **Status:** active. **Began:** March, Year 10.
 
-Ines Kaldor rejected Dorian Stroud's partnership offer on two occasions this period.
+Ines Kaldor has rejected two Dorian Stroud partnership offers and one noncompete offer.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works

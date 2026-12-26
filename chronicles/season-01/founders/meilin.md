@@ -9,29 +9,26 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$41.3K** |
+| Net worth now | **$38.8K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first: hold spending at zero, sign only engine-confirmed terms with matching IDs and dates, and buy marketing only once unit profit covers reach cost.
-- **Next objective:** Confirm the post-k2606 replacement with matching ID and start date on both engines.
-- **How they see themselves:** Solvent and small, with cash intact but no growth engine yet. Demand, not capacity, limits sales. I wait for proven profit before spending.
+- **Strategy, in their words:** Survive first. Test the high-margin Deal Clearing Desk, and buy reach only when lifetime margin per buyer clears its decay-adjusted cost.
+- **Next objective:** In January Year 13, confirm k2597 and k2606 end dates and replacement terms on both engines before signing.
+- **How they see themselves:** Solvent, small, and patient. Cash is intact, but I have no growth engine yet. Demand, not capacity, limits sales, so I wait for proof before spending.
 
 ## Lessons they recorded
 
-- Confirm company IDs and dates on the engine before countersigning anything.
-- Compare reach cost with per-buyer margin before deciding whether marketing pays.
-- An unmatched renewal is not a renewal. Leaving an offer open costs nothing.
-- Name the exact term and both company IDs in every message.
-- Survival is cheap to protect and slow to rebuild, so protect it first.
-- Matching IDs alone are not enough; the start date must also match on both ledgers before accepting.
-- A second partnership with the same counterparty can duplicate a live contract, so check the existing contract's window before accepting any new one.
-- When two offers overlap a live contract, close the newer one and wait. A later term needs its ID and start date verified before signing.
+- Check a dated contract term on both ledgers before any renewal window opens.
+- Idle cash is safe but earns nothing; cheap reach decays faster than low margins can repay it.
+- Measure lifetime margin per reached buyer, not margin per sale.
+- A high-margin niche can launch cheaply before any awareness spend.
+- Counterparties who keep their promises are worth more than a fast start.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $41.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $38.8K.
 
 ## Key moments
 
@@ -74,6 +71,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
 - **January, Year 12**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00770`
 - **January, Year 12**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-00774`
+- **December, Year 12**: Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300. `EVT-00927`
 
 ## Relationships
 
@@ -85,8 +83,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | [Abena Solheim](abena.md) | 100 | 0 | 100 | February, Year 12: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that records beat assurances. Two near-duplicate contracts were avoided only by checking my list, not trusting words. Expect steady reach-building, no cash-heavy deals, and no spending increases until profit and reach both prove out. Discipline compounds slowly, but it compounds.” (January, Year 5)
 
 > “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (January, Year 6)
 
@@ -102,31 +98,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 > “This year taught me that a signature means something only when both ledgers agree. I kept my cash and my ground while rivals grew. Expect more of the same: no spending until unit profit covers the cost of finding a buyer, and no contracts I cannot verify.” (January, Year 12)
 
+> “This year taught me that margin per sale means little without buyers who stay reached. Rivals should expect no reckless spending from me. I'll launch small, measure lifetime margin per buyer, and grow only when the numbers hold. Compounding does the rest.” (January, Year 13)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| June, Year 1 | $4,911 |
-| December, Year 1 | $7,647 |
-| June, Year 2 | $84.9K |
-| December, Year 2 | $124.9K |
-| June, Year 3 | $136.5K |
-| December, Year 3 | $115.3K |
+| July, Year 1 | $4,494 |
+| February, Year 2 | $30.2K |
+| September, Year 2 | $124.2K |
+| April, Year 3 | $169.0K |
+| November, Year 3 | $127.5K |
 | June, Year 4 | $104.5K |
-| December, Year 4 | $130.1K |
-| June, Year 5 | $136.0K |
-| December, Year 5 | $97.6K |
-| June, Year 6 | $46.1K |
-| December, Year 6 | $70.6K |
-| June, Year 7 | $53.9K |
+| January, Year 5 | $124.6K |
+| August, Year 5 | $113.3K |
+| March, Year 6 | $98.8K |
+| October, Year 6 | $73.4K |
+| May, Year 7 | $54.7K |
 | December, Year 7 | $44.3K |
-| June, Year 8 | $44.4K |
-| December, Year 8 | $50.9K |
-| June, Year 9 | $46.7K |
-| December, Year 9 | $51.9K |
-| June, Year 10 | $49.4K |
-| December, Year 10 | $45.3K |
+| July, Year 8 | $44.5K |
+| February, Year 9 | $49.2K |
+| September, Year 9 | $50.6K |
+| April, Year 10 | $48.0K |
+| November, Year 10 | $46.2K |
 | June, Year 11 | $42.1K |
-| December, Year 11 | $41.5K |
-| March, Year 12 | $41.3K |
+| January, Year 12 | $41.4K |
+| August, Year 12 | $40.8K |
+| December, Year 12 | $38.8K |

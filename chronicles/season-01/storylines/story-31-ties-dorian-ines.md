@@ -1,8 +1,8 @@
-# Stroud Ledger Works Signs Twelve-Month Plainwork Partnership
+# Kaldor Deepens Stake in Stroud Ledger Works
 
 **Type:** alliance. **Status:** active. **Began:** December, Year 9.
 
-The Stroud and Kaldor partnership agreement ran its full term, while Stroud Ledger Works and Plainwork Learning signed a new 12-month partnership and Kaldor bought 10% more of Stroud Ledger Works for $12,750,809.
+After the Plainwork Learning and Stroud Ledger Works partnership ran its full term, Ines Kaldor lifted the stake to 45.0% for $70,879,705.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works, Plainwork Learning
@@ -28,11 +28,15 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 - **November, Year 11**: Ines Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%. `EVT-00725`
 - **February, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00787`
 - **March, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00806`
+- **May, Year 12**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00840`
+- **August, Year 12**: Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. `EVT-00862`
+- **September, Year 12**: Stroud Ledger Works and Plainwork Learning signed a 18-month partnership. `EVT-00896`
+- **September, Year 12**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00899`
 
 ## Money
 
-- Ines Kaldor: $224.60M when it began, $4.45B at the latest development.
-- Dorian Stroud: $1.46B when it began, $5.60B at the latest development.
+- Ines Kaldor: $224.60M when it began, $14.87B at the latest development.
+- Dorian Stroud: $1.46B when it began, $4.71B at the latest development.
 
 ## Public statements at the time
 
