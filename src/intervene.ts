@@ -91,3 +91,40 @@ export function triggerStake(w: World): void {
   w.event('investment', 3, `Ines Kaldor bought 30% of ${c.name} from Rafa Quillon for $${price.toLocaleString('en-US')}.`, ['ines', 'rafa'], [c.id], { amount: price, pct: 30, stakePurchase: true });
   w.revalue();
 }
+
+/** Sixth one-off event set, applied with --trigger-break revival. Every payment goes through the ordinary ledger. */
+export function triggerRevival(w: World): void {
+  const top = (id: string) => w.owned(id).sort((a, b) => b.valuation - a.valuation)[0];
+  const abena = top('abena'), dorian = top('dorian'), ines = top('ines');
+  if (!abena || !dorian || !ines) throw new Error('Abena, Dorian and Ines each need an active company');
+  const act = (a: Parameters<typeof execute>[2]) => { const r = execute(w, 'ines', a); if (!r.ok) throw new Error(r.detail); };
+  const buyers = (x: { market: string }) => { const m = w.s.markets[x.market]!; return m.size / m.refPrice; };
+  const move = (c: typeof abena, from: string, n: number) => { c.shares[from] = (c.shares[from] ?? 0) - n; c.shares.ines = (c.shares.ines ?? 0) + n; };
+
+  for (const x of dorian.products) if (x.active) { x.capacity *= 0.6; x.awareness *= 0.7; x.quality = clamp(x.quality - 12, 5, 98); }
+  dorian.reputation = clamp(dorian.reputation - 25, 0, 100);
+  w.event('anomaly', 3, `A fire tore through ${dorian.name}'s main site, destroying about 40% of its capacity and driving customers away.`, ['dorian'], [dorian.id]);
+  w.revalue();
+
+  act({ type: 'pay_dividend', company: ines.id, amount: 11_000_000 });
+  const price = 500_000; w.ledger.transfer('f:ines', 'f:abena', price, 'share_purchase');
+  move(abena, 'abena', Math.round(w.totalShares(abena) * 0.7)); abena.founderId = 'ines';
+  w.event('acquisition', 3, `Ines Kaldor bought 70% of ${abena.name} from Abena Solheim for $${price.toLocaleString('en-US')} and took over running it. Abena keeps 30%.`, ['ines', 'abena'], [abena.id], { amount: price, pct: 70 });
+  w.ledger.transfer('f:ines', 'c:' + abena.id, 1_500_000, 'founder_capital'); // no new shares, so Abena keeps 30%
+  act({ type: 'launch_product', company: abena.id, market: 'education', product_name: 'Openbook', description: 'A pocket tutor that teaches in any language.', segment: 'mainstream', price: 50, quality_tier: 5, equipment_budget: 200_000 });
+  const q = abena.products.at(-1)!;
+  q.quality = 94; q.launchMonth = w.s.month; q.capacity = Math.max(q.capacity, 320_000); q.awareness = 0.4;
+  abena.reputation = 88; abena.breakthroughs += 3;
+  const m = w.s.markets.education!; m.trend = clamp(m.trend * 1.6, 0.5, 1.8);
+  abena.staff.push({ role: 'operations', level: 'senior', count: 750, salaryMult: 1 });
+  w.event('anomaly', 3, `${q.name} by ${abena.name} became a worldwide hit. About ${Math.round(q.awareness * buyers(q)).toLocaleString('en-US')} buyers now know it, and the company is back from the brink.`, ['ines', 'abena'], [abena.id], { market: 'education' });
+
+  for (const c of w.owned('ines')) if (c.id !== abena.id) { c.reputation = clamp(c.reputation + 15, 0, 100); c.breakthroughs++; for (const x of c.products) if (x.active) x.awareness = clamp(x.awareness * 1.4, 0, 0.98); }
+  w.event('anomaly', 2, `Openbook's success lifted sales interest across Ines Kaldor's other companies.`, ['ines'], w.owned('ines').map(c => c.id));
+
+  w.revalue();
+  const spend = Math.min(8_000_000, Math.floor(w.ledger.balance('f:ines') * 0.95)), n = Math.min(dorian.shares.dorian ?? 0, Math.round(w.totalShares(dorian) * spend / dorian.valuation));
+  w.ledger.transfer('f:ines', 'f:dorian', spend, 'share_purchase'); move(dorian, 'dorian', n);
+  w.event('investment', 3, `Ines Kaldor bought ${(n / w.totalShares(dorian) * 100).toFixed(1)}% more of ${dorian.name} from Dorian Stroud for $${spend.toLocaleString('en-US')}.`, ['ines', 'dorian'], [dorian.id], { amount: spend });
+  w.revalue();
+}
