@@ -1,5 +1,5 @@
 import { spawn, type ChildProcess } from 'node:child_process';
-import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -17,12 +17,12 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
-import { triggerBreak, triggerShakeup } from './intervene.ts';
+import { triggerBreak, triggerShakeup, triggerTakeover } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
   minutes: { type: 'string', default: '120' }, 'report-minutes': { type: 'string' }, pace: { type: 'string' }, months: { type: 'string' }, 'publish-every': { type: 'string', default: '5' },
-  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false }, 'trigger-break': { type: 'string' },
+  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false }, 'trigger-break': { type: 'string' }, overtime: { type: 'boolean', default: false },
 } });
 const mode = o.mode === 'live' ? 'live' : 'mock', real = mode === 'live' && !o.rehearse;
 if (real && !o.launch) { console.error('Refusing to start: the real experiment needs an explicit --launch.'); process.exit(1); }
@@ -52,10 +52,15 @@ const meta: Meta = oldMeta ?? {
   publish: { ok: 0, failed: 0, last: null, errors: [] }, updates: [], failures: [],
 };
 if (oldMeta) { if (oldMeta.configHash !== hash) throw new Error('Configuration changed since launch; refusing to resume.'); meta.failures.push(`Process restarted at ${new Date().toISOString()} and resumed from ${dateOf(w.s.month)}`); }
+if (o.overtime) {
+  const first = ranking(w.s)[0]!;
+  if (!oldMeta || meta.status !== 'finished' || first.netWorth < C.victoryNetWorth) throw new Error('Overtime needs a finished run with a billionaire');
+  meta.overtime = { winner: first.name, netWorth: first.netWorth, date: dateOf(w.s.month - 1) }; meta.endedAt = null; meta.termination = null;
+}
 if (o['trigger-break']) {
-  const shakeup = o['trigger-break'] === 'shakeup', done = w.s.events.filter(e => e.type === 'anomaly').length;
-  if (!o.resume || done > (shakeup ? 1 : 0)) throw new Error('Each event can be triggered once, when resuming');
-  if (shakeup) triggerShakeup(w); else triggerBreak(w, o['trigger-break']);
+  const seen: Record<string, number> = { shakeup: 1, takeover: 4 }, name = o['trigger-break'], done = w.s.events.filter(e => e.type === 'anomaly').length;
+  if (!o.resume || done > (seen[name] ?? 0)) throw new Error('Each event can be triggered once, when resuming');
+  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else triggerBreak(w, name);
 }
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
 
@@ -135,7 +140,7 @@ try {
     w.s.outputHistory.push(w.active().reduce((a, c) => a + (c.history.at(-1)?.revenue ?? 0), 0));
     tracker.update();
     const win = ranking(w.s)[0]!;
-    if (win.netWorth >= C.victoryNetWorth) stop(`${win.name} reached a verified net worth of ${usd(win.netWorth)}`);
+    if (win.netWorth >= C.victoryNetWorth && !meta.overtime) stop(`${win.name} reached a verified net worth of ${usd(win.netWorth)}`);
     else if (F.every(f => f.brokeMonths >= 6)) stop('all founders became permanently insolvent');
     if (!stopReason && w.s.month % 12 === 0) await reflect(w, ask, store.decision);
     if (!stopReason && w.s.month % 4 === 0) { if (mode === 'live') edition = edition.then(() => news.edition()).then(() => site.push()); else { news.plain(news.from, w.s.month); news.from = w.s.month; } }
@@ -147,7 +152,7 @@ try {
 } catch (e) { if (!(e instanceof DeadlineError)) { log(`Fatal: ${(e as Error).stack}`); meta.failures.push((e as Error).message); stopReason = `an unrecoverable technical failure: ${(e as Error).message}`; } }
 
 // ---- shutdown and reporting ----
-meta.termination = stopReason ?? 'unknown'; meta.status = 'reporting'; phaseEnd = Math.min(hard - 75_000, Date.now() + reporting);
+meta.termination = (stopReason ?? 'unknown') + (meta.overtime ? `, in overtime after ${meta.overtime.winner} became the first billionaire in ${meta.overtime.date}` : ''); meta.status = 'reporting'; phaseEnd = Math.min(hard - 75_000, Date.now() + reporting);
 if (total < 300_000) phaseEnd = hard - 15_000;
 log(`Economy stopped: ${meta.termination}. Reporting until ${new Date(phaseEnd).toISOString()}`); site.push();
 await Promise.race([edition, sleep(Math.min(60_000, phaseEnd - Date.now()))]);
@@ -171,7 +176,7 @@ const okFinal = await Promise.race([pub.publish({
 }, 'chronicles: publish final experiment results'), sleep(Math.max(1000, hard - Date.now() - 12_000)).then(() => false)]);
 store.set('meta', meta); site.push();
 log(`Finished: ${meta.termination}. Final publication ${okFinal ? 'succeeded' : 'DID NOT COMPLETE; files are in ' + pub.dir}. Winner ${ranking(w.s)[0]!.name} ${usd(ranking(w.s)[0]!.netWorth)}`);
-if (!existsSync(join(dir, 'final.json'))) appendFileSync(join(dir, 'final.json'), snapshot);
+writeFileSync(join(dir, meta.overtime ? 'final-overtime.json' : 'final.json'), snapshot);
 if (o.hold) await sleep(3_600_000);
 store.close(); site.close(); awake?.kill(); clearTimeout(killer);
 setTimeout(() => process.exit(0), 500);

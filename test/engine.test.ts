@@ -4,7 +4,7 @@ import { World, newState, profitOf } from '../src/engine/world.ts';
 import { ACTION_TYPES, RESPONSE_ACTIONS, execute } from '../src/engine/actions.ts';
 import { round } from '../src/agents/founder.ts';
 import { mockReply } from '../src/agents/mock.ts';
-import { triggerBreak, triggerShakeup } from '../src/intervene.ts';
+import { triggerBreak, triggerShakeup, triggerTakeover } from '../src/intervene.ts';
 import { rand } from '../src/engine/rng.ts';
 import type { Action, LedgerRow } from '../src/engine/types.ts';
 
@@ -93,7 +93,8 @@ test('a triggered event moves no money and keeps the books balanced', () => {
 test('the shake-up moves no money, splits one pair and partners another', () => {
   const { w } = make(); for (const f of ['ines', 'dorian', 'rafa']) ok(w, f, { ...found(), name: `${f} works` });
   const before = JSON.stringify(w.s.accounts); triggerShakeup(w); assert.equal(JSON.stringify(w.s.accounts), before);
-  assert.ok(w.s.founders.dorian!.relations.rafa!.trust < 0); assert.ok(w.s.contracts.some(k => k.a === 'ines' && k.b === 'rafa' && k.status === 'active')); w.advanceMonth();
+  assert.ok(w.s.founders.dorian!.relations.rafa!.trust < 0); assert.ok(w.s.contracts.some(k => k.a === 'ines' && k.b === 'rafa' && k.status === 'active'));
+  triggerTakeover(w); assert.equal(JSON.stringify(w.s.accounts), before); assert.ok(Math.abs(w.stake(w.owned('dorian')[0]!, 'ines') - 0.05) < 1e-6); w.advanceMonth();
 });
 test('non-competes bind through the engine', () => {
   const { w } = make(); ok(w, 'dorian', { type: 'make_offer', to: 'rafa', kind: 'noncompete', market: 'food', months: 12, cash: 500, penalty: 1000 });

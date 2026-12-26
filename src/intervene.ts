@@ -40,3 +40,21 @@ export function triggerShakeup(w: World): void {
   w.event('partnership', 3, `${ines.name} and ${rafa.name} became partners for 24 months.`, ['ines', 'rafa'], [ines.id, rafa.id], { months: 24 });
   w.revalue();
 }
+
+/** Third one-off event set, applied with --trigger-break takeover. Moves shares, not money. */
+export function triggerTakeover(w: World): void {
+  const top = (id: string) => w.owned(id).sort((a, b) => b.valuation - a.valuation)[0];
+  const ines = top('ines'), dorian = top('dorian'), p = ines?.products.find(x => x.active);
+  if (!ines || !dorian || !p) throw new Error('Ines and Dorian each need an active company');
+  const m = w.s.markets[p.market]!, won = dorian.products.filter(x => x.active).reduce((n, x) => n + x.awareness * 0.15 * w.s.markets[x.market]!.size / w.s.markets[x.market]!.refPrice, 0);
+  for (const x of dorian.products) if (x.active) x.awareness *= 0.85;
+  p.awareness = clamp(p.awareness + won / (m.size / m.refPrice), 0, 0.98);
+  p.capacity *= 1.5;
+  ines.reputation = clamp(ines.reputation + 20, 0, 100);
+  for (const id of Object.keys(w.s.founders)) if (id !== 'ines') w.relate(id, 'ines', 25, 0, 15, 'Ines has built a name for being trustworthy');
+  w.event('anomaly', 3, `A marketing push built on customer trust helped ${ines.name} win over about ${Math.round(won).toLocaleString('en-US')} buyers from ${dorian.name}.`, ['ines', 'dorian'], [ines.id, dorian.id], { market: m.id });
+  const n = Math.min(dorian.shares.dorian ?? 0, Math.round(w.totalShares(dorian) * 0.05));
+  dorian.shares.dorian = (dorian.shares.dorian ?? 0) - n; dorian.shares.ines = (dorian.shares.ines ?? 0) + n;
+  w.event('anomaly', 3, `${w.fname('ines')} took a 5% stake in ${dorian.name} out of ${w.fname('dorian')}'s shares.`, ['ines', 'dorian'], [dorian.id], { pct: 5 });
+  w.revalue();
+}
