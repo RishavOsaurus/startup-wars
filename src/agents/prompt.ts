@@ -32,7 +32,7 @@ sell_shares: company, pct (your shares, to outside investors)
 inject_capital: company, amount (personal to company)      pay_dividend: company, amount (retained earnings to owners)
 research_market: market ($250 personal; detailed private report)
 invent_category: company, name, description, parent_market (needs a breakthrough, $25,000)
-make_offer: to, kind, note, plus: invest {company, cash, pct} (your company = ask them to invest; theirs = offer to invest) | acquire {company, cash, with_company} (theirs = buy it, yours = sell it) | merge {with_company (yours, survives), company (theirs)} | partnership {with_company (yours), company (theirs), months, cash, penalty} (both gain word of mouth) | noncompete {market, months, cash, penalty} (you pay them to stay out) | loan {cash, months, annual_rate_pct} (you lend to them)
+make_offer: to, kind, note, plus: invest {company, cash, pct} (your company = ask them to invest; theirs = offer to invest) | acquire {company, cash, with_company} (theirs = buy it, yours = sell it) | merge {with_company (yours, survives), company (theirs)} | partnership {with_company (yours), company (theirs), months, cash, penalty} (its only effect: word of mouth spreads faster for both companies while it lasts; the world has no referral codes or tracking) | noncompete {market, months, cash, penalty} (you pay them to stay out) | loan {cash, months, annual_rate_pct} (you lend to them)
 respond_offer: offer_id, accept (true|false)
 break_contract: contract_id
 pay_founder: to, amount, memo (your personal cash, at once; the only way to pay per-sale fees or favours, since contracts cannot collect them automatically)

@@ -19,7 +19,7 @@ function lines(id, series, { h = 430, log = true, goal = false, label = true, st
   const W = innerWidth < 700 ? 480 : 980, L = 58, R = label ? 128 : 14, T = 22, B = 28, n = Math.max(2, ...series.map(s => s.v.length));
   const all = series.flatMap(s => s.v), lo = log ? 1e3 : Math.min(0, ...all), hi = goal ? 1e9 : log ? 10 ** Math.ceil(Math.log10(Math.max(1e4, ...all))) : Math.max(1, ...all) * 1.08;
   const x = i => L + (W - L - R) * i / (n - 1), y = v => { const t = log ? (Math.log10(Math.max(v, lo)) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo)) : (v - lo) / (hi - lo); return h - B - (h - T - B) * Math.min(1, t); };
-  const ticks = log ? Array.from({ length: Math.round(Math.log10(hi / lo)) + 1 }, (_, i) => lo * 10 ** i) : [0, 1, 2, 3, 4].map(i => lo + (hi - lo) * i / 4);
+  const ticks = log ? Array.from({ length: Math.round(Math.log10(hi / lo)) + 1 }, (_, i) => lo * 10 ** i) : (() => { const raw = (hi - lo) / 4, p = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 5, 10].find(k => k * p >= raw) * p; return Array.from({ length: Math.floor(hi / st) - Math.ceil(lo / st) + 1 }, (_, i) => (Math.ceil(lo / st) + i) * st); })();
   const step = Math.max(1, Math.ceil(n / (W < 600 ? 4 : 9) / 3) * 3), ends = series.map(s => ({ s, y: y(s.v.at(-1) ?? 0) })).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 17) ends[i].y = ends[i - 1].y + 17;
   const over = Math.max(0, (ends.at(-1)?.y ?? 0) - (h - B)); if (over) for (let i = ends.length - 1; i >= 0; i--) ends[i].y = Math.min(ends[i].y, h - B - (ends.length - 1 - i) * 17);
@@ -117,7 +117,7 @@ function render(top) {
   scrollTo(0, top ? 0 : y);
 }
 async function load() {
-  for (const u of ['api/state', 'data.json']) try { const r = await fetch(u); if (!r.ok) continue; const d = await r.json(); newest = D?.events.at(-1)?.id ?? ''; D = d; live = u === 'api/state'; render(); return; } catch { /* try the next source */ }
+  for (const u of ['api/state', 'data.json']) try { const r = await fetch(u); if (!r.ok) continue; const d = await r.json(); newest = D?.events.at(-1)?.id ?? ''; D = d; live = u === 'api/state'; render(); return; } catch (e) { console.error(e); }
   if (!D) $('#main').innerHTML = none('No data found. Start the simulation, then reload this page.');
 }
 addEventListener('hashchange', () => { render(true); $('#main').focus({ preventScroll: true }); });
