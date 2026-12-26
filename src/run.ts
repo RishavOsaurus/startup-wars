@@ -17,11 +17,12 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
+import { triggerBreak } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
   minutes: { type: 'string', default: '120' }, 'report-minutes': { type: 'string' }, pace: { type: 'string' }, months: { type: 'string' }, 'publish-every': { type: 'string', default: '5' },
-  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false },
+  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false }, 'trigger-break': { type: 'string' },
 } });
 const mode = o.mode === 'live' ? 'live' : 'mock', real = mode === 'live' && !o.rehearse;
 if (real && !o.launch) { console.error('Refusing to start: the real experiment needs an explicit --launch.'); process.exit(1); }
@@ -51,6 +52,10 @@ const meta: Meta = oldMeta ?? {
   publish: { ok: 0, failed: 0, last: null, errors: [] }, updates: [], failures: [],
 };
 if (oldMeta) { if (oldMeta.configHash !== hash) throw new Error('Configuration changed since launch; refusing to resume.'); meta.failures.push(`Process restarted at ${new Date().toISOString()} and resumed from ${dateOf(w.s.month)}`); }
+if (o['trigger-break']) {
+  if (!o.resume || w.s.events.some(e => e.type === 'anomaly')) throw new Error('The event can be triggered once, when resuming');
+  triggerBreak(w, o['trigger-break']);
+}
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
 
 let stopReason: string | null = null;

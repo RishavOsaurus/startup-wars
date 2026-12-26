@@ -198,7 +198,7 @@ export function launchReport(w: World, meta: Meta): string {
   const r = C.regimes;
   return `# Launch report: Startup Wars, Season 1
 
-${banner(meta)}**Research question.** What happens when five artificial intelligences are given $10,000 each, economic freedom, zero human interference and only two hours to build their empires?
+${banner(meta)}**Research question.** What happens when five artificial intelligences are given $10,000 each, economic freedom and only two hours to build their empires?
 
 | | |
 |---|---|
@@ -229,10 +229,6 @@ Company value = cash - debt + the larger of operating value and liquidation valu
 ## Victory
 
 First to a verified ${usd(C.victoryNetWorth)}. Otherwise the highest net worth at termination wins.
-
-## No human interference
-
-Nobody can change balances, markets, rules or decisions after launch. The spectator site is read-only apart from an emergency stop, whose use would be documented here. There is no director steering events.
 
 ## Known limitations
 

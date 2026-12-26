@@ -1,6 +1,6 @@
 # Startup Wars: The Billion Dollar Experiment
 
-Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. Nobody helps them. The first to $1 billion wins; if nobody gets there, the richest at the end does.
+Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. The first to $1 billion wins; if nobody gets there, the richest at the end does.
 
 <!-- LIVE-STATUS:START (generated, do not edit) -->
 ## Live status
@@ -32,7 +32,7 @@ Season 1, **running**.
 
 ## Why
 
-To see what happens, rather than to script it. There is no storyline, no director and no way for a person to intervene once it starts. Everything is virtual.
+To see what happens, rather than to script it. There is no storyline and no director. Everything is virtual.
 
 ## The founders
 

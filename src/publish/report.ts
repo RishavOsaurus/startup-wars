@@ -110,7 +110,6 @@ ${s.storylines.map(t => `- [${t.title}](../storylines/${storyFile(t)}) (${t.stat
 | Technical failures | ${meta.failures.length ? meta.failures.slice(-10).join('; ') : 'none'} |
 | Publishing failures | ${meta.publish.failed}${meta.publish.errors.length ? ` (${meta.publish.errors.slice(-3).join('; ')})` : ''} |
 | Ended early | ${/emergency|technical|budget/.test(meta.termination ?? '') ? 'yes: ' + meta.termination : 'no'} |
-| Human intervention | ${/emergency/.test(meta.termination ?? '') ? 'the emergency stop was used' : 'none'} |
 
 Usage per agent: ${Object.entries(meta.byAgent).map(([k, u]) => `${k} ${u.calls} calls, ${(u.input + u.output).toLocaleString('en-US')} tokens`).join('; ')}.
 

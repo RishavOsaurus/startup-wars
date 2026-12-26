@@ -4,6 +4,7 @@ import { World, newState, profitOf } from '../src/engine/world.ts';
 import { ACTION_TYPES, RESPONSE_ACTIONS, execute } from '../src/engine/actions.ts';
 import { round } from '../src/agents/founder.ts';
 import { mockReply } from '../src/agents/mock.ts';
+import { triggerBreak } from '../src/intervene.ts';
 import { rand } from '../src/engine/rng.ts';
 import type { Action, LedgerRow } from '../src/engine/types.ts';
 
@@ -84,6 +85,10 @@ test('founder loans: repayments are enforced and default is recorded', () => {
 test('founders can pay each other, but never more than they have', () => {
   const { w } = make(); ok(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 100 }); assert.equal(w.ledger.balance('f:rafa'), 10_100);
   bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 9_901 }, /Insufficient/); bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: -5 }, /between/);
+});
+test('an owner-triggered event moves no money and keeps the books balanced', () => {
+  const { w } = make(); ok(w, 'ines', found()); const before = JSON.stringify(w.s.accounts);
+  triggerBreak(w, 'ines'); assert.equal(JSON.stringify(w.s.accounts), before); w.advanceMonth();
 });
 test('non-competes bind through the engine', () => {
   const { w } = make(); ok(w, 'dorian', { type: 'make_offer', to: 'rafa', kind: 'noncompete', market: 'food', months: 12, cash: 500, penalty: 1000 });
