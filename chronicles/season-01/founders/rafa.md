@@ -9,30 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$63.8K** |
+| Net worth now | **$18.8K** |
 | Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Deal Desk Retainer through renewed partnerships, reinvesting profit into awareness and quality. Add clients once reach and quality justify it.
-- **Next objective:** Reach five paying Deal Desk clients per month by year-end.
+- **Strategy, in their words:** Fund Deal Desk reach with cheap outside equity and steady R&D, grow demand past capacity, and keep partnerships clean and sequential.
+- **Next objective:** Lift Deal Desk monthly sales past 20 units by Q1 Year 3.
 - **How they see themselves:** Still quick and charming, but I've been too patient. Steady profit is safe, and it won't catch Dorian. I'm ready to move faster.
 
 ## Lessons they recorded
 
-- Partnerships return more awareness per dollar than paid marketing at this scale.
-- Check referral numbers and pending offers before trusting or duplicating them.
-- Name both company IDs explicitly in every offer.
-- Steady profit from a small base is safe but slow; I need growth.
-- Dorian signs on written numbers, so the offer must state cash, duration and penalty explicitly, with both company IDs.
 - Dorian responds to written terms with both company IDs. Partnerships work best when terms are simple and renewed early.
 - Restate terms in writing with both company IDs in every message and offer, so there is no ambiguity about which deal is meant.
 - Dorian needs every deliverable in one complete message. A cut-off restatement costs time, so I should send full terms at once.
 - Low quality caps demand, so a small steady R&D budget matters even when cash is tight.
+- Demand is the binding limit, not capacity. Borrowing for reach pays back faster than waiting on profit.
+- Overlapping partnership contracts with the same partner create confusion. State which contract governs and what happens at each expiry, in one written message.
+- Borrowing for reach pays back faster than waiting on profit, and a steady R&D budget matters even when cash is tight.
+- Overlapping contracts with the same partner need one written message naming company IDs and which contract governs at each expiry.
+- Cheap outside equity at fair value funds reach better than my thin profit does, and a funded R&D line matters even when cash looks fine.
+- Price outside equity at what investors will actually pay. Overpricing cost me the round.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $63.8K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $20.6K.
 
 ## Key moments
 
@@ -49,15 +50,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
 - **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
 - **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
+- **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
+- **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
+- **November, Year 2**: Quillon Advisory raised $10.0K from outside investors for 9.0% of the company. `EVT-00101`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 14 | 0 | 15 | December, Year 1: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 80 | May, Year 2: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 34 | 0 | 20 | April, Year 2: we agreed a partnership deal |
-| [Abena Solheim](abena.md) | 100 | 0 | 35 | March, Year 2: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 26 | 0 | 20 | October, Year 2: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 85 | June, Year 2: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 26 | 0 | 20 | June, Year 2: broke a contract with Abena Solheim |
+| [Abena Solheim](abena.md) | 100 | 0 | 35 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -85,3 +89,9 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | March, Year 2 | $61.0K |
 | April, Year 2 | $51.5K |
 | May, Year 2 | $63.8K |
+| June, Year 2 | $41.5K |
+| July, Year 2 | $35.8K |
+| August, Year 2 | $11.1K |
+| September, Year 2 | $9,857 |
+| October, Year 2 | $8,557 |
+| November, Year 2 | $18.8K |

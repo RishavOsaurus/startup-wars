@@ -9,31 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$80.3K** |
-| Peak | $80.3K |
+| Net worth now | **$120.8K** |
+| Peak | $127.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold marketing steady, grow reach through zero-cost partnerships, risk no personal cash, and step up spend only after a multi-month profitable run-rate.
-- **Next objective:** Hold $550 marketing and confirm profit stays positive next month.
+- **Strategy, in their words:** Survive first. Hold marketing steady, lift quality with R&D, grow reach through zero-cost partnerships, and scale spend only after a multi-month profitable run-rate.
+- **Next objective:** Hold profit positive at marketing $550 and R&D $250 through February Year 3.
 - **How they see themselves:** Patient and still cautious. The business is profitable but small, and I am not yet convinced reach can scale without eating margin.
 
 ## Lessons they recorded
 
-- Churn erodes awareness, so judge marketing on several months of run-rate.
-- Small awareness budgets ramp slowly; expect slow growth.
-- Zero-cost partnerships deliver reach without tying up cash.
-- Thin margins call for small steps, not jumps.
-- Check each claim against the numbers before using it to justify spending.
-- Profit confirms a hold, not a step. Each $50 of marketing comes straight out of margin, so steps must stay small.
 - A single profitable month at a thin margin shows the business can survive, not that it can grow. Judge steps on several months of run-rate.
 - Two profitable months at a thin margin show survival, not growth. Wait for a run-rate before any step up.
 - Two profitable months at a thin margin show survival, not a run-rate. Zero-cost reach lets growth come without spending margin.
 - Compare rivals' honest figures against my own return per dollar before deciding anything.
+- Direct marketing returns look thin per month, so judge spend by several months of run-rate, not one profit figure.
+- Marketing at $47.50 per aware buyer takes many months to repay, so reach must grow without spending margin.
+- Two profitable months at a thin margin still show survival, not growth. Demand-limited sales with quality below rivals need both reach and quality to improve before spending rises.
+- Demand-limited sales with quality below rivals need reach and quality to improve together before spending rises.
+- Duplicate renewals create confusion even at zero cost. Check the contract list before accepting overlapping offers.
+- A confirmed partnership with matching contract terms needs no new action. Checking the contract list first prevented a duplicate offer.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $80.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $120.8K.
 
 ## Key moments
 
@@ -45,15 +45,19 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
 - **November, Year 1**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00051`
 - **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
+- **June, Year 2**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00087`
+- **August, Year 2**: Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K. `EVT-00093`
+- **September, Year 2**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00095`
+- **September, Year 2**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00097`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 96 | 0 | 20 | November, Year 1: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -2 | 0 | 0 |  |
-| [Rafa Quillon](rafa.md) | 33 | 0 | 20 | April, Year 2: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 25 | September, Year 1: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 35 | November, Year 2: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -4 | 0 | 0 |  |
+| [Rafa Quillon](rafa.md) | 43 | 0 | 20 | April, Year 2: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 40 | September, Year 2: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -81,3 +85,9 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | March, Year 2 | $47.7K |
 | April, Year 2 | $62.6K |
 | May, Year 2 | $80.3K |
+| June, Year 2 | $84.9K |
+| July, Year 2 | $96.3K |
+| August, Year 2 | $105.5K |
+| September, Year 2 | $124.2K |
+| October, Year 2 | $127.9K |
+| November, Year 2 | $120.8K |

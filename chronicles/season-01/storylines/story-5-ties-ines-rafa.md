@@ -15,11 +15,12 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 
 - **June, Year 1**: Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **December, Year 1**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00059`
+- **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $3,748 at the latest development.
-- Rafa Quillon: $5,476 when it began, $48.0K at the latest development.
+- Ines Kaldor: $3,088 when it began, $15.5K at the latest development.
+- Rafa Quillon: $5,476 when it began, $8,557 at the latest development.
 
 ## Public statements at the time
 

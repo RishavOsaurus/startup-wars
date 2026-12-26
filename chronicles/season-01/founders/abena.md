@@ -9,31 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$1,833** |
+| Net worth now | **$1,571** |
 | Peak | $10.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Raise Tutor Circles quality above 55 with steady R&D, keep partnerships honest and documented, and grow paying families while holding runway above six months.
-- **Next objective:** Reach Tutor Circles quality 55 and reach 12 paying families.
+- **Strategy, in their words:** Raise Tutor Circles quality through steady R&D, build awareness with modest marketing, keep partnerships honest and current, and grow slowly without spending trust.
+- **Next objective:** Reach Tutor Circles quality 55 and 12 paying families; send Rafa's offer in January Year 3.
 - **How they see themselves:** I'm steady, not flashy. Trust is slow to earn and I'm keeping my promises, even though the numbers are thin.
 
 ## Lessons they recorded
 
-- Marketing is a weak lever at low awareness; spend on quality and partnerships first.
-- Honest figures and kept promises earn referrals that ad spend can't buy.
-- Keep runway above six months, even when profit is only a few dollars.
-- A zero-penalty partnership still needs the same care as a paid one.
-- Slow growth is survivable; a broken promise is not easily repaired.
-- Renewing a zero-cost partnership early shows the same care as a paid one, and keeps word of mouth moving.
 - Renewing a zero-cost partnership early keeps word of mouth moving and builds trust before any gap appears.
 - Renew a contract before it lapses, even at zero cost. Ines's term ends this month, so an early renewal protects the trust I've built.
 - Check existing contracts before making new partnership offers, because duplicates create confusion even when they cost nothing.
 - Check the full contract list before offering partnerships. Duplicates create confusion even when they cost nothing.
+- Capacity is not my constraint; awareness is. Small, steady marketing matters more than idle equipment.
+- Check the full contract list before acting. Two contracts with the same partner, both free, created the same confusion as a duplicate offer.
+- When runway nears six months, trim R&D before cutting marketing or partner commitments.
+- My memory said Ines's term ends this month, but the contract list shows k179 runs to March Year 3. Check contract dates against the list before acting.
+- Partners can see different offer states, so confirm the contract list before sending any offer. When I make an error, correct it plainly and quickly.
+- Awareness, not capacity, limits Tutor Circles. Modest marketing increases is affordable while runway stays above a year.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1,833.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1,571.
 
 ## Key moments
 
@@ -47,14 +47,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **January, Year 2**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00067`
 - **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
 - **March, Year 2**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00077`
+- **June, Year 2**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00087`
+- **July, Year 2**: Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
+- **September, Year 2**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00095`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 44 | 0 | 25 | March, Year 2: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 78 | 0 | 25 | March, Year 2: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 25 | March, Year 2: rejected my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 95 | 23 | 15 | September, Year 2: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 35 | March, Year 2: accepted my partnership offer |
 
 ## Said in public
@@ -83,3 +86,9 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | March, Year 2 | $2,256 |
 | April, Year 2 | $2,030 |
 | May, Year 2 | $1,833 |
+| June, Year 2 | $1,629 |
+| July, Year 2 | $1,430 |
+| August, Year 2 | $1,416 |
+| September, Year 2 | $1,420 |
+| October, Year 2 | $1,825 |
+| November, Year 2 | $1,571 |

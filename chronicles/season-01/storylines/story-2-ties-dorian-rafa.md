@@ -1,8 +1,8 @@
-# Stroud and Quillon Partnership Runs Its Full Term
+# Stroud and Quillon Finish Term, Sign Fresh Twelve-Month Deal
 
 **Type:** alliance. **Status:** active. **Began:** March, Year 1.
 
-The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term, after Quillon Advisory and Stroud Ledger Works signed a 12-month partnership in January, Year 2.
+The partnership between Dorian Stroud and Rafa Quillon ran its full term, and Quillon Advisory and Stroud Ledger Works signed a new 12-month partnership in June, Year 2.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Quillon Advisory, Stroud Ledger Works
@@ -24,11 +24,12 @@ Quillon Advisory and Stroud Ledger Works signed a 3-month partnership. `EVT-0001
 - **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
 - **March, Year 2**: The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term. `EVT-00081`
 - **May, Year 2**: The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term. `EVT-00086`
+- **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
 
 ## Money
 
-- Rafa Quillon: $6,509 when it began, $63.8K at the latest development.
-- Dorian Stroud: $6,138 when it began, $404.5K at the latest development.
+- Rafa Quillon: $6,509 when it began, $41.5K at the latest development.
+- Dorian Stroud: $6,138 when it began, $467.4K at the latest development.
 
 ## Public statements at the time
 

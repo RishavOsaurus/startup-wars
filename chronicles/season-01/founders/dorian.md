@@ -9,31 +9,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$404.5K** |
-| Peak | $428.6K |
+| Net worth now | **$814.3K** |
+| Peak | $814.3K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Convert Ledger Rescue's reach into margin, keep marketing under its cliff, fund capacity to meet demand, rebuild personal cash, then buy weaker rivals in markets I understand.
-- **Next objective:** Lift monthly profit above $4K while keeping company cash above $15K.
+- **Strategy, in their words:** Grow Ledger Rescue reach below the marketing efficiency cliff, keep operations and capacity ahead of demand, lift quality, pay steady dividends, then buy weaker rivals in markets I know.
+- **Next objective:** Clear unserved demand while keeping monthly profit above $4K and company cash above $15K.
 - **How they see themselves:** Still blunt and hungry, but the numbers say I've been buying reach rather than earning margin. I lead on net worth; the cash cushion is thin.
 
 ## Lessons they recorded
 
-- Demand, not capacity, limited sales; check awareness before adding equipment.
-- Sustained marketing only pays back if unit margin holds; track profit every month.
-- Trust follows delivery, not promises; get written terms before signing anything.
-- Partners who hedge with rivals deliver on timing, not exclusivity.
-- Keep personal cash above zero; cash is what survives a bad month.
-- Lifetime margin per aware buyer beats its reach cost, but only if cash survives the spend. Track monthly profit so growth doesn't drain the company.
 - Personal cash at zero is a dangerous position. Pay myself a modest dividend from profit instead of letting the company carry all the risk.
 - Check capacity against demand every month. Equipment was the binding limit, and cheap capacity pays back fast at a $197 unit margin.
 - Marketing spend that runs past the margin it generates shows up as thin profit; cut back to the efficient zone before adding reach.
 - Capacity was the binding limit again. Check it against demand every month before adding marketing, because unserved demand is margin left on the table.
+- Demand, not capacity, is binding now. Reach is the lever, but profit lags spending, so watch cash each month.
+- Personal cash at $50 is too thin. Pay a modest dividend from retained profit so I'm not carrying all the risk through the company.
+- Demand is still the binding limit, so reach and quality matter more than capacity. Pay dividends from profit before cash gets thin.
+- Capacity and demand flip as the binding limit, so check both every month before committing spend.
+- Demand is the binding limit with spare capacity, so reach is the lever. Pay dividends from profit so personal cash doesn't run thin.
+- Operations staffing, not capacity, is the binding limit when units go unserved. Check unserved demand against staff every month.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $404.1K.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $811.2K.
 
 ## Key moments
 
@@ -47,15 +47,16 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **November, Year 1**: Dorian Stroud's net worth passed $100.0K, reaching $172.2K. `EVT-00055`
 - **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
 - **March, Year 2**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00078`
+- **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 39 | 0 | 20 | March, Year 2: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | -2 | 0 | 0 |  |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 80 | May, Year 2: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 0 | 0 | 0 |  |
+| [Ines Kaldor](ines.md) | 58 | 0 | 20 | March, Year 2: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | -31 | 0 | 0 | June, Year 2: broke a contract with Abena Solheim |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 85 | June, Year 2: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | -7 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -83,3 +84,9 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | March, Year 2 | $364.4K |
 | April, Year 2 | $428.6K |
 | May, Year 2 | $404.5K |
+| June, Year 2 | $467.4K |
+| July, Year 2 | $551.6K |
+| August, Year 2 | $621.5K |
+| September, Year 2 | $771.4K |
+| October, Year 2 | $739.3K |
+| November, Year 2 | $814.3K |

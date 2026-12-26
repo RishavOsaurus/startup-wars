@@ -1,6 +1,6 @@
 # The Rise of Dorian Stroud
 
-**Type:** ascent. **Status:** active. **Began:** November, Year 1.
+**Type:** ascent. **Status:** dormant. **Began:** November, Year 1.
 
 Dorian Stroud's net worth passed $100.0K in November, and the current standings list $170.7K.
 

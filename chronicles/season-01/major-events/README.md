@@ -2,3 +2,6 @@
 
 - **November, Year 1**: Dorian Stroud's net worth passed $100.0K, reaching $172.2K. `EVT-00055`
 - **May, Year 2**: The economy moved from expansion into boom. `EVT-00085`
+- **June, Year 2**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00087`
+- **July, Year 2**: Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
+- **August, Year 2**: Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K. `EVT-00093`
