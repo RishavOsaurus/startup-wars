@@ -9,27 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$7,470** |
-| Peak | $12.6K |
+| Net worth now | **$15.1K** |
+| Peak | $17.2K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Tutor Circles profitable on thin margins, avoid new spending, and grow only through written, non-overlapping partnerships. Settle nothing without engine records.
-- **Next objective:** Get confirmed status for k712 with Mei-Lin, and engine-confirmed break records for k487 and k515.
+- **Strategy, in their words:** Keep Tutor Circles profitable on thin margins, hold cash as a buffer, avoid new spending, and grow only through written, non-overlapping partnerships with verified terms.
+- **Next objective:** Receive Rafa's written renewal offer for k822 and check it against my list.
 - **How they see themselves:** Steady rather than flashy. The numbers went backwards this year, but my promises held, and I intend to earn trust back slowly.
 
 ## Lessons they recorded
 
-- Check the live contract list before renewing, because a renewal can duplicate a running contract.
-- A partner's account of contract status is not a record. Only engine confirmation and my own list count.
 - Don't promise settlements I can't fund from personal cash.
 - Written terms prevent confusion. Overlapping offers cost me more than slow growth.
 - A partner's list that differs from mine is a reason to pause, not to add a term. Overlapping offers hurt more than slow growth.
 - A partner's list that matches mine is a reason to keep going, not to add terms. Check the live list before any renewal.
+- A confirmation request is not confirmation. Wait for a written reply before renewing anything.
+- A matching partner list is a reason to keep going, but I still need written confirmation before any renewal.
+- A message asking for written terms is not the terms. Wait for the reply.
+- A confirmation request is not confirmation. Wait for the written reply before any renewal.
+- A message asking for a company ID is a request, not a term. Send the ID, then wait for the written offer.
+- A message asking for written terms is not the terms. Spending on reach only pays when the per-buyer cost is below the margin a buyer returns.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $7,470.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $15.1K.
 
 ## Key moments
 
@@ -63,9 +67,9 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -8 | 75 | 0 | July, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -15 | 75 | 0 | July, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 42 | 0 | July, Year 4: broke our partnership contract |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 42 | 10 | June, Year 5: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
 
 ## Said in public
@@ -99,4 +103,6 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | June, Year 4 | $4,871 |
 | September, Year 4 | $7,658 |
 | December, Year 4 | $4,074 |
-| February, Year 5 | $7,470 |
+| March, Year 5 | $13.2K |
+| June, Year 5 | $17.2K |
+| August, Year 5 | $15.1K |

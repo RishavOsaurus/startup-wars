@@ -9,28 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$358.9K** |
-| Peak | $358.9K |
+| Net worth now | **$523.4K** |
+| Peak | $523.4K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Raise Deal Desk to quality 50, keep capacity ahead of demand, and renew partnerships only by confirmed contract ID in writing.
-- **Next objective:** Deal Desk quality 50 by March Year 5, with company cash above $8K.
+- **Strategy, in their words:** Grow Deal Desk on written partner terms with explicit company IDs. Keep quality above 50 and capacity ahead of demand. Renew only with confirmed IDs and dates.
+- **Next objective:** Get Abena's and Mei-Lin's written partnership acceptances.
 - **How they see themselves:** Still behind Dorian, but cleaner. I'm done waiting: quality and capacity move together, and every deal gets confirmed in writing before I sign.
 
 ## Lessons they recorded
 
-- Check the limiting factor before spending; this year it was staffing, then equipment.
-- Confirm contract IDs in writing before every renewal.
-- Share progress reports before partners ask.
 - Decline duplicate offers and state the reason in writing.
 - Being underestimated only pays if you keep your written promises.
 - Declining a duplicate offer in writing, with the contract IDs that prove it, keeps partners aligned and costs nothing.
 - Renewals that run out on the calendar need an offer sent before expiry, not after.
+- Renewal terms I haven't recorded need written confirmation of contract ID and end date before I make an offer.
+- Clean written terms from a partner let me renew without a dispute, even when the old contract ID is gone.
+- Overlapping partnerships need written clarification before they cause a dispute.
+- A duplicate offer is cheap to decline in writing, and it keeps partners aligned.
+- Carrying unverified contract IDs forward creates risk; close them out in writing once both records fail to match.
+- Offers without explicit company IDs are rejected. Name both company IDs in every offer and confirm terms in writing before sending.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $527.3K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $768.9K.
 
 ## Key moments
 
@@ -63,14 +66,15 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
 - **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
 - **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
+- **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 70 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | February, Year 5: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
+| [Ines Kaldor](ines.md) | 74 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | April, Year 5: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 60 | March, Year 5: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
 
 ## Said in public
@@ -104,4 +108,6 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | June, Year 4 | $31.6K |
 | September, Year 4 | $46.5K |
 | December, Year 4 | $234.5K |
-| February, Year 5 | $358.9K |
+| March, Year 5 | $354.9K |
+| June, Year 5 | $522.1K |
+| August, Year 5 | $523.4K |

@@ -1,6 +1,6 @@
 # Solheim and Kaldor's Partnership Ends in Mutual Breach
 
-**Type:** betrayal. **Status:** active. **Began:** July, Year 2.
+**Type:** betrayal. **Status:** dormant. **Began:** July, Year 2.
 
 Ines Kaldor broke a partnership contract with Abena Solheim twice in July, Year 4, paying a $100 penalty each time.
 

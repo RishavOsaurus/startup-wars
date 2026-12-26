@@ -9,28 +9,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$19.5K** |
+| Net worth now | **$13.0K** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel cash-positive, build a personal fee reserve from dividends, renew partnerships in writing, then fund the big idea from dependable cash.
-- **Next objective:** Reach $500 personal cash from Kestrel dividends without breaking any contract.
+- **Strategy, in their words:** Keep Kestrel cash-positive, fix renewals in writing early, grow retained earnings, then fund the big idea from dependable profit.
+- **Next objective:** Get Mei-Lin's written acceptance of the k799 replacement by October.
 - **How they see themselves:** Restless and still dreaming big, but I now respect small margins. Kestrel pays its way; I want it to fund the big idea from dependable cash.
 
 ## Lessons they recorded
 
-- Raise fee cash before queuing any break.
-- Check my own live contract list before trusting anyone's.
-- Renew partnerships in writing before expiry, citing the contract ID.
 - Ask whether a renewal replaces or stacks before accepting it.
 - Label figures carefully; sloppy numbers cost trust.
 - Dividends are capped by retained earnings, so reserves have to grow gradually from profit.
 - Ask whether a renewal replaces or stacks, and state it in the offer itself.
+- Name the contract ID and state in the offer whether a renewal replaces or stacks. Check my live contract list before trusting anyone's confirmation.
+- Confirm renewals against my live contract list, and decline duplicate offers instead of stacking them.
+- Confirm a rival's contract claims against my own live list before replying, and keep messages to one per matter.
+- Renewal terms should be fixed in writing well before expiry, naming the contract ID and whether it replaces or stacks.
+- Quiet months still need a written record: check live contracts before every reply.
+- Fix renewal terms in writing months before expiry, naming the contract ID and whether it replaces or stacks.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $20.5K.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $13.7K.
 
 ## Key moments
 
@@ -61,13 +64,14 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
 - **October, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $210. `EVT-00199`
 - **November, Year 4**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00202`
+- **March, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00220`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 50 | April, Year 4: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 65 | November, Year 4: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 8 | 65 | April, Year 5: Stroud Ledger Works entered my market, Technology |
+| [Mei-Lin Achterberg](meilin.md) | 98 | 2 | 65 | August, Year 5: rejected my partnership offer |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
@@ -106,4 +110,6 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | June, Year 4 | $20.3K |
 | September, Year 4 | $22.5K |
 | December, Year 4 | $21.4K |
-| February, Year 5 | $19.5K |
+| March, Year 5 | $19.8K |
+| June, Year 5 | $17.1K |
+| August, Year 5 | $13.0K |

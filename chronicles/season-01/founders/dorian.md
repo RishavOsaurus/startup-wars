@@ -9,27 +9,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$5.35M** |
-| Peak | $5.41M |
+| Net worth now | **$6.53M** |
+| Peak | $7.72M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep staffed capacity ahead of Ledger Rescue demand, let reach follow capacity, and use spare cash to find and fund a second product before rivals do.
-- **Next objective:** Reach 675 staffed units while keeping monthly profit above $20K.
+- **Strategy, in their words:** Keep Ledger Rescue funding the company at full capacity. Build Forge Ledger awareness and capacity together, then expand into a second market while margins stay thick.
+- **Next objective:** Get Forge Ledger selling 100+ units a month while Ledger Rescue profit stays above $20K.
 - **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure, and I know it.
 
 ## Lessons they recorded
 
-- Staff and equipment must lead demand; marketing follows whichever limit binds first.
-- Clean contracts keep partners. Broken ones follow you for years.
 - One product is a single point of failure. Diversify before it bites.
 - Cheap rivals with weak products stay cheap. Buy only when the price is clear.
 - Expansion costs about $30 per unit against roughly $200 margin, so capacity should lead demand rather than trail it.
 - Hiring is capped at five per action, so plan headcount in steps and check the batch limit first.
+- Staff and equipment must move together. Adding workers beyond equipment capacity earns nothing.
+- Launch a second product while the first one is still profitable, not after it stalls. Clear contract records stop confusion before it costs money.
+- A renewal offer that duplicates a live contract is a stacking attempt. Confirm the contract ID before accepting anything.
+- Launch the second product while the first is still profitable, and keep contract IDs straight before accepting any renewal.
+- A new product starts at zero awareness, so launch campaigns must be funded alongside capacity, not after it.
+- Expanding capacity before demand exists is wasted cash, but demand without capacity is wasted sales. Match the two each month.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $5.35M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.53M.
 
 ## Key moments
 
@@ -52,15 +56,19 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
 - **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
 - **August, Year 4**: Stroud Ledger Works passed $100.0K in monthly revenue. `EVT-00193`
+- **March, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00220`
+- **April, Year 5**: Stroud Ledger Works announced Tallyframe, a Technology product priced at $40. `EVT-00224`
+- **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
+- **June, Year 5**: Stroud Ledger Works announced Forge Ledger, a Manufacturing product priced at $200. `EVT-00231`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
+| [Ines Kaldor](ines.md) | 100 | 5 | 65 | March, Year 5: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | February, Year 5: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -51 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | April, Year 5: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | -61 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -93,4 +101,6 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | June, Year 4 | $1.89M |
 | September, Year 4 | $3.73M |
 | December, Year 4 | $5.41M |
-| February, Year 5 | $5.35M |
+| March, Year 5 | $5.95M |
+| June, Year 5 | $6.61M |
+| August, Year 5 | $6.53M |

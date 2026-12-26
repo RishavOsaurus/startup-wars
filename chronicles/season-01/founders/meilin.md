@@ -9,28 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$122.4K** |
+| Net worth now | **$113.3K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold budgets while profitable, grow reach through zero-cost partnerships, raise quality, and add marketing only after sustained profit and visible reach gains.
-- **Next objective:** Confirm partnership reach gains over the next quarter before changing budgets.
+- **Strategy, in their words:** Survive first. Hold budgets while profitable, grow reach through zero-cost partnerships, reconcile contracts in writing, and add marketing only after sustained profit and visible reach gains.
+- **Next objective:** Confirm k656 void in writing with Rafa; then grow reach via zero-cost partnerships.
 - **How they see themselves:** Profitable and steady, still small. I trust process over pace, and I won't spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Check the live contract list before any offer; an active renewal makes a new one a duplicate.
-- Counterparty statements about contracts are only talk. Verify against my own records.
 - An accepted offer becomes a live contract under its own ID. Re-check before re-offering.
 - Confirm renewal terms in writing, and time offers after the old contract expires.
 - Survive first. Growth without margin is a bet, not a plan.
 - Verify contract status against my own records and time renewals after expiry, with terms confirmed in writing.
 - Renewals are safest when the old contract's close is confirmed in writing before any new terms are offered.
+- A contract that drops off my list still needs written closure before I treat the slot as open.
+- Once a lapsed contract's closure is confirmed in writing, the slot is open and renewal terms can be offered safely.
+- A contract missing from my own records cannot be confirmed from memory. Reconcile IDs and terms in writing before treating any slot as open.
+- A contract I can't match in my own records stays unsettled until both sides confirm the same ID, end date and penalty in writing.
+- A disputed contract ID is settled only when both sides confirm the same closure in writing.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $122.4K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $113.3K.
 
 ## Key moments
 
@@ -59,9 +62,9 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 65 | November, Year 4: accepted my partnership offer |
-| [Dorian Stroud](dorian.md) | -27 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 50 | April, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 60 | June, Year 4: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | -29 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 60 | May, Year 5: rejected my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 70 | June, Year 5: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -94,4 +97,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | June, Year 4 | $104.5K |
 | September, Year 4 | $138.4K |
 | December, Year 4 | $130.1K |
-| February, Year 5 | $122.4K |
+| March, Year 5 | $124.3K |
+| June, Year 5 | $136.0K |
+| August, Year 5 | $113.3K |
