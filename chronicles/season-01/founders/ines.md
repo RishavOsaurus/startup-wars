@@ -9,44 +9,33 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$16.49M** |
-| Peak | $16.49M |
+| Net worth now | **$58.10M** |
+| Peak | $58.10M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Tickwave with matched staff and capacity, keep profits in Kestrel, verify contract IDs on both engines, then fund the big idea from reserves.
-- **Next objective:** Reach 20 operators with capacity near 7,700 units; keep company cash above $170K.
-- **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I was too quick to dream and too careless with dates.
+- **Strategy, in their words:** Scale Tickwave operators and capacity together toward its 118K-unit demand, funded by Kestrel profits. Keep Kestrel cash above $170K, then fund Ambient Timekeeping from dividends.
+- **Next objective:** Reach about 52 operators and 24K capacity by mid-Year 9, then staff up toward demand.
+- **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I dreamed too fast and dated things too carelessly.
 
 ## Lessons they recorded
 
-- Notes drift from the engine; check capacity and contract IDs against live figures before acting.
-- My notes said capacity 818 while the expansion result said 826. Check live engine figures before every capacity decision.
-- Check the limiting factor before expanding. Capacity was not the constraint; staffing was.
-- Check the live limiting factor and contract dates before acting; overlapping offers create risk even when the terms look clean.
-- Output is capped by headcount as well as equipment. Capacity and staffing must rise together, and I should check live figures before deciding.
-- Capacity and headcount must rise together. Reconcile contract IDs on both engines before any renewal, not after.
-- Output is capped by staffing and equipment together. Reconcile contract records across both engines before offering or renewing anything.
-- Verify live capacity and contract IDs on the engine before each decision. My notes drifted from the engine twice.
-- Verify live capacity and headcount on the engine before deciding; my notes drifted again. Expand capacity and staff in the same month.
-- Hiring is capped per action, so the staffing gap has to be closed over several months. Check the live limiting factor before every decision.
+- Output is capped by staff and equipment together; grow both in the same month.
+- Verify live engine figures and contract IDs before every decision.
+- Reconcile records with rivals before offering or renewing anything.
+- Hiring is capped per action, so close staffing gaps over several months.
+- Pay dividends deliberately to fund new companies.
+- Demand was far above supply, so undersized staffing leaves margin on the table. Match hiring to demand.
+- Operator margin is so large that understaffing is the costliest mistake; match hiring to demand before cash becomes a constraint.
+- Capacity without operators earns nothing, so add both in step and keep hiring pace within the per-action cap.
+- Understaffing costs more than overspending on payroll. Add operators and capacity in step, and protect the cash floor before paying dividends.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $17.36M.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $60.73M.
 
 ## Key moments
 
-- **January, Year 1**: Ines Kaldor founded Kestrel Analog in Technology with $9,000, planning to sell Tickwave at $40. `EVT-00004`
-- **May, Year 1**: Achterberg Learning and Kestrel Analog signed a 6-month partnership. `EVT-00019`
-- **June, Year 1**: Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
-- **September, Year 1**: Kestrel Analog and Stroud Ledger Works signed a 6-month partnership. `EVT-00041`
-- **September, Year 1**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00042`
-- **November, Year 1**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00051`
-- **January, Year 2**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00067`
-- **March, Year 2**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00077`
-- **March, Year 2**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00078`
-- **July, Year 2**: Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 - **September, Year 2**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00097`
 - **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
@@ -82,19 +71,27 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **May, Year 8**: Kestrel Analog passed $100.0K in monthly revenue. `EVT-00386`
 - **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
 - **July, Year 8**: Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`
+- **November, Year 8**: Glowing reviews put Tickwave by Kestrel Analog in front of about 60,000 new buyers. `EVT-00408`
+- **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
+- **November, Year 8**: Kestrel Analog and Achterberg Learning signed a 6-month partnership. `EVT-00412`
+- **November, Year 8**: Kestrel Analog paid a $150.0K dividend. `EVT-00414`
+- **December, Year 8**: Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology. `EVT-00415`
+- **December, Year 8**: Kestrel Analog paid a $100.0K dividend. `EVT-00416`
+- **March, Year 9**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00436`
+- **April, Year 9**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00439`
+- **April, Year 9**: Kestrel Analog paid a $200.0K dividend. `EVT-00443`
+- **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 8: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | August, Year 8: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 61 | 25 | 60 | April, Year 9: broke our partnership contract |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | April, Year 9: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 85 | November, Year 8: our companies became partners |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
-
-> “Kestrel Analog is small, profitable, and building Tickwave toward quality 60. We aren't chasing attention. We're building a product people keep.” (December, Year 1)
 
 > “This year taught me that a bold idea still needs paying customers. Tickwave is small, but it turns a profit and its quality is climbing. Expect me to keep swinging for a breakthrough, just with a steadier balance sheet. Watch Dorian; he is the one to beat.” (January, Year 2)
 
@@ -110,32 +107,30 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 
 > “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (January, Year 8)
 
+> “This year taught me that a big idea needs a boring foundation. I was careless with dates and numbers, and that cost me trust. Expect me to keep building Tickwave steadily and verifying every contract. Then, once Kestrel's cash is ready, I'll swing at something nobody has named yet. Dorian is still ahead, so I'm not sleeping.” (January, Year 9)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| April, Year 1 | $2,957 |
-| August, Year 1 | $3,430 |
-| December, Year 1 | $3,748 |
-| April, Year 2 | $21.4K |
+| May, Year 1 | $3,088 |
+| October, Year 1 | $3,616 |
+| March, Year 2 | $21.2K |
 | August, Year 2 | $18.6K |
-| December, Year 2 | $17.5K |
-| April, Year 3 | $38.7K |
-| August, Year 3 | $6,463 |
-| December, Year 3 | $18.0K |
+| January, Year 3 | $27.5K |
+| June, Year 3 | $12.4K |
+| November, Year 3 | $18.0K |
 | April, Year 4 | $10.3K |
-| August, Year 4 | $25.8K |
-| December, Year 4 | $21.4K |
-| April, Year 5 | $18.4K |
-| August, Year 5 | $13.0K |
+| September, Year 4 | $22.5K |
+| February, Year 5 | $19.5K |
+| July, Year 5 | $15.5K |
 | December, Year 5 | $10.3K |
-| April, Year 6 | $8,238 |
-| August, Year 6 | $6,197 |
-| December, Year 6 | $5,548 |
-| April, Year 7 | $4,900 |
+| May, Year 6 | $7,105 |
+| October, Year 6 | $5,910 |
+| March, Year 7 | $5,058 |
 | August, Year 7 | $4,192 |
-| December, Year 7 | $835.2K |
-| April, Year 8 | $5.05M |
-| August, Year 8 | $14.14M |
-| October, Year 8 | $16.49M |
+| January, Year 8 | $1.72M |
+| June, Year 8 | $9.40M |
+| November, Year 8 | $22.37M |
+| April, Year 9 | $58.10M |

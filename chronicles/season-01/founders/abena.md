@@ -9,31 +9,29 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$3,241** |
+| Net worth now | **$1,942** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Build trust through verified records and non-overlapping partnerships. Fund quality only from profit, hold a cash floor, and expand only with written, checked terms.
-- **Next objective:** Send fresh, dated renewal offers only after checking all live contract IDs and dates.
-- **How they see themselves:** Small, steady and still rebuilding. Trust is the asset I am accumulating, and I will not trade it for speed.
+- **Strategy, in their words:** Accept only verified, written offers. Fix Tutor Circles quality and demand from company cash, and expand only after sales stay consistent for several months.
+- **Next objective:** Get o1888 onto my open list with matching terms, or confirm Mei-Lin's renewal in writing against k1896.
+- **How they see themselves:** Small and rebuilding, with steady partners and clean records. Trust is accumulating, but trust alone does not fill orders. The product has to earn its place.
 
 ## Lessons they recorded
 
-- A promise is only as good as the written record behind it.
-- Two engines can disagree on contract IDs even when both sides are acting in good faith. Confirm the counterparty and the record before calling anything a mismatch.
-- Confirm the counterparty and the written record before calling anything a mismatch. Matching IDs require matching counterparties.
-- Clean records let renewal talks start early, but the offer itself must still be fresh, dated and checked against every live contract.
-- Check every live contract for overlap before issuing a renewal, even when the counterparty has already accepted.
-- Renewal offers must be checked against every live contract's dates, not just the counterparty's acceptance.
-- A draft note can cite a contract ID that isn't on my engine. Check every ID before it goes into a written offer.
-- Check every contract ID in a draft against my own engine before sending, even when the counterparty has already accepted.
-- Send each counterparty one written list of live contract IDs and dates before any renewal, and confirm both engines match.
-- Matching written contract lists with both counterparties before any renewal prevents overlap and keeps records clean.
+- Accept only offers whose ID appears on my own open-offer list.
+- Check every contract ID and date against my engine before writing it into an offer.
+- Send counterparties one written list of live contracts before any renewal.
+- Clean records protect deals, but a product selling nine units a month needs fixing first.
+- A relayed offer is not an offer until it shows on my own list with a matching ID. Partnerships also need a product that fits.
+- A relayed offer ID needs to appear on my own list before I act. Renewals need a written contract list first.
+- A relayed offer ID is only real once it appears on my own list. Renewals also need written terms before the old contract lapses.
+- Check a renewal's contract ID against my own list before relying on the counterparty's record. Here the ID they cited did not match my list.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,241.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1,942.
 
 ## Key moments
 
@@ -72,15 +70,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
 - **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
 - **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
+- **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
+- **March, Year 9**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00435`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -44 | 100 | 0 | May, Year 8: broke our partnership contract |
-| [Dorian Stroud](dorian.md) | -50 | 0 | 0 | December, Year 7: broke a contract with Rafa Quillon |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 37 | 30 | March, Year 8: we agreed a partnership deal |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | September, Year 8: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | -57 | 100 | 0 | May, Year 8: broke our partnership contract |
+| [Dorian Stroud](dorian.md) | -71 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 34 | 45 | March, Year 9: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 9: we agreed a partnership deal |
 
 ## Said in public
 
@@ -98,32 +98,30 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 > “This year taught me that a small, verified contract beats a large, vague promise. Demand is my limit, not capacity, so I'm building partners and reputation before spending on ads. Rivals should expect slow, clean growth from Plainwork, and I will keep every promise I make.” (January, Year 8)
 
+> “This year taught me that clean records are necessary but not sufficient. I will keep verifying every ID before I act. Rivals should expect slow, well-documented growth, and a product that has to sell more to justify it.” (January, Year 9)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| April, Year 1 | $4,983 |
-| August, Year 1 | $3,319 |
-| December, Year 1 | $2,615 |
-| April, Year 2 | $2,030 |
+| May, Year 1 | $4,539 |
+| October, Year 1 | $2,585 |
+| March, Year 2 | $2,256 |
 | August, Year 2 | $1,416 |
-| December, Year 2 | $1,678 |
-| April, Year 3 | $3,275 |
-| August, Year 3 | $11.4K |
-| December, Year 3 | $9,854 |
+| January, Year 3 | $2,149 |
+| June, Year 3 | $9,481 |
+| November, Year 3 | $11.4K |
 | April, Year 4 | $8,146 |
-| August, Year 4 | $6,740 |
-| December, Year 4 | $4,074 |
-| April, Year 5 | $14.5K |
-| August, Year 5 | $15.1K |
+| September, Year 4 | $7,658 |
+| February, Year 5 | $7,470 |
+| July, Year 5 | $16.0K |
 | December, Year 5 | $14.1K |
-| April, Year 6 | $17.9K |
-| August, Year 6 | $14.3K |
-| December, Year 6 | $3,862 |
-| April, Year 7 | $5,607 |
+| May, Year 6 | $18.9K |
+| October, Year 6 | $8,763 |
+| March, Year 7 | $3,815 |
 | August, Year 7 | $4,391 |
-| December, Year 7 | $4,110 |
-| April, Year 8 | $3,542 |
-| August, Year 8 | $3,357 |
-| October, Year 8 | $3,241 |
+| January, Year 8 | $4,230 |
+| June, Year 8 | $3,456 |
+| November, Year 8 | $3,177 |
+| April, Year 9 | $1,942 |

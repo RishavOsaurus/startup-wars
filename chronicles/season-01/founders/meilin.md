@@ -9,31 +9,29 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$47.3K** |
+| Net worth now | **$49.3K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first: keep fixed spend below monthly margin, grow only after profitable months, and count only terms whose IDs match on both engines.
-- **Next objective:** Three consecutive profitable months with budgets unchanged, then confirm Rafa's renewal ID.
-- **How they see themselves:** Small, solvent and profitable again, though barely. I would rather be late than wrong.
+- **Strategy, in their words:** Survive first. Keep fixed spend below monthly margin, grow only after profitable months, and accept only zero-penalty terms with matching IDs on both engines.
+- **Next objective:** Hold budgets through a third consecutive profitable month, then reassess reach spend.
+- **How they see themselves:** Small, solvent and profitable, though barely. I would rather be late than wrong, and I am still waiting for the profit streak to prove itself.
 
 ## Lessons they recorded
 
-- A failed marketing test is cheaper to reverse than to defend.
-- Process outlasts pace.
-- Contract IDs must match on both engines before any term counts as live.
-- A mismatched contract ID is a question to answer on both engines, not a term to assume.
-- Renewal deadlines are months away; confirming matched IDs now matters more than sending offers early.
-- Reach spend pays back only if a buyer's monthly margin can cover the acquisition cost; check that before raising marketing.
-- A contract ID that matches on both engines turns a claim into a live term.
-- A renewal that cites an ID I have no record of is a question to answer, not a term to accept.
-- Awareness-limited demand only pays for reach when a buyer's margin covers the acquisition cost; $36 margin at 0.03 units a month does not.
-- Reach spend that cannot be covered by a buyer's monthly margin is a cost, not growth.
+- Reach spend pays only when a buyer's monthly margin covers the acquisition cost.
+- A contract ID that matches on both engines is a live term; an unmatched one is a question.
+- Zero-penalty word-of-mouth partnerships are low-risk, but renewals need written IDs first.
+- Discipline outlasts brilliance: thin profit still compounds if costs stay below it.
+- A renewal offer whose ID I cannot find on my own engine is a question, not a live term.
+- Before accepting a renewal, check whether the deal is already live under a contract ID. A signed offer can already be in force.
+- A renewal should be put in writing before the old term ends, so the new contract ID can be matched on both engines.
+- A signed offer can already be in force under a live contract. Check the contract list before accepting a renewal.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $47.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $49.3K.
 
 ## Key moments
 
@@ -64,15 +62,19 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
 - **September, Year 7**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00341`
 - **March, Year 8**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00374`
+- **November, Year 8**: Kestrel Analog and Achterberg Learning signed a 6-month partnership. `EVT-00412`
+- **January, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00427`
+- **March, Year 9**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00435`
+- **April, Year 9**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00439`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 8: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -92 | 1 | 0 | December, Year 7: broke a contract with Rafa Quillon |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | September, Year 8: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 90 | March, Year 8: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | April, Year 9: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 9: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 9: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -90,32 +92,30 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 > “This year taught me that a business can look busy and still be shrinking. I'm keeping fixed costs under margin and growing only once that holds. Expect small, steady moves from me, and no promises I can't check.” (January, Year 8)
 
+> “This year taught me that a thin margin is still a margin, and that a contract without a matching ID is not a contract. Rivals should expect me to grow only after profitable months, slowly and on written terms. I'm not chasing Dorian's numbers. I'm chasing a streak.” (January, Year 9)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| April, Year 1 | $5,961 |
-| August, Year 1 | $4,162 |
-| December, Year 1 | $7,647 |
-| April, Year 2 | $62.6K |
+| May, Year 1 | $5,404 |
+| October, Year 1 | $4,133 |
+| March, Year 2 | $47.7K |
 | August, Year 2 | $105.5K |
-| December, Year 2 | $124.9K |
-| April, Year 3 | $169.0K |
-| August, Year 3 | $133.3K |
-| December, Year 3 | $115.3K |
+| January, Year 3 | $141.1K |
+| June, Year 3 | $136.5K |
+| November, Year 3 | $127.5K |
 | April, Year 4 | $117.8K |
-| August, Year 4 | $125.3K |
-| December, Year 4 | $130.1K |
-| April, Year 5 | $128.4K |
-| August, Year 5 | $113.3K |
+| September, Year 4 | $138.4K |
+| February, Year 5 | $122.4K |
+| July, Year 5 | $129.1K |
 | December, Year 5 | $97.6K |
-| April, Year 6 | $93.4K |
-| August, Year 6 | $65.1K |
-| December, Year 6 | $70.6K |
-| April, Year 7 | $55.3K |
+| May, Year 6 | $63.9K |
+| October, Year 6 | $73.4K |
+| March, Year 7 | $57.1K |
 | August, Year 7 | $46.3K |
-| December, Year 7 | $44.3K |
-| April, Year 8 | $44.6K |
-| August, Year 8 | $44.4K |
-| October, Year 8 | $47.3K |
+| January, Year 8 | $45.5K |
+| June, Year 8 | $44.4K |
+| November, Year 8 | $49.6K |
+| April, Year 9 | $49.3K |

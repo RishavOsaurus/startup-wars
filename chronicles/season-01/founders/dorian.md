@@ -9,39 +9,33 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$194.96M** |
+| Net worth now | **$175.56M** |
 | Peak | $410.67M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Clear ops bottlenecks, scale Forge and Tallyframe to cut Rescue's profit share, keep every contract confirmed on both engines, then build toward buying the room.
-- **Next objective:** Hire the remaining ops staff in the next months and lift Rescue sales toward demand.
-- **How they see themselves:** Richest I've been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
+- **Strategy, in their words:** Fill operations staffing across Rescue, Forge and Tallyframe, add equipment where capacity binds, and scale Forge and Tallyframe to shrink Rescue's profit share. Keep every contract clean.
+- **Next objective:** Reach full operations staffing on all three products within four months.
+- **How they see themselves:** Richest I've been and still hungry. Rescue carries too much of the profit, and fixing that is the job. Staffing is the choke point, not demand.
 
 ## Lessons they recorded
 
-- Breaking a contract on my engine does not close it on the other side's books; confirm both engines first.
-- Confirm both engines before any penalty claim, and pay with a memo so the other side can match it.
-- Unmet demand is lost margin, and contract IDs must match on both engines before any payment claim.
-- Confirm contract status on both engines in writing before the other side has to ask.
-- Reissue contracts as fresh written offers with their own IDs. Confirming both engines beats arguing over old IDs.
-- Reissue offers with explicit company IDs. Empty company fields get rejected, and unconfirmed IDs stall deals.
-- Unmet demand is lost margin. Confirm each contract's terms on both engines in writing before anyone has to ask.
-- Reissue offers with explicit company IDs and confirm both engines in writing before any claim. Unmet demand is lost margin.
-- Check the binding constraint before spending on marketing. Unserved demand is wasted when staffing caps sales.
-- Hiring is capped per action, so large staffing gaps need to be closed over several months.
+- Confirm contract terms on both engines in writing before anyone has to ask.
+- Find the binding constraint before spending; unserved demand is wasted when staffing caps sales.
+- Hiring is capped per action, so large staffing gaps close over several months.
+- Check reported hire limits before planning; rejected actions change nothing.
+- Never overstate a penalty claim. Trust lost that way is hard to win back.
+- Per-action hire caps mean large staffing gaps close over several months. Stack hires across actions and track the constraint each month.
+- Per-action hire caps mean large staffing gaps close over several months; stack hires across actions and track the binding constraint each month.
+- Per-action hire caps can be stacked in one month to close large gaps faster.
+- Per-action hire caps can be stacked in one month to close large gaps faster, provided cash covers the payroll.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $194.15M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $174.76M.
 
 ## Key moments
 
-- **June, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00025`
-- **September, Year 1**: Kestrel Analog and Stroud Ledger Works signed a 6-month partnership. `EVT-00041`
-- **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
-- **November, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00050`
-- **November, Year 1**: Dorian Stroud's net worth passed $100.0K, reaching $172.2K. `EVT-00055`
 - **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
 - **March, Year 2**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00078`
 - **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
@@ -82,14 +76,19 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **May, Year 8**: Stroud Ledger Works put $500.0K into new capacity for Tallyframe. `EVT-00381`
 - **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
 - **August, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00400`
+- **November, Year 8**: A service outage at Stroud Ledger Works dented its reputation and product quality. `EVT-00409`
+- **November, Year 8**: A dispute over shared clients split Stroud Ledger Works and Quillon Advisory, and any partnership between them ended. `EVT-00410`
+- **December, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00419`
+- **March, Year 9**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00436`
+- **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 8: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 9: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | August, Year 8: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 28 | 58 | 45 | April, Year 9: rejected my partnership offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
@@ -108,32 +107,30 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 
 > “This year taught me that margin comes from staffing and capacity, not from grabbing it in the room. Rivals should expect more Forge and Tallyframe volume, fewer loose claims, and a company that stops leaning on Rescue. I'm still hungry, and the room is still in sight.” (January, Year 8)
 
+> “This year taught me demand is worthless until you can serve it. Rescue pays the bills, but staffing holds us back. Expect us to fill every seat we can and keep scaling Forge and Tallyframe. Expect my margins to tighten and my contracts to get cleaner.” (January, Year 9)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| April, Year 1 | $3,361 |
-| August, Year 1 | $2,724 |
-| December, Year 1 | $170.7K |
-| April, Year 2 | $428.6K |
+| May, Year 1 | $2,525 |
+| October, Year 1 | $70.6K |
+| March, Year 2 | $364.4K |
 | August, Year 2 | $621.5K |
-| December, Year 2 | $823.5K |
-| April, Year 3 | $842.6K |
-| August, Year 3 | $957.0K |
-| December, Year 3 | $976.2K |
+| January, Year 3 | $1.05M |
+| June, Year 3 | $848.9K |
+| November, Year 3 | $963.2K |
 | April, Year 4 | $1.11M |
-| August, Year 4 | $3.02M |
-| December, Year 4 | $5.41M |
-| April, Year 5 | $7.72M |
-| August, Year 5 | $6.53M |
+| September, Year 4 | $3.73M |
+| February, Year 5 | $5.35M |
+| July, Year 5 | $5.89M |
 | December, Year 5 | $8.56M |
-| April, Year 6 | $14.23M |
-| August, Year 6 | $17.12M |
-| December, Year 6 | $30.31M |
-| April, Year 7 | $41.91M |
+| May, Year 6 | $15.46M |
+| October, Year 6 | $23.74M |
+| March, Year 7 | $45.30M |
 | August, Year 7 | $159.64M |
-| December, Year 7 | $141.31M |
-| April, Year 8 | $130.60M |
-| August, Year 8 | $373.70M |
-| October, Year 8 | $194.96M |
+| January, Year 8 | $114.14M |
+| June, Year 8 | $366.88M |
+| November, Year 8 | $169.16M |
+| April, Year 9 | $175.56M |

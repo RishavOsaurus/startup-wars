@@ -26,3 +26,8 @@
 - **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
 - **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
 - **July, Year 8**: Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`
+- **November, Year 8**: Glowing reviews put Tickwave by Kestrel Analog in front of about 60,000 new buyers. `EVT-00408`
+- **November, Year 8**: A dispute over shared clients split Stroud Ledger Works and Quillon Advisory, and any partnership between them ended. `EVT-00410`
+- **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
+- **December, Year 8**: Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology. `EVT-00415`
+- **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`

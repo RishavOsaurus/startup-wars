@@ -9,39 +9,33 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$47.72M** |
-| Peak | $47.72M |
+| Net worth now | **$75.53M** |
+| Peak | $75.53M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Quillon's deal-desk partnerships, keep ops ahead of demand, and sign only offers whose IDs match on both engines.
-- **Next objective:** Get Abena and Mei-Lin to accept the new partnership offers and confirm the IDs in writing.
-- **How they see themselves:** Cleaner and sharper than last year. The ops bottleneck is under control, contracts are in writing, and I'm still chasing Dorian.
+- **Strategy, in their words:** Scale the Deal Desk with matched staffing and capacity. Keep partnerships written, ID-matched and non-overlapping, and hold cash for real opportunities.
+- **Next objective:** Reach 13,400 monthly units sold and push Quillon past a $100M valuation.
+- **How they see themselves:** Sharper than last year: contracts are in writing, operations are under control, and Dorian is still in my sights.
 
 ## Lessons they recorded
 
-- Verify contract records on both sides before treating any status as closed.
-- A payment date that differs between the two engines is a verification item, not a closed matter.
-- A penalty confirmed on one engine still needs matching records on the other before a new offer is signed.
-- Two live IDs with one counterparty need reconciling before any renewal. Ask each side for its own ID list.
-- Ops capacity is the binding constraint on margin; hiring ahead of demand beats waiting for shortfalls to show up in revenue.
-- A counterparty's verbal status can contradict itself across messages. Ask for one written ID list and check it against my engine.
-- A rejected offer can return under the same terms with a new message. Check the open-offer list on my engine before treating a reissue as live.
-- A reissued offer isn't live until it appears on my own open-offer list, whatever a counterparty says.
-- Before signing a new partnership, check it against any live contract with the same counterparty, so overlapping deals don't stack.
-- Make\_offer fails silently without the company field. Populate with\_company and company, then confirm the offer appears on my open-offer list.
+- Confirm an offer appears on your open-offer list before counting it as live.
+- Populate both company fields, or the engine rejects the offer silently.
+- Check new partnerships against live contracts so overlapping deals don't stack.
+- Capacity without workers sits unused, so hire to match demand.
+- Written terms and explicit IDs beat verbal assurances.
+- Name the offer ID in every message, and send a fresh offer rather than chasing a stale one.
+- Count a partnership as live only after both engines show it accepted, not when it's merely sent.
+- Duplicate offers under different IDs create confusion. Confirm live contract IDs explicitly before sending anything new.
+- Demand that exceeds capacity is wasted; hire operators in step with capacity, not behind it.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $70.11M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $110.96M.
 
 ## Key moments
 
-- **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
-- **May, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00021`
-- **June, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00025`
-- **June, Year 1**: Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
-- **July, Year 1**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-00031`
 - **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
 - **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
 - **November, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00050`
@@ -82,15 +76,20 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **November, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00352`
 - **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
 - **August, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00400`
+- **November, Year 8**: A dispute over shared clients split Stroud Ledger Works and Quillon Advisory, and any partnership between them ended. `EVT-00410`
+- **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
+- **December, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00419`
+- **January, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00427`
+- **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 84 | 0 | 45 | May, Year 8: broke a contract with Abena Solheim |
-| [Dorian Stroud](dorian.md) | 47 | 44 | 43 | August, Year 8: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | September, Year 8: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | September, Year 8: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 85 | November, Year 8: our companies became partners |
+| [Dorian Stroud](dorian.md) | -49 | 97 | 5 | April, Year 9: broke a contract with Ines Kaldor |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 9: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | January, Year 9: accepted my partnership offer |
 
 ## Said in public
 
@@ -108,32 +107,30 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 
 > “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.” (January, Year 8)
 
+> “This year taught me that being underestimated is a head start if your paperwork is clean. Expect more deal-desk partnerships, tighter contracts, and me still coming for Dorian.” (January, Year 9)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| April, Year 1 | $5,709 |
-| August, Year 1 | $20.3K |
-| December, Year 1 | $48.0K |
-| April, Year 2 | $51.5K |
+| May, Year 1 | $5,476 |
+| October, Year 1 | $34.9K |
+| March, Year 2 | $61.0K |
 | August, Year 2 | $11.1K |
-| December, Year 2 | $18.3K |
-| April, Year 3 | $27.5K |
-| August, Year 3 | $30.6K |
-| December, Year 3 | $33.1K |
+| January, Year 3 | $25.6K |
+| June, Year 3 | $24.7K |
+| November, Year 3 | $32.7K |
 | April, Year 4 | $21.1K |
-| August, Year 4 | $35.9K |
-| December, Year 4 | $234.5K |
-| April, Year 5 | $366.9K |
-| August, Year 5 | $523.4K |
+| September, Year 4 | $46.5K |
+| February, Year 5 | $358.9K |
+| July, Year 5 | $510.5K |
 | December, Year 5 | $1.07M |
-| April, Year 6 | $2.17M |
-| August, Year 6 | $2.42M |
-| December, Year 6 | $3.58M |
-| April, Year 7 | $7.96M |
+| May, Year 6 | $1.99M |
+| October, Year 6 | $3.40M |
+| March, Year 7 | $6.58M |
 | August, Year 7 | $16.65M |
-| December, Year 7 | $21.44M |
-| April, Year 8 | $25.74M |
-| August, Year 8 | $29.21M |
-| October, Year 8 | $47.72M |
+| January, Year 8 | $23.88M |
+| June, Year 8 | $24.47M |
+| November, Year 8 | $62.79M |
+| April, Year 9 | $75.53M |
