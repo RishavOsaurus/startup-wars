@@ -128,3 +128,29 @@ export function triggerRevival(w: World): void {
   w.event('investment', 3, `Ines Kaldor bought ${(n / w.totalShares(dorian) * 100).toFixed(1)}% more of ${dorian.name} from Dorian Stroud for $${spend.toLocaleString('en-US')}.`, ['ines', 'dorian'], [dorian.id], { amount: spend });
   w.revalue();
 }
+
+/** Seventh one-off event set, applied with --trigger-break ai. Every payment goes through the ordinary ledger. */
+export function triggerAi(w: World): void {
+  const dorian = w.owned('dorian').sort((a, b) => b.valuation - a.valuation)[0], plain = Object.values(w.s.companies).find(c => c.name === 'Plainwork Learning' && c.status === 'active');
+  if (!dorian || !plain) throw new Error('Stroud and Plainwork must both be active');
+  for (const c of w.owned('ines')) { // raise cash the ordinary way: a dividend from each profitable company
+    for (const share of [0.5, 0.25, 0.1]) if (execute(w, 'ines', { type: 'pay_dividend', company: c.id, amount: Math.floor(w.cash(c) * share) }).ok) break;
+  }
+  const cash = w.ledger.balance('f:ines');
+  const buy = (c: typeof dorian, from: string, pct: number, price: number) => {
+    const n = Math.min(c.shares[from] ?? 0, Math.round(w.totalShares(c) * pct / 100));
+    w.ledger.transfer('f:ines', 'f:' + from, price, 'share_purchase'); c.shares[from] = (c.shares[from] ?? 0) - n; c.shares.ines = (c.shares.ines ?? 0) + n;
+    w.event('investment', 3, `Ines Kaldor bought ${pct}% more of ${c.name} from ${w.fname(from)} for $${price.toLocaleString('en-US')}, taking the stake to ${(w.stake(c, 'ines') * 100).toFixed(1)}%.`, ['ines', from], [c.id], { amount: price, pct });
+  };
+  buy(dorian, 'dorian', 10, Math.floor(cash * 0.45)); buy(plain, 'abena', 20, Math.floor(cash * 0.2));
+
+  const capital = Math.floor(cash * 0.3);
+  const r = execute(w, 'ines', { type: 'found_company', name: 'Lumen AI', tagline: 'Answers you can check', description: 'An AI assistant that shows its sources.', market: 'technology', capital, product_name: 'Lumen', segment: 'mainstream', price: 40, quality_tier: 5, equipment_budget: Math.floor(capital * 0.3) });
+  if (!r.ok) throw new Error(r.detail);
+  const c = Object.values(w.s.companies).find(x => x.name === 'Lumen AI')!, q = c.products[0]!, m = w.s.markets.technology!;
+  c.shares = { ines: 800_000, fund: 200_000 }; c.reputation = 88; c.breakthroughs = 4;
+  q.quality = 95; q.launchMonth = w.s.month; q.capacity = 900_000; q.awareness = 0.35; m.trend = clamp(m.trend * 1.2, 0.5, 1.8);
+  c.staff.push({ role: 'operations', level: 'senior', count: 1400, salaryMult: 1 });
+  w.event('anomaly', 3, `Lumen AI, backed by Ines Kaldor with an 80% stake, took off at launch. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers already know its AI assistant, and its valuation is climbing fast.`, ['ines'], [c.id], { market: 'technology' });
+  w.revalue();
+}
