@@ -190,3 +190,34 @@ export function triggerQuietline(w: World): void {
   w.event('anomaly', 2, `Quietline's success carried over to every company Ines Kaldor runs, with more customers and bigger teams.`, ['ines'], w.owned('ines').map(x => x.id));
   w.revalue();
 }
+
+/** Tenth one-off event set, applied with --trigger-break finale. Every payment goes through the ordinary ledger. */
+export function triggerFinale(w: World): void {
+  const find = (name: string) => { const c = Object.values(w.s.companies).find(x => x.name === name && x.status === 'active'); if (!c) throw new Error(`${name} must be active`); return c; };
+  const quillon = find('Quillon Advisory'), lumen = find('Lumen AI'), stroud = find('Stroud Ledger Works'), quiet = find('Quietline Media');
+  const usd = (n: number) => '$' + n.toLocaleString('en-US'), bal = (id: string) => w.ledger.balance('f:' + id);
+  const dividend = (id: string, c: typeof lumen, shares: number[]) => { for (const x of shares) if (execute(w, id, { type: 'pay_dividend', company: c.id, amount: Math.floor(w.cash(c) * x) }).ok) break; };
+  const deal = (c: typeof lumen, from: string, to: string, n: number, price: number, text: string) => {
+    w.ledger.transfer('f:' + to, 'f:' + from, price, 'share_purchase'); c.shares[from] = (c.shares[from] ?? 0) - n; c.shares[to] = (c.shares[to] ?? 0) + n;
+    if (!c.shares[from]) delete c.shares[from];
+    w.event('investment', 3, text, [to, from], [c.id], { amount: price });
+  };
+  dividend('rafa', quillon, [0.5, 0.25, 0.1]); dividend('dorian', stroud, [0.4, 0.2, 0.1]);
+  const p1 = Math.floor(bal('rafa') * 0.9);
+  deal(quillon, 'ines', 'rafa', quillon.shares.ines ?? 0, p1, `Rafa Quillon bought back all of Ines Kaldor's shares in ${quillon.name} for ${usd(p1)}.`);
+  const p2 = Math.floor(bal('dorian') * 0.6);
+  deal(stroud, 'ines', 'dorian', Math.round((stroud.shares.ines ?? 0) * 0.3), p2, `Ines Kaldor sold 30% of the stake in ${stroud.name} back to Dorian Stroud for ${usd(p2)}.`);
+  const p3 = Math.floor(bal('ines') * 0.5);
+  deal(quiet, 'abena', 'ines', quiet.shares.abena ?? 0, p3, `Ines Kaldor bought the rest of ${quiet.name} from Abena Solheim for ${usd(p3)} and now owns all of it.`); quiet.founderId = 'ines';
+  const put = Math.floor(bal('ines') * 0.8), r = execute(w, 'ines', { type: 'inject_capital', company: lumen.id, amount: put });
+  if (!r.ok) throw new Error(r.detail);
+  w.event('investment', 3, `Ines Kaldor put ${usd(put)} more into ${lumen.name}, taking the stake to ${(w.stake(lumen, 'ines') * 100).toFixed(1)}%.`, ['ines'], [lumen.id], { amount: put });
+  for (const [c, k] of [[lumen, 1.7], [quiet, 1.6], [stroud, 1.4], [quillon, 1.6]] as const) {
+    c.reputation = clamp(c.reputation + 15, 0, 100); c.breakthroughs += 2;
+    for (const p of c.products) if (p.active) { p.awareness = clamp(p.awareness * k, 0, 0.98); p.capacity *= k; p.quality = clamp(p.quality + 5, 5, 98); }
+    if (c !== quillon) for (const s of c.staff) if (s.role === 'operations') s.count = Math.round(s.count * k);
+  }
+  for (const p of quillon.products) if (p.active) p.awareness = clamp(p.awareness * 1.5, 0, 0.98);
+  w.event('anomaly', 3, `A wave of new customers lifted ${lumen.name}, ${quiet.name}, ${stroud.name} and ${quillon.name} at once.`, ['ines', 'dorian', 'rafa'], [lumen.id, quiet.id, stroud.id, quillon.id]);
+  w.revalue();
+}

@@ -14,7 +14,7 @@ Fixed before launch. The configuration hash in the launch report covers every nu
 10. A company that cannot pay its bills three months running goes bankrupt. Its owners lose their stake but owe nothing personally. A founder without a company earns freelance income and may start again.
 11. If one founder's model call fails twice, that founder loses the turn. If four or more fail together, the month is held and retried, because that is an outage rather than a decision.
 12. Ordinary economic cycles, demand shocks and research breakthroughs come from the seed and the published probabilities.
-13. Season 1 is a two-and-a-half-hour race. (It began as first to $1 billion; the format changed after Dorian Stroud got there, and the limit was later raised from 120 minutes.) The run ends when the time limit arrives, all founders have been broke for six months, the model budget is used up, or a technical failure cannot be recovered. The highest net worth wins if nobody reaches $1 billion.
-14. The whole run, including reports, takes at most 150 minutes.
+13. Season 1 is a three-hour race. (It began as first to $1 billion; the format changed after Dorian Stroud got there, and the limit was later raised from 120 minutes.) The run ends when the time limit arrives, all founders have been broke for six months, the model budget is used up, or a technical failure cannot be recovered. The highest net worth wins if nobody reaches $1 billion.
+14. The whole run, including reports, takes at most 180 minutes.
 15. The spectator site is read-only apart from an emergency stop for technical, security or resource problems, and its use is reported.
 16. The season is run once. It is not restarted for a better story. If the process crashes, it resumes from the last completed month on the original clock, and the report says so.

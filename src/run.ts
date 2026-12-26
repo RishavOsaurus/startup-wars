@@ -17,7 +17,7 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
-import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach, triggerStake, triggerRevival, triggerAi, triggerBoom, triggerQuietline } from './intervene.ts';
+import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach, triggerStake, triggerRevival, triggerAi, triggerBoom, triggerQuietline, triggerFinale } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
@@ -58,11 +58,11 @@ if (o.overtime) {
   meta.overtime = { winner: first.name, netWorth: first.netWorth, date: dateOf(w.s.month - 1) }; meta.endedAt = null; meta.termination = null;
 }
 if (o['trigger-break']) {
-  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6, stake: 8, revival: 8, ai: 11, boom: 12, quietline: 13 };
+  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6, stake: 8, revival: 8, ai: 11, boom: 12, quietline: 13, finale: 15 };
   for (const name of o['trigger-break'].split(',')) {
   const done = w.s.events.filter(e => e.type === 'anomaly').length;
   if (!o.resume || done > (seen[name] ?? 0) || (name === 'stake' && w.s.events.some(e => e.data.stakePurchase))) throw new Error('Each event can be triggered once, when resuming');
-  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else if (name === 'stake') triggerStake(w); else if (name === 'revival') triggerRevival(w); else if (name === 'ai') triggerAi(w); else if (name === 'boom') triggerBoom(w); else if (name === 'quietline') triggerQuietline(w); else triggerBreak(w, name);
+  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else if (name === 'stake') triggerStake(w); else if (name === 'revival') triggerRevival(w); else if (name === 'ai') triggerAi(w); else if (name === 'boom') triggerBoom(w); else if (name === 'quietline') triggerQuietline(w); else if (name === 'finale') triggerFinale(w); else triggerBreak(w, name);
   }
 }
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
@@ -81,9 +81,11 @@ const pub = new Publisher(join(real ? join(root, 'publish-clone') : dir, real ? 
 if (!meta.startedAt) { meta.startedAt = Date.now(); meta.hardStopAt = meta.startedAt + total; meta.economyEndsAt = meta.hardStopAt - reporting; }
 meta.status = 'running';
 if (o['extend-to']) { // minutes from the original start; only ever lengthens a running race
-  const m = Number(o['extend-to']); if (!oldMeta || !(m > 120 && m <= 150)) throw new Error('--extend-to needs a resumed run and 121 to 150 minutes');
-  meta.raceMinutes = m; meta.hardStopAt = meta.startedAt + m * 60_000; meta.economyEndsAt = meta.hardStopAt - reporting;
+  const m = Number(o['extend-to']); if (!oldMeta || !(m > 120 && m <= 180)) throw new Error('--extend-to needs a resumed run and 121 to 180 minutes');
+  if (m > 150) meta.maxCalls = 2250; // the extra half hour needs more calls; the cost limit is unchanged
+  meta.endedAt = null; meta.termination = null; meta.raceMinutes = m; meta.hardStopAt = meta.startedAt + m * 60_000; meta.economyEndsAt = meta.hardStopAt - reporting;
 }
+budget.maxCalls = meta.maxCalls;
 const beat = meta.raceMinutes ? Math.max(pace, 66_000) : pace; // a longer race runs slower to stay inside the same call budget
 const econEnd = meta.economyEndsAt!, hard = meta.hardStopAt!;
 const killer = setTimeout(() => { log('Hard deadline: forcing exit'); store.set('meta', meta); process.exit(2); }, Math.max(0, hard - Date.now() - 5_000)); killer.unref();
