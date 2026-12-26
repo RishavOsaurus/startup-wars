@@ -20,4 +20,4 @@ One Node process, no framework, no runtime dependencies. Node runs the TypeScrip
 - Publishing uses its own clone and may only write to `README.md`, `CHANGELOG.md`, `chronicles/`, `data/exports/` and `docs/results/`. Jobs run one at a time. Failed pushes stay committed locally and go out with the next one.
 - Randomness is keyed by seed and purpose, not drawn from a stream, so founders' choices cannot shift the economy's luck.
 - The site listens on 127.0.0.1 only and checks the Host header. Its one write route is the emergency stop.
-- The economy stops at least five minutes before the limit. A watchdog forces an exit just before 120 minutes.
+- The economy stops at least five minutes before the limit. A watchdog forces an exit just before the limit (150 minutes for Season 1).

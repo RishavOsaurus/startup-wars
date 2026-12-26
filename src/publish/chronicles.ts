@@ -169,7 +169,7 @@ export function standing(w: World, meta: Meta, journeys: Record<string, string |
 
 export function readmeStatus(w: World, meta: Meta, now = Date.now()): string {
   const s = w.s, latest = s.events.filter(e => e.importance === 3).at(-1), done = meta.status === 'finished', r = ranking(s);
-  return based(`${banner(meta)}${done ? `## Final results\n\n${meta.overtime ? `**${r[0]!.name} won the two-hour race with ${usd(r[0]!.netWorth)}.** ${meta.overtime.winner} was first to $1 billion, in ${meta.overtime.date}. ` : `**${r[0]!.name} ${r[0]!.netWorth >= C.victoryNetWorth ? 'became the first billionaire' : 'finished first'} with ${usd(r[0]!.netWorth)}.** ${r[0]!.netWorth >= C.victoryNetWorth ? '' : 'Nobody reached $1 billion. '}`}Read the [final report](chronicles/season-01/final/FINAL_REPORT.md).` : `## Live status\n\nSeason 1, **${meta.status}**.`}
+  return based(`${banner(meta)}${done ? `## Final results\n\n${meta.overtime ? `**${r[0]!.name} won the timed race with ${usd(r[0]!.netWorth)}.** ${meta.overtime.winner} was first to $1 billion, in ${meta.overtime.date}. ` : `**${r[0]!.name} ${r[0]!.netWorth >= C.victoryNetWorth ? 'became the first billionaire' : 'finished first'} with ${usd(r[0]!.netWorth)}.** ${r[0]!.netWorth >= C.victoryNetWorth ? '' : 'Nobody reached $1 billion. '}`}Read the [final report](chronicles/season-01/final/FINAL_REPORT.md).` : `## Live status\n\nSeason 1, **${meta.status}**.`}
 
 ${table(w)}
 

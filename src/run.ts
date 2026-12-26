@@ -17,12 +17,12 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
-import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach } from './intervene.ts';
+import { triggerBreak, triggerShakeup, triggerTakeover, triggerBreach, triggerStake } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
   minutes: { type: 'string', default: '120' }, 'report-minutes': { type: 'string' }, pace: { type: 'string' }, months: { type: 'string' }, 'publish-every': { type: 'string', default: '5' },
-  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false }, 'trigger-break': { type: 'string' }, overtime: { type: 'boolean', default: false },
+  'max-calls': { type: 'string', default: '1800' }, 'max-cost': { type: 'string', default: '5' }, hold: { type: 'boolean', default: false }, 'trigger-break': { type: 'string' }, overtime: { type: 'boolean', default: false }, 'extend-to': { type: 'string' },
 } });
 const mode = o.mode === 'live' ? 'live' : 'mock', real = mode === 'live' && !o.rehearse;
 if (real && !o.launch) { console.error('Refusing to start: the real experiment needs an explicit --launch.'); process.exit(1); }
@@ -58,9 +58,9 @@ if (o.overtime) {
   meta.overtime = { winner: first.name, netWorth: first.netWorth, date: dateOf(w.s.month - 1) }; meta.endedAt = null; meta.termination = null;
 }
 if (o['trigger-break']) {
-  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6 }, name = o['trigger-break'], done = w.s.events.filter(e => e.type === 'anomaly').length;
-  if (!o.resume || done > (seen[name] ?? 0)) throw new Error('Each event can be triggered once, when resuming');
-  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else triggerBreak(w, name);
+  const seen: Record<string, number> = { shakeup: 1, takeover: 4, breach: 6, stake: 8 }, name = o['trigger-break'], done = w.s.events.filter(e => e.type === 'anomaly').length;
+  if (!o.resume || done > (seen[name] ?? 0) || (name === 'stake' && w.s.events.some(e => e.data.stakePurchase))) throw new Error('Each event can be triggered once, when resuming');
+  if (name === 'shakeup') triggerShakeup(w); else if (name === 'takeover') triggerTakeover(w); else if (name === 'breach') triggerBreach(w); else if (name === 'stake') triggerStake(w); else triggerBreak(w, name);
 }
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
 
@@ -77,6 +77,11 @@ const pub = new Publisher(join(real ? join(root, 'publish-clone') : dir, real ? 
 // ---- clock starts here; everything below counts against the limit ----
 if (!meta.startedAt) { meta.startedAt = Date.now(); meta.hardStopAt = meta.startedAt + total; meta.economyEndsAt = meta.hardStopAt - reporting; }
 meta.status = 'running';
+if (o['extend-to']) { // minutes from the original start; only ever lengthens a running race
+  const m = Number(o['extend-to']); if (!oldMeta || !(m > 120 && m <= 150)) throw new Error('--extend-to needs a resumed run and 121 to 150 minutes');
+  meta.raceMinutes = m; meta.hardStopAt = meta.startedAt + m * 60_000; meta.economyEndsAt = meta.hardStopAt - reporting;
+}
+const beat = meta.raceMinutes ? Math.max(pace, 66_000) : pace; // a longer race runs slower to stay inside the same call budget
 const econEnd = meta.economyEndsAt!, hard = meta.hardStopAt!;
 const killer = setTimeout(() => { log('Hard deadline: forcing exit'); store.set('meta', meta); process.exit(2); }, Math.max(0, hard - Date.now() - 5_000)); killer.unref();
 let awake: ChildProcess | null = null;
@@ -122,7 +127,7 @@ try {
     if (Date.now() >= econEnd - (mode === 'live' ? 60_000 : 1000)) { stop('the configured time limit was reached'); break; }
     if (w.s.month >= maxMonths) { stop(`the rehearsal limit of ${maxMonths} months was reached`); break; }
     if (budget.exhausted()) { stop('the authorized model budget was exhausted'); break; }
-    nextMonthAt = Math.max(nextMonthAt + pace, Date.now());
+    nextMonthAt = Math.max(nextMonthAt + beat, Date.now());
     const contacts = w.s.messages.length, offers = w.s.offers.length;
     try { await round(w, ask, 'main', F, store.decision); outages = 0; }
     catch (e) {

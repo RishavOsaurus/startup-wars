@@ -80,3 +80,14 @@ export function triggerBreach(w: World): void {
   w.event('anomaly', 3, `Many of those customers moved to Ines Kaldor's ${old.name} and to the new ${c.name}, whose first product, ${q.name}, opened to strong demand.`, ['ines', 'dorian'], [old.id, c.id, dorian.id]);
   w.revalue();
 }
+
+/** Fifth one-off event, applied with --trigger-break stake: Ines buys 30% of Rafa's largest company from Rafa, paid from Ines's personal cash. */
+export function triggerStake(w: World): void {
+  const c = w.owned('rafa').sort((a, b) => b.valuation - a.valuation)[0];
+  if (!c) throw new Error('Rafa has no active company');
+  const n = Math.min(c.shares.rafa ?? 0, Math.round(w.totalShares(c) * 0.3)), price = Math.floor(w.ledger.balance('f:ines') * 0.8);
+  if (price > 0) w.ledger.transfer('f:ines', 'f:rafa', price, 'share_purchase');
+  c.shares.rafa = (c.shares.rafa ?? 0) - n; c.shares.ines = (c.shares.ines ?? 0) + n;
+  w.event('investment', 3, `Ines Kaldor bought 30% of ${c.name} from Rafa Quillon for $${price.toLocaleString('en-US')}.`, ['ines', 'rafa'], [c.id], { amount: price, pct: 30, stakePurchase: true });
+  w.revalue();
+}
