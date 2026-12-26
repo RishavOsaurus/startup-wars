@@ -9,29 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$57.1K** |
+| Net worth now | **$46.3K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold marketing at $550 until a third profitable month is confirmed, then test reach in small steps. Keep partnerships zero-cost and settled in writing.
-- **Next objective:** Confirm a third profitable month, then test a small marketing increase.
+- **Strategy, in their words:** Survive first. Hold spending flat until three profitable months are confirmed. Sign only written, matched contracts, then test reach in small steps.
+- **Next objective:** Match Rafa's k1200 renewal ID on my engine, then confirm a third profitable month.
 - **How they see themselves:** Steady and small, but still solvent and profitable. I trust process over pace and will not spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Test spending increases only on margins that already hold.
-- Settle every contract in writing before counting it as closed.
-- Decline superseded offers explicitly to avoid double contracts.
 - Confirm renewal dates against the expiring contract before signing.
 - Unmatched records stay open until counterparty terms arrive in writing.
 - Confirm renewal offer IDs on my own engine before signing; counterparty confirmations do not replace my records.
 - A counterparty's correction is a prompt to verify, not a signed term. Check offer IDs on my own engine before signing or declining.
 - A counterparty's ID is only a lead until I find it on my own engine.
+- A rejected offer can still be cited as live by a counterparty. Check each offer's status on my own engine before any renewal talk.
+- Counterparty contract IDs are leads only. Reconcile each one on my own engine before any renewal talk or signature.
+- Counterparty IDs are leads until I find them on my own engine. Only written terms I can match count as renewals.
+- Counterparty corrections prompt verification on my own engine. Only matched written terms count as live.
+- A counterparty's renewal promise is only a lead until I find the written offer and its ID on my own engine.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $57.1K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $46.3K.
 
 ## Key moments
 
@@ -59,14 +61,15 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 - **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
 - **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
+- **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 95 | September, Year 6: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -39 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 80 | October, Year 6: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -52 | 1 | 0 | June, Year 7: broke a contract with Rafa Quillon |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 90 | August, Year 7: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 85 | December, Year 6: partnership agreement completed as promised |
 
 ## Said in public
@@ -106,4 +109,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | April, Year 6 | $93.4K |
 | August, Year 6 | $65.1K |
 | December, Year 6 | $70.6K |
-| March, Year 7 | $57.1K |
+| April, Year 7 | $55.3K |
+| August, Year 7 | $46.3K |

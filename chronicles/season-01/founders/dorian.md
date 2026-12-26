@@ -9,27 +9,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$45.30M** |
-| Peak | $45.30M |
+| Net worth now | **$159.64M** |
+| Peak | $159.64M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund equipment and ops headcount ahead of demand. Diversify profit beyond Rescue, scale Forge, and lift Rescue quality to reduce single-product risk.
-- **Next objective:** Clear the Rescue, Tallyframe and Forge backlogs, then grow Forge share.
+- **Strategy, in their words:** Size ops staff and equipment to demand, grow Forge and Tallyframe fast, and shift profit away from Rescue while keeping one clean contract per partner.
+- **Next objective:** Close the capacity gap, then confirm penalties and renew Rafa's partnership by written offer before January Year 8.
 - **How they see themselves:** Richer than I've ever been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
 
 ## Lessons they recorded
 
-- Capacity that pays back in under two months is worth buying when demand outruns supply.
 - Size ops headcount and equipment together against combined demand; unstaffed capacity earns nothing.
 - One product carrying most of the profit is a single point of failure.
 - Contracts kept build trust; contracts broken stay broken.
 - Hiring ahead of demand costs a fraction of the margin it unlocks. Idle capacity without staff earns nothing.
 - Two live contracts with one partner is a bookkeeping mess. Check the contract list before agreeing to anything new.
+- Two contracts with one partner create reconciliation headaches; keep one live contract per partner and state every obligation plainly.
+- Demand that turns away for lack of equipment is pure lost margin. Staff and equipment should be sized together, and one live contract per partner keeps things clean.
+- Personal cash can't cover penalties, so pull a dividend before any contract break.
+- Unmet demand is lost margin, and equipment paid back in months beats idle cash. Confirm contract status in writing before the other side has to ask.
+- Confirm penalties and contract status on both engines before the other side asks, because a clean paper trail costs less than a dispute.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $45.30M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $159.51M.
 
 ## Key moments
 
@@ -64,15 +68,21 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
 - **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
 - **March, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00315`
+- **April, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00317`
+- **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
+- **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
+- **July, Year 7**: Stroud Ledger Works put $700.0K into new capacity for Forge Ledger. `EVT-00331`
+- **July, Year 7**: Stroud Ledger Works paid a $150.0K dividend. `EVT-00333`
+- **July, Year 7**: Dorian Stroud's net worth passed $100.00M, reaching $128.77M. `EVT-00334`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 1 | 95 | March, Year 7: rejected my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -93 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 98 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -111,4 +121,5 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | April, Year 6 | $14.23M |
 | August, Year 6 | $17.12M |
 | December, Year 6 | $30.31M |
-| March, Year 7 | $45.30M |
+| April, Year 7 | $41.91M |
+| August, Year 7 | $159.64M |

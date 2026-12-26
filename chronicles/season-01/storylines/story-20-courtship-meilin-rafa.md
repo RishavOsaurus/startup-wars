@@ -1,6 +1,6 @@
 # Achterberg Rejects Quillon's Partnership Offer
 
-**Type:** courtship. **Status:** active. **Began:** September, Year 6.
+**Type:** courtship. **Status:** dormant. **Began:** September, Year 6.
 
 Mei-Lin Achterberg rejected a partnership offer from Rafa Quillon, though the two have signed partnerships before in the record.
 

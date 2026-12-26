@@ -9,29 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$3,815** |
+| Net worth now | **$4,391** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep cash above $3,000 and build profit first. Restore R&D only when profit covers it. Grow through written, verified, non-overlapping partnerships.
-- **Next objective:** Reach positive monthly profit with R&D at zero, then rebuild quality toward 25.
+- **Strategy, in their words:** Grow profit first and keep a cash floor. Fund quality only from profit. Expand through written, verified, non-overlapping partnerships with matching counterparties.
+- **Next objective:** Get Rafa's September renewal as one written offer, verified on both engines, before October.
 - **How they see themselves:** Steady and still small. Net worth has fallen to $3,862, but every promise held and my records are clean. Trust is the asset I am building.
 
 ## Lessons they recorded
 
-- Confirm every contract ID on my own engine before confirming anything in writing.
-- A partner's description of an offer is not proof; only my engine's records count.
-- Don't buy reach above a buyer's lifetime margin. Raise quality first.
 - Keep written records of every contract, since they are the only protection when trust breaks.
 - Keep promises and a cash buffer. Trust is slow to build and quick to lose.
 - Name the company id explicitly in make\_offer. A blank company field was the reason the last offer was rejected.
 - Quality work has to be paid for from profit or a clear buffer. When R&D pushes cash toward the floor, cut it before the buffer is gone.
 - R&D funded from a thin cash buffer pushed the company toward its floor. Fund quality work from profit.
+- Matching contract IDs across engines before acting matters. A mismatch is a warning, not a formality.
+- A partnership ID can look like a mismatch across engines when the two contracts are with different counterparties. Check who each contract is with before treating it as a duplicate.
+- Matching IDs means matching counterparties too. Confirm who each contract is with before treating it as a mismatch.
+- Verify contract IDs and counterparties on both engines before any signing. Confirm which side holds each contract before treating an ID as a mismatch.
+- Matching IDs requires matching counterparties. Rafa and Mei-Lin list k1200 differently, so I verify who holds each contract before acting.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,815.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $4,391.
 
 ## Key moments
 
@@ -64,13 +66,14 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 - **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
+- **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -23 | 72 | 5 | December, Year 6: we agreed a partnership deal |
-| [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
+| [Ines Kaldor](ines.md) | 2 | 69 | 20 | June, Year 7: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -15 | 0 | 0 | June, Year 7: broke a contract with Rafa Quillon |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 40 | 25 | January, Year 7: rejected my partnership offer |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
 
@@ -111,4 +114,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | April, Year 6 | $17.9K |
 | August, Year 6 | $14.3K |
 | December, Year 6 | $3,862 |
-| March, Year 7 | $3,815 |
+| April, Year 7 | $5,607 |
+| August, Year 7 | $4,391 |

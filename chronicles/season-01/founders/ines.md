@@ -9,29 +9,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$5,058** |
+| Net worth now | **$4,192** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel near cash-neutral with dated, non-overlapping partnerships. Sustain steady R&D to lift Tickwave quality, build retained earnings, then fund the big idea.
+- **Strategy, in their words:** Keep Kestrel cash-neutral with dated, non-overlapping partnerships. Sustain R&D within burn limits to lift Tickwave quality, build retained earnings, then fund the big idea.
 - **Next objective:** Raise Tickwave quality above 25 while keeping monthly burn under $200.
 - **How they see themselves:** Restless as ever, but I now respect small margins. Kestrel pays its way, and I want its profits to fund the big idea. I was too quick to dream and too careless with dates.
 
 ## Lessons they recorded
 
-- Name every contract by ID and give each renewal an explicit start date.
-- Check existing contracts before answering any offer.
-- Quality is the lever here, so sustain R&D rather than starting and stopping it.
 - Clean, dated deals keep trust at 100 with rivals.
 - Watch the quality trend before changing R&D.
 - Steady R&D beats stop-start spending, and checking existing contracts before accepting offers keeps the books clean.
 - Steady R&D matters more than big spikes, but a sustained budget has to fit inside the burn limit.
 - Steady R&D within the burn limit beats spikes. Renew partnerships before they lapse in June.
+- Check the offer status in my own engine before replying to a rival's message. A rejected offer cannot be accepted later, so I need to correct it in writing.
+- Renewals should start the month after a contract closes, so I send offers in June, not earlier.
+- Before accepting a renewal, check it against every live contract, including ones with later end dates.
+- Confirm live contract IDs with partners before sending renewals, so duplicate offers don't linger.
+- Steady spending inside the burn limit beats bold spikes, and an empty month can be the disciplined choice.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $5,324.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $4,413.
 
 ## Key moments
 
@@ -68,15 +70,18 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
 - **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
+- **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
+- **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
+- **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 2 | 95 | October, Year 6: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 95 | March, Year 7: rejected my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 99 | 15 | 30 | March, Year 7: rejected my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 12 | 45 | June, Year 7: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -119,4 +124,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | April, Year 6 | $8,238 |
 | August, Year 6 | $6,197 |
 | December, Year 6 | $5,548 |
-| March, Year 7 | $5,058 |
+| April, Year 7 | $4,900 |
+| August, Year 7 | $4,192 |

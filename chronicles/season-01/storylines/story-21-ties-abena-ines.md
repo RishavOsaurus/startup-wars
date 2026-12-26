@@ -14,11 +14,13 @@ Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 ## Timeline
 
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
+- **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
+- **June, Year 7**: The partnership agreement between Ines Kaldor and Abena Solheim ran its full term. `EVT-00329`
 
 ## Money
 
-- Ines Kaldor: $5,739 when it began, $5,548 at the latest development.
-- Abena Solheim: $4,895 when it began, $3,862 at the latest development.
+- Ines Kaldor: $5,739 when it began, $4,563 at the latest development.
+- Abena Solheim: $4,895 when it began, $6,127 at the latest development.
 
 ## Public statements at the time
 

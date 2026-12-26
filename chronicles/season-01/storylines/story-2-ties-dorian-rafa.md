@@ -1,8 +1,8 @@
 # Stroud and Quillon Finish One Term, Start Another
 
-**Type:** alliance. **Status:** active. **Began:** March, Year 1.
+**Type:** alliance. **Status:** resolved. **Began:** March, Year 1.
 
-Stroud Ledger Works and Quillon Advisory completed the full term of their 12-month partnership, which was signed in two recorded events.
+Stroud Ledger Works and Quillon Advisory completed a 12-month partnership and signed a second one, with the agreement between Dorian Stroud and Rafa Quillon running its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Quillon Advisory, Stroud Ledger Works
@@ -41,11 +41,12 @@ Quillon Advisory and Stroud Ledger Works signed a 3-month partnership. `EVT-0001
 - **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
 - **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
 - **February, Year 7**: The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term. `EVT-00308`
+- **June, Year 7** (turning point): Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
 
 ## Money
 
-- Rafa Quillon: $6,509 when it began, $5.59M at the latest development.
-- Dorian Stroud: $6,138 when it began, $39.30M at the latest development.
+- Rafa Quillon: $6,509 when it began, $12.54M at the latest development.
+- Dorian Stroud: $6,138 when it began, $91.61M at the latest development.
 
 ## Public statements at the time
 
@@ -61,4 +62,4 @@ Quillon Advisory and Stroud Ledger Works signed a 3-month partnership. `EVT-0001
 
 ## Outcome
 
-Still unfolding.
+The relationship ruptured. Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty.

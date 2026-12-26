@@ -9,29 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$6.58M** |
-| Peak | $6.58M |
+| Net worth now | **$16.65M** |
+| Peak | $16.65M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Match ops staffing and equipment to demand, keep quality above 50, confirm every contract in writing, and close the gap on Dorian through verified partnerships.
-- **Next objective:** Get Dorian's written confirmation of the live partnership contract set on both engines.
+- **Strategy, in their words:** Hire ops and add equipment ahead of demand, keep quality above 50, confirm contract IDs on both engines, and grow through verified partnerships and fairly priced capital.
+- **Next objective:** Get k1200 and k1237 renewals confirmed on both engines and keep ops ahead of demand.
 - **How they see themselves:** Cleaner and sharper than last year. Still behind Dorian, but the ops bottleneck is under control and my deals are confirmed in writing.
 
 ## Lessons they recorded
 
-- Verify every contract ID with the counterparty in writing before acting.
-- Never break a live contract on an unverified replacement.
-- Check the bottleneck before spending on marketing; staff capacity often binds first.
 - Confirm which contract is live on both engines before any renewal.
 - Reject buyouts priced below value.
 - Capacity binds before marketing does. Check the bottleneck before spending on demand.
 - A signed partnership can still show an open offer on my side; confirm on both engines whether it's the same contract before accepting.
 - Contract records can diverge between engines. Confirm which contract is live on both before accepting or renewing anything.
+- Capacity binds before marketing does, and contract records diverge between engines, so check both before renewing.
+- Demand growth outpaces staffing, so I must hire ahead of demand, not after the bottleneck shows.
+- New hires are idle without matching capacity. Add ops headcount and equipment together, ahead of demand.
+- Capacity binds before marketing does. Ops headcount and equipment must move together, ahead of demand.
+- Dorian's two messages contradicted each other on k1307. Verify penalty records myself before trusting any founder's status update.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $9.67M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $24.47M.
 
 ## Key moments
 
@@ -74,14 +76,16 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
 - **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
 - **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
+- **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
+- **June, Year 7**: Rafa Quillon's net worth passed $10.00M, reaching $12.54M. `EVT-00330`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 77 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 80 | October, Year 6: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 84 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 50 | 25 | 60 | June, Year 7: broke our partnership contract |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 90 | August, Year 7: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
 
 ## Said in public
@@ -121,4 +125,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | April, Year 6 | $2.17M |
 | August, Year 6 | $2.42M |
 | December, Year 6 | $3.58M |
-| March, Year 7 | $6.58M |
+| April, Year 7 | $7.96M |
+| August, Year 7 | $16.65M |

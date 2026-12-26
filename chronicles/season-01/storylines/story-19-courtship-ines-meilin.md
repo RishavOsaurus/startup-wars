@@ -2,7 +2,7 @@
 
 **Type:** courtship. **Status:** active. **Began:** August, Year 5.
 
-Mei-Lin Achterberg rejected Ines Kaldor's partnership offer, but the courtship storyline remains active.
+Mei-Lin Achterberg rejected Ines Kaldor's partnership offer, according to two logged events.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog

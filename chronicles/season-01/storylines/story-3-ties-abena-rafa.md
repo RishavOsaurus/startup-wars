@@ -1,6 +1,6 @@
 # Quillon and Plainwork Start New 12-Month Partnership
 
-**Type:** alliance. **Status:** active. **Began:** March, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** March, Year 1.
 
 After their earlier agreement ran its full term, Quillon Advisory and Plainwork Learning signed a new 12-month partnership in October, Year 6.
 
