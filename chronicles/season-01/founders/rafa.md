@@ -9,26 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.44M** |
-| Peak | $1.44M |
+| Net worth now | **$2.98M** |
+| Peak | $2.98M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Deal Desk with operations staffing ahead of demand and quality above 50. Grow on ID-named partner terms, confirm in writing, and close contracts only after the engine confirms replacements.
-- **Next objective:** Confirm o1019 active on the engine, then break k1028 in writing.
+- **Strategy, in their words:** Grow Deal Desk demand with funded marketing, keep ops staffed ahead of demand, keep quality above 50, and renew partnerships on paper before they lapse.
+- **Next objective:** Get Mei-Lin and Abena to confirm contract IDs in writing before October.
 - **How they see themselves:** Still behind Dorian, but cleaner. Quality and capacity move together now, and every deal gets confirmed in writing before I sign.
 
 ## Lessons they recorded
 
-- Name both company IDs in every offer and confirm terms in writing.
-- Withdraw duplicate partnerships in writing instead of stacking them.
-- Close a contract only after the engine confirms its replacement is active.
 - Reconcile unverified contract IDs early, before they become risk.
 - Hold a contract open until its replacement shows active on the engine, and ask for that status before breaking anything.
+- Renew an expiring partnership on paper before it lapses, and keep the old contract live until the replacement shows active.
+- Ops staff are the bottleneck, so hire before demand backs up. Hold contracts open until the engine confirms their replacements.
+- Unverified contracts create risk. Reconcile IDs with each partner in writing before acting on any of them.
+- Demand, not capacity, is my ceiling now; fund marketing before shortages appear.
+- Marketing spend should rise to meet a demand gap, and contract status should be confirmed in writing before any break.
+- Verify every contract ID with the counterparty in writing before acting on it. Never break a live contract on an unverified replacement.
+- A partner's silence on an ID is not confirmation. Get matching terms in writing before any break.
+- Two live records can cover one renewal. Confirm which contract is live before opening a new offer.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.11M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $4.37M.
 
 ## Key moments
 
@@ -66,14 +71,16 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
 - **December, Year 5**: Rafa Quillon's net worth passed $1.00M, reaching $1.07M. `EVT-00257`
 - **January, Year 6**: Quillon Advisory passed $100.0K in monthly revenue. `EVT-00265`
+- **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
+- **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 77 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | April, Year 5: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 65 | October, Year 5: accepted my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | April, Year 6: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 70 | September, Year 6: rejected my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
 
 ## Said in public
@@ -113,4 +120,6 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | June, Year 5 | $522.1K |
 | September, Year 5 | $499.1K |
 | December, Year 5 | $1.07M |
-| January, Year 6 | $1.44M |
+| March, Year 6 | $1.88M |
+| June, Year 6 | $2.17M |
+| September, Year 6 | $2.98M |

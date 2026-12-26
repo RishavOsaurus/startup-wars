@@ -9,27 +9,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$10.62M** |
-| Peak | $10.62M |
+| Net worth now | **$19.19M** |
+| Peak | $19.19M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund Ledger Rescue's cash engine while scaling Forge Ledger and Tallyframe. Build a second profit line before Ledger Rescue's concentration becomes a threat.
-- **Next objective:** Reach 400 Forge Ledger units a month with matching ops staff.
+- **Strategy, in their words:** Fund Ledger Rescue's cash engine, staff ops against combined demand across all products, scale Forge, and push Rescue quality up to cut single-product dependence.
+- **Next objective:** Close Rescue and Forge capacity gaps and hold ops staffing at combined demand.
 - **How they see themselves:** Ahead on paper and still hungry. Ledger Rescue's margins are real, but it's a single point of failure I haven't fixed yet.
 
 ## Lessons they recorded
 
-- Launch campaigns alongside capacity, not after it; a new product starts at zero awareness.
-- Match awareness, capacity and ops staff each month. Adding one alone leaves cash idle.
 - Count ops staff against total demand, because headcount is shared across products.
 - Awareness decays monthly, so fund campaigns continuously rather than in bursts.
 - Trust is built in written contracts; a broken deal follows you for years.
 - Cheap capacity is worth buying while demand is ahead of supply. Staff it, or it sits idle.
+- Headcount is shared across products, so count ops staff against total demand, not one product at a time.
+- Shared ops headcount has to be sized against total demand across all products, not one product at a time.
+- Capacity that pays back in under two months is worth buying the moment demand outruns supply.
+- Shared ops headcount has to keep pace with combined demand, because each product's growth draws on the same pool of workers.
+- Shared ops headcount must be sized against combined demand across all products, not one product at a time.
+- Capacity buys only pay off once ops headcount is added to staff them.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $10.62M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $19.19M.
 
 ## Key moments
 
@@ -58,15 +62,17 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **June, Year 5**: Stroud Ledger Works announced Forge Ledger, a Manufacturing product priced at $200. `EVT-00231`
 - **October, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00248`
 - **January, Year 6**: Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266`
+- **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
+- **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 2 | 70 | October, Year 5: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 0 | 85 | June, Year 6: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | December, Year 5: rejected my acquire offer |
-| [Abena Solheim](abena.md) | -71 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | April, Year 6: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | -85 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -105,4 +111,6 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | June, Year 5 | $6.61M |
 | September, Year 5 | $7.46M |
 | December, Year 5 | $8.56M |
-| January, Year 6 | $10.62M |
+| March, Year 6 | $12.97M |
+| June, Year 6 | $15.73M |
+| September, Year 6 | $19.19M |

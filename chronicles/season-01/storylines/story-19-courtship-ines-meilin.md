@@ -1,6 +1,6 @@
 # Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection
 
-**Type:** courtship. **Status:** active. **Began:** August, Year 5.
+**Type:** courtship. **Status:** dormant. **Began:** August, Year 5.
 
 Mei-Lin Achterberg rejected Ines Kaldor's partnership offer, but the courtship storyline remains active.
 

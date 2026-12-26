@@ -9,27 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$12.7K** |
-| Peak | $17.2K |
+| Net worth now | **$11.3K** |
+| Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow slowly through written, non-overlapping partnerships with verified terms. Keep a cash buffer, spend on reach only when it pays back, and treat each promise as binding.
-- **Next objective:** Confirm k1028's status with Rafa and plan a non-overlapping renewal with Mei-Lin after December Year 6.
+- **Strategy, in their words:** Grow slowly through written, non-overlapping partnerships checked against engine IDs. Raise quality before buying reach. Keep a cash buffer and keep every promise.
+- **Next objective:** Confirm o1019 on my engine, and keep k1028 and k1084 intact.
 - **How they see themselves:** Steady rather than flashy. This year was a recovery from a low base. My promises held, and trust is the asset I intend to keep building.
 
 ## Lessons they recorded
 
-- Trust compounds only when every term is written and checked.
-- A message is a request, not an offer. Wait for the engine record.
-- Spend on reach only when the cost per buyer is below the margin it returns.
 - Overlapping contracts cause more damage than slow growth.
 - A cash buffer lets a small business survive bad months.
 - Declining a clean-looking offer is correct when it overlaps a live contract. Check every existing end date before accepting.
+- Two parties can record the same contract differently. Verify each term against the engine record and its ID, not against a description in a message.
+- Spending on reach above margin burns cash without return. Stop paying for buyers you can't profit from.
+- Each party can hold a different record of the same contract. Confirm which party holds each contract ID before answering a status question.
+- Do not accept or act on an offer until its ID appears in my engine records. Messages describing an offer are not proof.
+- A message describing a contract is not proof. Confirm the ID on my own engine before I confirm anything in writing.
+- Stop paying for reach when each buyer's lifetime margin is below its acquisition cost. Demand is the limit, so raise quality before buying attention.
+- Reach bought above a buyer's lifetime margin burns cash. Raise quality first, then spend on attention.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $12.7K.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $11.3K.
 
 ## Key moments
 
@@ -65,7 +69,7 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -18 | 75 | 0 | July, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -22 | 75 | 0 | July, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 39 | 15 | December, Year 5: we agreed a partnership deal |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
@@ -107,4 +111,6 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | June, Year 5 | $17.2K |
 | September, Year 5 | $14.5K |
 | December, Year 5 | $14.1K |
-| January, Year 6 | $12.7K |
+| March, Year 6 | $14.3K |
+| June, Year 6 | $17.5K |
+| September, Year 6 | $11.3K |

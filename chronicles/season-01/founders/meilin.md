@@ -9,26 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$93.9K** |
+| Net worth now | **$77.0K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold budgets while profitable, grow reach through zero-cost partnerships, and settle every contract in writing before treating it as live.
-- **Next objective:** Keep k1027 and k1084 live, and reconcile k656 only if both records match.
+- **Strategy, in their words:** Survive first, then add reach in small measured steps from the cash buffer. Keep partnerships zero-cost and settle every contract in writing.
+- **Next objective:** Hold a third profitable month at $550 marketing and clear the k656 reference with Rafa.
 - **How they see themselves:** Profitable and steady, still small. I trust process over pace and will not spend margin until reach grows.
 
 ## Lessons they recorded
 
-- A contract missing from my records cannot be confirmed from memory.
-- Act only on offer IDs visible in my open offers list.
-- Settle a disputed contract only when both sides confirm the same ID, end date and penalty in writing.
 - Survive first; compounding does the rest.
 - A contract only one side can see stays unsettled until both records agree.
+- Doing nothing is a valid decision when no visible offer or unmatched record requires action.
+- Reach, not profit, is the constraint. Spend modestly on it once cash has a clear safety buffer.
+- Cash buffer now clearly exceeds monthly needs, so modest reach spending is justified.
+- Reach is the constraint, so spend on it in measured steps while the buffer holds.
+- A closure announced by one side is not settled until the other side confirms it in writing.
+- Raising marketing before profit is proven turned small losses into a failed test. Test increases only on margins that already hold.
+- A contract should only be re-signed once both sides have confirmed the dates in writing. Overlaps are fixed first, then accepted.
+- A superseded offer must be declined explicitly, or the record stays open and invites a double contract.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $93.9K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $77.0K.
 
 ## Key moments
 
@@ -54,14 +59,16 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **September, Year 5**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00241`
 - **October, Year 5**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00244`
 - **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
+- **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
+- **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 80 | November, Year 5: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -32 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 65 | October, Year 5: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 0 | 95 | September, Year 6: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -38 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 70 | August, Year 6: accepted my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 0 | 75 | December, Year 5: accepted my partnership offer |
 
 ## Said in public
@@ -101,4 +108,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | June, Year 5 | $136.0K |
 | September, Year 5 | $102.4K |
 | December, Year 5 | $97.6K |
-| January, Year 6 | $93.9K |
+| March, Year 6 | $98.8K |
+| June, Year 6 | $46.1K |
+| September, Year 6 | $77.0K |

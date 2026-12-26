@@ -2,15 +2,15 @@
 
 ## Active
 
-- [Stroud and Quillon Finish One Term, Start Another](story-2-ties-dorian-rafa.md) (alliance): Quillon Advisory and Stroud Ledger Works signed a 12-month partnership.
+- [Stroud and Quillon Finish One Term, Start Another](story-2-ties-dorian-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.
 - [Quillon and Plainwork Sign New 12-Month Partnership](story-3-ties-abena-rafa.md) (alliance): The partnership agreement between Abena Solheim and Rafa Quillon ran its full term.
-- [Achterberg and Kestrel Sign Another 12-Month Partnership](story-4-ties-ines-meilin.md) (alliance): The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.
-- [Quillon and Achterberg Stretch Pact to Twelve Months](story-6-ties-meilin-rafa.md) (alliance): Quillon Advisory and Achterberg Learning signed a 12-month partnership.
-- [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](story-7-ties-dorian-ines.md) (alliance): Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.
+- [Achterberg and Kestrel Chain Another Twelve-Month Pact](story-4-ties-ines-meilin.md) (alliance): The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.
+- [Quillon and Achterberg Follow Full-Term Pact With Another](story-6-ties-meilin-rafa.md) (alliance): Achterberg Learning and Quillon Advisory signed a 12-month partnership.
+- [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](story-7-ties-dorian-ines.md) (alliance): Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.
 - [The Rise of Dorian Stroud](story-9-rise-dorian.md) (ascent): Dorian Stroud's net worth passed $10.00M, reaching $10.62M.
 - [Quillon Crosses $1.00M Net Worth in December](story-17-rise-rafa.md) (ascent): Rafa Quillon's net worth passed $1.00M, reaching $1.07M.
 - [Achterberg and Solheim's Partnership Reaches Full Term](story-18-ties-abena-meilin.md) (alliance): Achterberg Learning and Plainwork Learning signed a 12-month partnership.
-- [Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection](story-19-courtship-ines-meilin.md) (courtship): Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.
+- [Rafa Quillon keeps knocking on Mei-Lin Achterberg's door](story-20-courtship-meilin-rafa.md) (courtship): Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.
 
 ## Quiet
 
@@ -18,6 +18,7 @@
 - [Achterberg's Breach Tests Solheim's Partnership Ties](story-11-feud-abena-meilin.md) (betrayal): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [Solheim and Kaldor's Partnership Ends in Mutual Breach](story-12-feud-abena-ines.md) (betrayal): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.
 - [The Rise of Mei-Lin Achterberg](story-13-rise-meilin.md) (ascent): Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.
+- [Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection](story-19-courtship-ines-meilin.md) (courtship): Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.
 
 ## Resolved
 
