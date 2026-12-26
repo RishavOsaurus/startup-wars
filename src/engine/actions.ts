@@ -47,6 +47,12 @@ const retained = (c: Company): number => c.history.reduce((s, h) => s + h.profit
 export const loanLimit = (w: World, c: Company): number =>
   Math.max(0, Math.round(Math.max(C.loan.starter, quarterly(w, c) * 12 * C.loan.ebitdaMultiple + w.assets(c) * C.loan.assetShare) - w.debt(c)));
 
+/** What the outside fund thinks a company is worth before new money: valuation, growth, the economy and a seeded mood. */
+export function investorView(w: World, c: Company): number {
+  const seed = c.valuation < C.fund.seedValue, mood = 0.8 + 0.4 * rand(w.s.seed, `fund:${c.id}:${w.s.month}`);
+  return Math.max(seed ? C.fund.seedValue : 0, c.valuation) * (1 + Math.max(0, w.annual(c).growth)) * mood * w.s.macro.demand;
+}
+
 function control(w: World, c: Company): void {
   const top = Object.entries(c.shares).filter(([h]) => h !== 'fund').sort((a, b) => b[1] - a[1])[0];
   if (top && top[0] !== c.founderId && top[1] > (c.shares[c.founderId] ?? 0)) {
@@ -211,8 +217,9 @@ const H: Record<string, Handler> = {
     if (c.lastCampaign === w.s.month) fail('Only one campaign per company per month');
     spend(w, c, amt, 'campaign', 'marketing'); c.lastCampaign = w.s.month;
     const before = p.awareness; w.advertise(c, p, amt, c.history.at(-1)?.revenue ?? 0);
-    w.event('campaign', 1, `${c.name} ran a ${usd(amt)} campaign for ${p.name}${slogan ? `: “${slogan}”` : ''}.`, [fid], [c.id], { spend: amt, slogan });
-    return `Campaign ran. Awareness ${(before * 100).toFixed(3)}% to ${(p.awareness * 100).toFixed(3)}%.`;
+    w.event('campaign', 1, `${c.name} ran a ${usd(amt)} campaign for ${p.name}${slogan ? `: “${slogan.replace(/\.$/, '')}”` : ''}.`, [fid], [c.id], { spend: amt, slogan });
+    const m = w.s.markets[p.market]!, buyers = m.size / m.refPrice;
+    return `Campaign ran. Buyers who know ${p.name} went from about ${Math.round(before * buyers).toLocaleString('en-US')} to ${Math.round(p.awareness * buyers).toLocaleString('en-US')}.`;
   },
   hire(w, fid, a) {
     const c = own(w, fid, a), r = role(a.role), l = levelOf(a.level), n = Math.round(num(a, 'count', 1, 100_000)), mult = num(a, 'salary_mult', 0.7, 2, 1);
@@ -277,7 +284,7 @@ const H: Record<string, Handler> = {
   research_market(w, fid, a) {
     const m = market(w, a.market);
     w.ledger.transfer('f:' + fid, 'ext:suppliers', 250, 'market_research');
-    const rivals = w.active().flatMap(c => c.products.filter(p => p.active && p.market === m.id).map(p => `${c.name}: ${p.name} $${p.price}, quality ${Math.round(p.quality)}, awareness ${(p.awareness * 100).toFixed(2)}%, share ${(p.share * 100).toFixed(2)}%`));
+    const rivals = w.active().flatMap(c => c.products.filter(p => p.active && p.market === m.id).map(p => `${c.name}: ${p.name} $${p.price}, quality ${Math.round(p.quality)}, known to ${Math.round(p.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers, share ${(p.share * 100).toFixed(2)}%`));
     const best = Object.entries(m.segments).sort((x, y) => y[1] - x[1]).map(([k, v]) => `${k} ${Math.round(v * 100)}%`).join(', ');
     const note = `${m.name} (${dateOf(w.s.month)}): spend ${usd(m.size * m.trend * w.s.macro.demand)}/month, growing ${(m.growth * 100).toFixed(1)}%/month. Buyers by segment: ${best}. Price elasticity ${m.elasticity}, quality importance ${m.qualityWeight}. Reaching one buyer costs about $${(m.reachCost * m.refPrice).toFixed(2)}. Equipment costs $${(m.capex * m.refPrice).toFixed(2)} per unit/month. One worker handles about ${usd(m.revPerWorker)} of sales a month. Startup rivals: ${rivals.join('; ') || 'none'}.`;
     const r = w.s.founders[fid]!.research; r.push(note); if (r.length > 4) r.shift();
@@ -307,8 +314,7 @@ const H: Record<string, Handler> = {
     if (w.s.month - c.lastRaise < C.fund.cooldownMonths) fail(`${c.name} raised recently; investors will look again in ${dateOf(c.lastRaise + C.fund.cooldownMonths)}`);
     const seed = c.valuation < C.fund.seedValue;
     if (seed && Object.values(w.s.companies).some(x => x.founderId === fid && x.fundInvested > 0 && w.s.month - x.createdMonth < 12)) fail('Investors back only one early-stage venture per founder per year');
-    const g = w.annual(c).growth, mood = 0.8 + 0.4 * rand(w.s.seed, `fund:${c.id}:${w.s.month}`);
-    const worth = Math.max(seed ? C.fund.seedValue : 0, c.valuation) * (1 + Math.max(0, g)) * mood * w.s.macro.demand, pre = amt / pct - amt;
+    const worth = investorView(w, c), pre = amt / pct - amt;
     if (c.distress > 0) fail('Investors will not fund a company in arrears');
     if (pre > worth) fail(`Investors declined: your terms value ${c.name} at ${usd(pre)} before the money; they see about ${usd(worth)}`);
     if (amt > worth * C.fund.maxShareOfValue) fail(`Investors will put in at most ${usd(worth * C.fund.maxShareOfValue)} this round`);

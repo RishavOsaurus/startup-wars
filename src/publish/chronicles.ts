@@ -48,7 +48,7 @@ ${rows.length ? `| Company | Run by | Monthly revenue | Change | Monthly profit 
 
 ## What the founders decided
 
-The reasoning below is private to each founder inside the simulation; only spectators see it.
+These are the founders' own diary notes. Rivals cannot see them; spectators can.
 
 ${thoughts.join('\n') || '_No actions taken._'}
 

@@ -77,7 +77,7 @@ if (mode === 'live' && process.platform === 'win32') {
 let phaseEnd = econEnd;
 const provider: Provider = mode === 'live' ? new ClaudeCli(C.agent.model, C.agent.effort, dir, budget, () => phaseEnd) : { name: 'mock', model: 'mock', complete: () => Promise.reject(new Error('mock mode has no language model')) };
 const styles: Record<string, number> = { ines: 0.9, dorian: 0.7, meilin: 0.3, rafa: 0.6, abena: 0.45 };
-const ask: Ask = mode === 'live' ? asker(w, provider) : async (f, p) => JSON.parse(mockReply(w, f, p, styles[f.id])) as Record<string, unknown>;
+const ask: Ask = mode === 'live' ? asker(w, provider, log) : async (f, p) => JSON.parse(mockReply(w, f, p, styles[f.id])) as Record<string, unknown>;
 const tracker = new StoryTracker(w), news = new Newsroom(w, provider, m => { log(m); }); news.from = saved?.month ?? 0;
 const save = (): void => { store.commit(w.s); store.set('meta', meta); };
 const readme = (): string => real ? pub.read('README.md') : readFileSync(join(import.meta.dirname, '..', 'README.md'), 'utf8');

@@ -10,7 +10,7 @@ export function mockReply(w: World, f: Founder, phase: 'main' | 'response' | 're
   if (phase === 'reflection') return JSON.stringify({ summary: '[mock] A year passed.', outlook: '[mock] steady', strategy: '[mock] grow', lessons: ['[mock] watch cash'], interview: '[mock] Expect more of the same.' });
   if (phase === 'response') {
     for (const o of s.offers.filter(x => x.to === f.id && x.status === 'open')) actions.push({ type: 'respond_offer', offer_id: o.id, accept: r(o.id) < 0.5 });
-    return JSON.stringify({ thought: '[mock] answering offers', actions });
+    return JSON.stringify({ note: '[mock] answering offers', actions });
   }
   const mine = w.owned(f.id), ids = Object.keys(C.markets) as (keyof typeof C.markets)[];
   if (!mine.length) {
@@ -31,5 +31,5 @@ export function mockReply(w: World, f: Founder, phase: 'main' | 'response' | 're
     if (r('brk') < 0.02) { const k = s.contracts.find(x => x.status === 'active' && x.kind === 'partnership' && x.a === f.id); if (k) actions.push({ type: 'break_contract', contract_id: k.id }); }
   }
   if (r('say') < 0.08) actions.push({ type: 'announce', text: '[mock] Business continues.' });
-  return JSON.stringify({ thought: '[mock] rule-based decision', actions, strategy: '[mock] reinvest', objective: '[mock] grow', lesson: '', feelings: {} });
+  return JSON.stringify({ note: '[mock] rule-based decision', actions, strategy: '[mock] reinvest', objective: '[mock] grow', lesson: '', feelings: {} });
 }

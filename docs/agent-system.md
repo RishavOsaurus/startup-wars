@@ -10,6 +10,6 @@ Each decision is one `claude -p` call with tools, MCP servers, settings, slash c
 
 **Untrusted output.** Text is stripped of control characters and markup, shortened and quoted. Messages from others are labelled as talk. Every action passes the engine's checks, and nothing a founder writes is executed.
 
-**Limits.** Calls and list-price cost are capped, with a slice reserved for final reports. Calls time out after 45 seconds and are retried once. None starts after the deadline.
+**Limits.** Calls and list-price cost are capped, with a slice reserved for final reports. Calls time out after 60 seconds and are retried once. None starts after the deadline.
 
 **Mock mode** replaces the model with simple rules for tests. All its output is labelled test data.

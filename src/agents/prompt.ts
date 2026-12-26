@@ -1,5 +1,5 @@
 import { CONFIG as C } from '../engine/config.ts';
-import { loanLimit } from '../engine/actions.ts';
+import { investorView, loanLimit } from '../engine/actions.ts';
 import type { Founder } from '../engine/types.ts';
 import { World, dateOf, usd } from '../engine/world.ts';
 
@@ -7,7 +7,7 @@ const RULES = `You live inside a simulated economy with four rival founders. Eve
 
 HOW THE WORLD WORKS
 - You act once per simulated month. You propose actions; an economic engine validates them and works out the consequences. Rejected actions change nothing and the reason is reported to you next month.
-- Customers buy based on price, quality, company reputation, segment fit and awareness (whether they have heard of the product). Established outside incumbents hold most of each market. Awareness fades monthly and is built by marketing, sales staff, campaigns and word of mouth. Marketing has diminishing returns when it is large relative to the product's revenue.
+- Customers buy based on price, quality, company reputation, segment fit and awareness (whether they have heard of the product). Established outside incumbents hold most of each market. About ${C.awarenessDecay * 100}% of the people who know a product forget it each month. Awareness is built by marketing, sales staff, campaigns and word of mouth. Marketing has diminishing returns when it is large relative to the product's revenue.
 - Sales are capped by production capacity (equipment) and operations staff. You personally do the work of about 1.5 operations workers, split across your companies. Equipment slowly wears out.
 - Quality slips over time unless R&D money or engineers keep it up. Heavy sustained R&D can produce a breakthrough, which lets a company invent a new market category.
 - Unit cost depends on the market and quality tier (1 cheap to 5 luxury). Companies pay goods, payroll, overhead, interest and 21% tax on profit. A company that misses its bills three months running is forced into bankruptcy.
@@ -48,9 +48,9 @@ Stay in character, think for yourself, and let experience change your mind.`;
 export const systemPrompt = (f: Founder): string => `${persona(f)}\n\n${RULES}\n\nAlways reply with a single JSON object and nothing else.`;
 
 const MAIN_FORMAT = `Decide what to do this month. Reply with JSON:
-{"thought": "your private reasoning, max 60 words", "actions": [up to ${C.limits.mainActions} actions, may be empty], "strategy": "your current long-term strategy, max 35 words", "objective": "your next concrete objective, max 20 words", "lesson": "something you learned, or empty", "feelings": {"founder_id": -10 to 10 change in how much you trust them}}`;
+{"note": "one or two sentences for your company diary: what you decided this month and why, max 50 words", "actions": [up to ${C.limits.mainActions} actions, may be empty], "strategy": "your current long-term strategy, max 35 words", "objective": "your next concrete objective, max 20 words", "lesson": "something you learned, or empty", "feelings": {"founder_id": -10 to 10 change in how much you trust them}}`;
 const RESPONSE_FORMAT = `New approaches from other founders arrived this month. Deal with them now. Only respond_offer, make_offer, message, announce and break_contract are possible. Silence is allowed. Reply with JSON:
-{"thought": "max 40 words", "actions": [up to ${C.limits.responseActions}], "feelings": {"founder_id": -10 to 10}}`;
+{"note": "one sentence for your company diary on how you answered, max 30 words", "actions": [up to ${C.limits.responseActions}], "feelings": {"founder_id": -10 to 10}}`;
 
 export function observe(w: World, f: Founder, phase: 'main' | 'response' | 'reflection', sinceMonth = w.s.month - 1): string {
   const s = w.s, L: string[] = [], id = f.id;
@@ -62,10 +62,10 @@ export function observe(w: World, f: Founder, phase: 'main' | 'response' | 'refl
   if (f.feedback.length) L.push(`RESULTS OF YOUR LAST ACTIONS\n${f.feedback.map(x => '- ' + x).join('\n')}`);
   for (const c of w.owned(id)) {
     const h = c.history.at(-1), p1 = c.history.at(-2);
-    L.push(`YOUR COMPANY ${c.name} (id ${c.id}), you own ${(w.stake(c, id) * 100).toFixed(1)}%. Valuation ${usd(c.valuation)}, cash ${usd(w.cash(c))}, debt ${usd(w.debt(c))}, reputation ${Math.round(c.reputation)}/100, bank would lend ${usd(loanLimit(w, c))}${c.breakthroughs ? `, ${c.breakthroughs} unused breakthrough(s)` : ''}${c.distress ? `, IN ARREARS strike ${c.distress}/${C.distressLimit}` : ''}
+    L.push(`YOUR COMPANY ${c.name} (id ${c.id}), you own ${(w.stake(c, id) * 100).toFixed(1)}%. Valuation ${usd(c.valuation)}, cash ${usd(w.cash(c))}, debt ${usd(w.debt(c))}, reputation ${Math.round(c.reputation)}/100, bank would lend up to ${usd(loanLimit(w, c))}, ${w.s.month - c.lastRaise < C.fund.cooldownMonths ? `outside investors will look again in ${dateOf(c.lastRaise + C.fund.cooldownMonths)}` : `outside investors would value it around ${usd(investorView(w, c))} before new money and put in up to ${usd(investorView(w, c) * C.fund.maxShareOfValue)}`}${c.breakthroughs ? `, ${c.breakthroughs} unused breakthrough(s)` : ''}${c.distress ? `, IN ARREARS strike ${c.distress}/${C.distressLimit}` : ''}
   Last month: ${h ? `revenue ${usd(h.revenue)}, goods ${usd(h.cogs)}, payroll ${usd(h.payroll)}, marketing ${usd(h.marketing)}, R&D ${usd(h.rnd)}, overhead ${usd(h.overhead)}, interest ${usd(h.interest)}, tax ${usd(h.tax)}, other ${usd(h.other)}, PROFIT ${usd(h.profit)}${p1 ? ` (month before: revenue ${usd(p1.revenue)}, profit ${usd(p1.profit)})` : ''}` : 'no accounts yet'}
   Limiting factor: ${c.bottleneck}. Budgets: marketing ${usd(c.marketingBudget)}, R&D ${usd(c.rndBudget)}. Staff: ${c.staff.map(x => `${x.count} ${x.level} ${x.role} x${x.salaryMult.toFixed(2)}`).join(', ') || 'none'} (payroll ${usd(w.payroll(c))}/mo).
-${c.products.filter(p => p.active).map(p => { const k = s.markets[p.market]!; return `  Product ${p.name} (id ${p.id}) in ${k.name}, ${p.segment}, price $${p.price} (typical $${k.refPrice}), unit cost $${w.unitCost(p).toFixed(2)}, quality ${Math.round(p.quality)}, awareness ${(p.awareness * 100).toFixed(3)}%, ${p.launchMonth > s.month ? `on sale from ${dateOf(p.launchMonth)}` : `sold ${p.lastUnits} of ${p.lastDemand} demanded`}, capacity ${Math.floor(p.capacity)}/mo ($${(k.capex * k.refPrice).toFixed(2)} per extra unit), market share ${(p.share * 100).toFixed(3)}%`; }).join('\n')}`);
+${c.products.filter(p => p.active).map(p => { const k = s.markets[p.market]!; return `  Product ${p.name} (id ${p.id}) in ${k.name}, ${p.segment}, price $${p.price} (typical $${k.refPrice}), unit cost $${w.unitCost(p).toFixed(2)}, quality ${Math.round(p.quality)}/100. ${p.launchMonth > s.month ? `On sale from ${dateOf(p.launchMonth)}.` : `Sold ${p.lastUnits} of ${p.lastDemand} units demanded last month, revenue ${usd(p.lastRevenue)}.`} About ${Math.round(p.awareness * k.size / k.refPrice).toLocaleString('en-US')} of ${Math.round(k.size / k.refPrice).toLocaleString('en-US')} buyers in this market know the product${p.lastDemand > 0 ? ` (each wanted ${(p.lastDemand / Math.max(1, p.awareness * k.size / k.refPrice)).toFixed(2)} units last month)` : ''}; marketing reaches one more buyer for about $${(k.reachCost * k.refPrice).toFixed(2)}, and gets less efficient above about ${usd(C.adEfficientBase + C.adEfficientRevenueShare * p.lastRevenue)}/month. Capacity ${Math.floor(p.capacity).toLocaleString('en-US')} units/month ($${(k.capex * k.refPrice).toFixed(2)} per extra unit); one worker handles about ${Math.floor(k.revPerWorker / k.refPrice)} units/month. Market share ${(p.share * 100).toFixed(3)}%`; }).join('\n')}`);
   }
   if (phase === 'main') {
     const holdings = w.active().filter(c => c.founderId !== id && (c.shares[id] ?? 0) > 0);
@@ -101,4 +101,4 @@ YOUR DECISIONS THIS YEAR
 ${w.s.decisions.filter(d => d.founderId === f.id && d.month >= w.s.month - 12 && d.results.length).slice(-14).map(d => `${dateOf(d.month)}: ${d.thought} [${d.results.map(r => r.type + (r.ok ? '' : ' (rejected)')).join(', ')}]`).join('\n')}
 
 A year has ended. Take stock, and answer one question from a reporter at Startup Wars Daily: "What did this year teach you, and what should your rivals expect next?" Your answer is public. Reply with JSON:
-{"summary": "your private account of everything important so far, replacing the old story, max 110 words", "outlook": "how you see yourself and business now, max 35 words", "strategy": "max 35 words", "lessons": ["up to 5 short lessons worth keeping"], "interview": "your public answer, max 60 words"}`;
+{"summary": "a short history of your ventures and dealings so far, replacing the old one, max 110 words", "outlook": "how you see yourself and business now, max 35 words", "strategy": "max 35 words", "lessons": ["up to 5 short lessons worth keeping"], "interview": "your public answer, max 60 words"}`;

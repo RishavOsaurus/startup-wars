@@ -8,13 +8,13 @@ import { observe, reflectionPrompt, systemPrompt } from './prompt.ts';
 
 export type Ask = (f: Founder, phase: 'main' | 'response' | 'reflection') => Promise<Record<string, unknown>>;
 
-export function asker(w: World, provider: Provider): Ask {
+export function asker(w: World, provider: Provider, log: (m: string) => void = () => {}): Ask {
   return async (f, phase) => {
     const prompt = phase === 'reflection' ? reflectionPrompt(w, f) : observe(w, f, phase);
     let last: unknown;
     for (let i = 0; i <= C.agent.retries; i++) {
       try { return parseJson(await provider.complete({ agent: f.id, system: systemPrompt(f), prompt, timeoutMs: C.agent.timeoutMs })); }
-      catch (e) { last = e; if (e instanceof BudgetError || e instanceof DeadlineError) break; }
+      catch (e) { last = e; log(`${f.id} ${phase} call failed (try ${i + 1}): ${(e as Error).message}`); if (e instanceof BudgetError || e instanceof DeadlineError) break; }
     }
     throw last;
   };
@@ -52,7 +52,7 @@ export async function round(w: World, ask: Ask, phase: 'main' | 'response', fs: 
       if (lesson && !m.lessons.includes(lesson)) { m.lessons.push(lesson); if (m.lessons.length > 10) m.lessons.shift(); }
       if (json.feelings && typeof json.feelings === 'object') for (const [k, v] of Object.entries(json.feelings)) if (typeof v === 'number' && Number.isFinite(v)) w.relate(f.id, k, clamp(v, -10, 10), 0, 0);
     }
-    const d: Decision = { id: w.s.decisions.length + 1, month: w.s.month, founderId: f.id, phase, thought: clean(json?.thought, 500), results, error: r.error, ms: r.ms };
+    const d: Decision = { id: w.s.decisions.length + 1, month: w.s.month, founderId: f.id, phase, thought: clean(json?.note, 500), results, error: r.error, ms: r.ms };
     w.s.decisions.push(d); log(d);
   }
   return replies;

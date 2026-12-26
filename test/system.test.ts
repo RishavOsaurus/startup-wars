@@ -24,7 +24,7 @@ test('no model call starts after the deadline', async () => { const d = tmp(), b
 test('a total model outage holds the month; a single failure only costs that founder a turn', async () => {
   const w = new World(newState('o'), { ledger() {}, event() {} }), F = Object.values(w.s.founders);
   await assert.rejects(round(w, async () => { throw new Error('down'); }, 'main', F, () => {}), OutageError); assert.equal(w.s.decisions.length, 0);
-  await round(w, async f => { if (f.id === 'ines') throw new Error('down'); return { thought: 'x', actions: 'nonsense' }; }, 'main', F, () => {}); assert.equal(w.s.decisions.filter(d => d.error).length, 1);
+  await round(w, async f => { if (f.id === 'ines') throw new Error('down'); return { note: 'x', actions: 'nonsense' }; }, 'main', F, () => {}); assert.equal(w.s.decisions.filter(d => d.error).length, 1);
 });
 test('replies must be JSON objects', () => { assert.deepEqual(parseJson('```json\n{"a":1}\n```'), { a: 1 }); assert.throws(() => parseJson('hello')); assert.throws(() => parseJson('[1]')); });
 test('newsroom fact check blocks invented figures and quotes', () => {
@@ -51,6 +51,6 @@ test('store rejects duplicate events and restores the last month', () => {
 });
 test('the real experiment refuses to start without --launch', () => { const r = spawnSync(process.execPath, ['--experimental-strip-types', '--no-warnings', 'src/run.ts', '--mode', 'live'], { encoding: 'utf8' }); assert.equal(r.status, 1); assert.match(r.stderr, /Refusing to start/); });
 test('a full mock run stops on its deadline and writes a final report', () => {
-  const d = tmp(), t = Date.now(), r = spawnSync(process.execPath, ['--experimental-strip-types', '--no-warnings', 'src/run.ts', '--mode', 'mock', '--minutes', '0.5', '--report-minutes', '0.3', '--pace', '0', '--months', '100000', '--seed', 'ci'], { encoding: 'utf8', env: { ...process.env, SW_RUNTIME_DIR: d, SW_PORT: '4399' } });
+  const d = tmp(), t = Date.now(), r = spawnSync(process.execPath, ['--experimental-strip-types', '--no-warnings', 'src/run.ts', '--mode', 'mock', '--minutes', '0.35', '--report-minutes', '0.3', '--pace', '0', '--months', '100000', '--seed', 'ci'], { encoding: 'utf8', env: { ...process.env, SW_RUNTIME_DIR: d, SW_PORT: '4399' } });
   assert.equal(r.status, 0, r.stdout.slice(-2000) + r.stderr); assert.ok(Date.now() - t < 31_000); assert.match(r.stdout, /time limit was reached/); assert.match(r.stdout, /Final publication succeeded/); rmSync(d, { recursive: true, force: true });
 });
