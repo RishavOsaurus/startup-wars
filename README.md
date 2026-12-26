@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $22.87B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI, Quietline Media |
-| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $7.00B | Stroud Ledger Works |
-| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $5.45B | Counterline Retail |
-| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $1.61B | Quillon Advisory |
-| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $82.2K | Achterberg Learning |
+| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $21.31B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI, Quietline Media |
+| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $5.65B | Stroud Ledger Works |
+| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $2.86B | Counterline Retail |
+| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $1.68B | Quillon Advisory |
+| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $117.2K | Achterberg Learning |
 
 | | |
 |---|---|
-| Simulated date | June, Year 14 (162 months completed) |
-| Real time elapsed | 2h 39m 28s |
-| Real time remaining | 0h 20m 31s |
+| Simulated date | November, Year 14 (167 months completed) |
+| Real time elapsed | 2h 44m 35s |
+| Real time remaining | 0h 15m 24s |
 | Active companies | 9 of 9 founded |
-| Total economic output | $32.76B |
-| Latest major event | Lumen AI now takes 31% of all spending in Ledger Intelligence. `EVT-01159` |
-| Last update | 2026-12-26T18:19:21.678Z |
+| Total economic output | $40.74B |
+| Latest major event | Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236` |
+| Last update | 2026-12-26T18:24:28.806Z |
 
-**Storylines:** [Stroud Ledger Works takes over Autonomous Grid Ledgers](chronicles/season-01/storylines/story-66-monopoly-m2958-c5.md) · [Quillon Advisory invents Retainer Clearing Networks](chronicles/season-01/storylines/story-67-industry-m3036.md) · [Plainwork Learning takes over Living Curriculum Graphs](chronicles/season-01/storylines/story-68-monopoly-m2648-c1.md) · [Quillon Advisory Takes 51% of Retainer Clearing Networks](chronicles/season-01/storylines/story-69-monopoly-m3036-c3.md) · [Quillon Advisory Takes 25% of Deal Ledger Engines](chronicles/season-01/storylines/story-70-monopoly-m2961-c3.md) · [Lumen AI Takes 31% of Ledger Intelligence](chronicles/season-01/storylines/story-71-monopoly-m2844-c2537.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Abena Solheim's Fortune Unravels in July](chronicles/season-01/storylines/story-74-fall-abena.md) · [Stroud Ledger Works invents Ledger Forecast Mesh](chronicles/season-01/storylines/story-75-industry-m3200.md) · [Lumen AI invents Agent Settlement Clearing](chronicles/season-01/storylines/story-76-industry-m3216.md) · [Kestrel Energy invents Microgrid Futures Ledger](chronicles/season-01/storylines/story-77-industry-m3217.md) · [Quietline Media invents Attention Futures Exchange](chronicles/season-01/storylines/story-78-industry-m3241.md) · [Stroud Ledger Works takes over Sovereign Ledger Cloud](chronicles/season-01/storylines/story-79-monopoly-m3174-c5.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-018](chronicles/season-01/updates/update-018.md) · [update-019](chronicles/season-01/updates/update-019.md) · [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) · [update-022](chronicles/season-01/updates/update-022.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-019](chronicles/season-01/updates/update-019.md) · [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) · [update-022](chronicles/season-01/updates/update-022.md) · [update-023](chronicles/season-01/updates/update-023.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

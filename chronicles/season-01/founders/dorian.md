@@ -9,41 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$7.00B** |
+| Net worth now | **$5.65B** |
 | Peak | $8.41B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Close operations gaps per product with verified staffing and capacity, grow share in high-margin lines, and confirm every deal on both ledgers before signing.
-- **Next objective:** Confirm Auditor Pro demand fill rate above 95% and reconcile Rafa's Professional Services figures.
+- **Strategy, in their words:** Fill cheap unmet demand, lift weak products with R&D, and convert saturated products into new categories. Verify every figure on both ledgers before signing. Keep the Ines partnership clean.
+- **Next objective:** Get Sovereign Ledger Cloud above 15% share within six months.
 - **How they see themselves:** Still the richest in the room, but I've learned execution beats demand. Hungrier than ever, and better at verifiable deals.
 
 ## Lessons they recorded
 
-- Idle breakthroughs earn nothing; launch into empty markets early.
-- Free product slots under the six-product cap by pruning weak products.
-- Sign only deals both ledgers confirm; unverified terms cost trust.
-- Admit overstated claims fast. A cold partner beats a lost one.
-- Capacity gaps are cheap to close. Check them per product before blaming demand or spending on marketing.
 - Capacity was never the bottleneck; the worker math was. Run the staff-per-product check before buying equipment.
 - Check capacity per product before blaming demand. Unmet demand on Oracle and Auditor is cheap to fill.
 - Unmet demand with healthy capacity means the worker math is short. Run the staff-per-product check before buying equipment or marketing.
 - Sum the worker shortfall across every product before hiring; one batch closes the gap.
 - Sum the worker shortfall across products and check capacity per product before spending on marketing.
+- Unmet demand at $10 a unit of capacity is nearly free to fill. Idle breakthroughs are wasted equity.
+- Run the staff-per-product check before launching. Sovereign needs about 300 workers at launch, and hiring them is cheap relative to the capacity it unlocks.
+- A six-product cap turns a demand slump into a pivot decision. Free a slot before planning the launch.
+- Free a product slot before planning a launch. A six-product cap turns a demand slump into a pivot decision.
+- Check each product's capacity gap against demand before spending on marketing. Near-saturated products need cheaper reach, not more budget.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.98B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $5.63B.
 
 ## Key moments
 
-- **January, Year 13**: Stroud Ledger Works put $600.0K into new capacity for Stock Ledger Suite. `EVT-00960`
-- **February, Year 13**: Stroud Ledger Works put $8.00M into new capacity for Tallyframe. `EVT-00967`
-- **February, Year 13**: Stroud Ledger Works put $2.00M into new capacity for Auditor Pro. `EVT-00970`
-- **February, Year 13**: Stroud Ledger Works put $2.00M into new capacity for Stock Ledger Suite. `EVT-00972`
-- **February, Year 13**: Stroud Ledger Works created an entirely new market category: Ledger Intelligence, an offshoot of Technology. `EVT-00974`
-- **March, Year 13**: Stroud Ledger Works now takes 26% of all spending in Technology. `EVT-00978`
-- **March, Year 13**: Stroud Ledger Works put $7.00M into new capacity for Tallyframe. `EVT-00984`
 - **March, Year 13**: Stroud Ledger Works put $1.00M into new capacity for Ledger Rescue. `EVT-00986`
 - **March, Year 13**: Stroud Ledger Works and Lumen AI signed a 18-month partnership. `EVT-00988`
 - **March, Year 13**: Lumen AI and Stroud Ledger Works signed a 18-month partnership. `EVT-00991`
@@ -82,12 +75,19 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **April, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01161`
 - **June, Year 14**: Stroud Ledger Works put $6.00M into new capacity for Auditor Pro. `EVT-01180`
 - **June, Year 14**: Stroud Ledger Works put $500.0K into new capacity for Ledger Rescue. `EVT-01182`
+- **July, Year 14**: Stroud Ledger Works put $2.00M into new capacity for Auditor Pro. `EVT-01187`
+- **July, Year 14**: Stroud Ledger Works created an entirely new market category: Sovereign Ledger Cloud, an offshoot of Technology. `EVT-01189`
+- **August, Year 14**: Stroud Ledger Works created an entirely new market category: Ledger Forecast Mesh, an offshoot of Technology. `EVT-01201`
+- **October, Year 14**: Stroud Ledger Works discontinued Ledger Oracle. `EVT-01223`
+- **October, Year 14**: Stroud Ledger Works announced Sovereign Ledger Cloud, a Sovereign Ledger Cloud product priced at $40. `EVT-01226`
+- **November, Year 14**: Stroud Ledger Works put $14.00M into new capacity for Autonomous Grid Ledgers. `EVT-01230`
+- **December, Year 14**: Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | April, Year 14: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | September, Year 14: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
 | [Rafa Quillon](rafa.md) | 100 | 62 | 85 | September, Year 13: rejected my noncompete offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
@@ -138,4 +138,4 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | March, Year 13 | $5.77B |
 | October, Year 13 | $4.32B |
 | May, Year 14 | $6.34B |
-| June, Year 14 | $7.00B |
+| November, Year 14 | $5.65B |

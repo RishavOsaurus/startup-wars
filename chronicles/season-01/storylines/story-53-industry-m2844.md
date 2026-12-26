@@ -1,6 +1,6 @@
 # Stroud Ledger Works Invents Ledger Intelligence Category
 
-**Type:** new industry. **Status:** active. **Began:** February, Year 13.
+**Type:** new industry. **Status:** dormant. **Began:** February, Year 13.
 
 Stroud Ledger Works created the Ledger Intelligence category and announced a Ledger Intelligence product priced at $40.
 

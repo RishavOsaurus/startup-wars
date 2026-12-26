@@ -9,37 +9,36 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$5.45B** |
+| Net worth now | **$2.86B** |
 | Peak | $6.10B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, priced for loyalty. Verify capacity and payroll before spending, and sign only contracts both ledgers confirm.
-- **Next objective:** Reconcile Counterline's payroll, headcount and throughput before any hiring.
+- **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, priced for loyalty. Verify headcount, payroll and capacity before spending. Sign only contracts both ledgers confirm.
+- **Next objective:** Reconcile Counterline's headcount, payroll and throughput before any hiring.
 - **How they see themselves:** I am smaller than a year ago and more careful about what I sign. Counterline is my focus, and Quietline Pass must earn its place before anything else follows.
 
 ## Lessons they recorded
 
-- When demand is the limit and awareness is tiny, marketing is the lever, up to its efficiency ceiling.
-- Say what my ledger cannot verify rather than guess.
-- Restate terms in full; a cut-off reply costs trust.
-- Sign only contracts both ledgers confirm.
-- Operations capacity limits sales before marketing does, so check the bottleneck before spending more on awareness.
 - Check that staff listings match payroll before trusting a capacity figure, and say what the ledger cannot verify.
 - Staff listings, payroll and capacity figures can disagree; reconcile them before trusting any bottleneck.
 - Staff count, payroll and per-worker throughput disagree by several-fold; reconcile before trusting any capacity number.
 - Restate every term in full, and never accept a second contract that overlaps an existing one.
 - A headcount that disagrees with payroll by several-fold means no bottleneck figure can be trusted yet. Hold hiring until the numbers agree.
+- Staff listings, payroll and per-worker throughput can disagree several-fold; no bottleneck figure is trustworthy until they reconcile.
+- Check that headcount times base salary roughly matches stated payroll before trusting any staffing figure, including a partner's.
+- Headcount, payroll and per-worker throughput can disagree by a wide margin. Check headcount times base pay against stated payroll before trusting any staffing or bottleneck figure.
+- Headcount times base pay barely matches stated payroll, and throughput per worker doesn't match capacity. Any bottleneck figure built on those numbers is unreliable.
+- Per-worker throughput times total headcount can fall far short of units actually sold. A bottleneck diagnosis built on those figures is unreliable until the ledgers agree.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2.45B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.83B.
-- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $5.18B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3.21B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.65B.
+- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $2.59B.
 
 ## Key moments
 
-- **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 - **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 - **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
@@ -84,12 +83,13 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **February, Year 14**: Counterline Retail passed $1.00M in monthly revenue. `EVT-01143`
 - **February, Year 14**: Counterline Retail passed $10.00M in monthly revenue. `EVT-01144`
 - **March, Year 14**: Quillon Advisory and Counterline Retail signed a 12-month partnership. `EVT-01155`
+- **July, Year 14**: Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B. `EVT-01197`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -75 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -78 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 14: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 19 | 90 | March, Year 14: partnership agreement completed as promised |
@@ -140,4 +140,4 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | March, Year 13 | $1.11B |
 | October, Year 13 | $353.32M |
 | May, Year 14 | $6.10B |
-| June, Year 14 | $5.45B |
+| November, Year 14 | $2.86B |

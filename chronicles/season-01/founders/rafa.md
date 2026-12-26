@@ -9,35 +9,34 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.61B** |
+| Net worth now | **$1.68B** |
 | Peak | $1.85B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Deal Desk only when measured unmet demand exceeds proven ops output. Launch idle breakthroughs once ops can carry them. Sign only contracts both ledgers confirm.
-- **Next objective:** Measure Deal Desk units per ops worker over two months before any hiring.
+- **Strategy, in their words:** Reconcile payroll to headcount and list pay first. Then measure Deal Desk units per ops worker over two months before hiring, expanding or launching.
+- **Next objective:** Explain the payroll gap line by line and confirm the true ops headcount before any new hire.
 - **How they see themselves:** Chastened but steadier. I trust ledgers over momentum and treat every hire as a decision to justify.
 
 ## Lessons they recorded
 
-- Accept only offers on my own ledger with matching terms and confirmed IDs.
-- A rejected offer that reappears is a red flag. Verify it before replying.
-- Idle breakthroughs only matter once they become products.
-- Admit mistakes publicly. It costs less than a hidden breach.
-- Idle breakthroughs only create value once they're live products, so launch them, but keep payroll tied to measured output.
 - Marketing beyond what operations can serve is wasted cash. Cut it before it becomes a habit.
 - Marketing that outruns operations just buys awareness we cannot serve. Match spend to what the staff can deliver.
 - Check existing contracts before sending a new offer. A duplicate partnership creates confusion and wastes trust.
 - Marketing that outruns operations only buys awareness we cannot serve. Match spend to what staff can deliver.
 - Figures sent in different messages must match one ledger. Mixed numbers cost more trust than admitting a mistake.
+- Marketing that outruns operations only buys awareness we cannot serve. Cut it before it becomes a habit.
+- Payroll that doesn't match list pay means my staff numbers are wrong. Reconcile costs before measuring output or hiring.
+- Payroll must match list pay times headcount, with multipliers shown, before measuring output or hiring. Unexplained gaps mean the staffing model is wrong.
+- Unexplained payroll gaps mean the staffing model is wrong. Reconcile costs before measuring output or sending partner offers.
+- A payroll gap means the staffing model is wrong, so no hire or offer should go out until it reconciles.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.33B.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.44B.
 
 ## Key moments
 
-- **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
 - **June, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00566`
 - **July, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00576`
 - **August, Year 10**: Quillon Advisory put $285.0K into new capacity for Deal Desk Retainer. `EVT-00583`
@@ -82,14 +81,15 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **March, Year 14**: Quillon Advisory and Counterline Retail signed a 12-month partnership. `EVT-01155`
 - **June, Year 14**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-01185`
 - **June, Year 14**: Researchers at Quillon Advisory achieved a technical breakthrough. `EVT-01186`
+- **September, Year 14**: Quillon Advisory and Lumen AI signed a 6-month partnership. `EVT-01218`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | July, Year 13: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | September, Year 14: accepted my partnership offer |
 | [Dorian Stroud](dorian.md) | -100 | 92 | 45 | September, Year 12: rejected my noncompete offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | June, Year 14: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | September, Year 14: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 14: partnership agreement completed as promised |
 
 ## Said in public
@@ -138,4 +138,4 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | March, Year 13 | $232.59M |
 | October, Year 13 | $1.45B |
 | May, Year 14 | $1.56B |
-| June, Year 14 | $1.61B |
+| November, Year 14 | $1.68B |

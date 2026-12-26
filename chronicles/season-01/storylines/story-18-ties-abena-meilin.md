@@ -1,8 +1,8 @@
-# Achterberg and Plainwork's Partnership Follows Solheim Pact
+# Solheim-Achterberg Pact Ends as Quietline Partners Achterberg
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 5.
 
-Achterberg Learning and Plainwork Learning signed a 12-month partnership, and the Achterberg and Solheim partnership agreement later ran its full term.
+The Solheim-Achterberg partnership ran its full term, and Quietline Media also signed a 12-month partnership with Achterberg Learning.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Achterberg Learning, Plainwork Learning, Quietline Media

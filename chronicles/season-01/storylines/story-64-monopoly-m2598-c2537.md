@@ -1,6 +1,6 @@
 # Lumen AI Takes Over Autonomous Reasoning Agents
 
-**Type:** monopoly. **Status:** active. **Began:** September, Year 13.
+**Type:** monopoly. **Status:** dormant. **Began:** September, Year 13.
 
 Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents.
 

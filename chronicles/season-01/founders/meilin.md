@@ -9,31 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$82.2K** |
+| Net worth now | **$117.2K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Protect cash first. Fund reach only when lifetime margin per aware buyer clears cost several times over. Settle partnerships on shared written records.
-- **Next objective:** Get k2911's start date confirmed in both ledgers, then re-judge Deal Clearing Desk reach.
+- **Strategy, in their words:** Survive first. Fund reach only when lifetime margin per buyer clears its cost several times over. Settle partnerships on shared written records.
+- **Next objective:** Confirm k2911 start date in both ledgers and reconcile k3163 final counts.
 - **How they see themselves:** Solvent and patient, with a small base and no growth engine yet. I will grow only on proof.
 
 ## Lessons they recorded
 
-- One month of sales is not enough to justify spending.
-- A term is settled only when both ledgers hold the same written record.
-- Refusing to guess a date is worth more than a confident number.
-- Survival comes before compounding.
-- A small campaign tests reach without betting the company, and waiting for a shared written date costs less than guessing.
 - A single campaign month shows little; a term is only settled when both ledgers hold the same record.
 - A confident guess about a shared date is worse than an honest gap, and waiting for the record costs little.
 - A small, no-cash pilot with a fixed end date tests a partner without adding risk to either ledger.
 - Pilots must fit the engine's term rules, so set the legal minimum rather than a convenient guess.
 - An offer without a visible ID can't be answered, and asking for the record costs less than guessing.
+- A zero-cash offer with a visible ID and clear logs is cheap to accept, while a confident guess about a shared date is not.
+- Cutting unproductive reach spend protects cash while the better product proves itself; an unconfirmed record is worth waiting for.
+- Reach spend pays only when lifetime margin per buyer clears its cost several times over.
+- Deal Desk reach pays about 2x lifetime margin per buyer, which is not yet the several-times bar. Keep reach spend at zero until the margin proves out.
+- Capacity that sits idle is not a reason to spend. Reach must earn several times its cost, not just break even.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $82.2K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $117.2K.
 
 ## Key moments
 
@@ -86,7 +86,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 8 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 100 | 16 | 100 | June, Year 14: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 100 | 16 | 100 | September, Year 14: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 100 | May, Year 14: partnership agreement completed as promised |
 
 ## Said in public
@@ -135,4 +135,4 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | March, Year 13 | $38.4K |
 | October, Year 13 | $38.5K |
 | May, Year 14 | $74.3K |
-| June, Year 14 | $82.2K |
+| November, Year 14 | $117.2K |

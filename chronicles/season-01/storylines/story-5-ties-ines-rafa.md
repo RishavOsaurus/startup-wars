@@ -1,8 +1,8 @@
-# Kestrel and Quillon Sign Twelve-Month Partnership
+# Kaldor-Quillon Partnership Runs Full Term After Buyback
 
-**Type:** alliance. **Status:** dormant. **Began:** June, Year 1.
+**Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Quillon Advisory and Kestrel Analog signed a 12-month partnership, and the Kaldor and Quillon agreement ran its full term.
+Quillon Advisory bought back all of Ines Kaldor's shares for $27,258,018, Lumen AI signed a 12-month partnership with Quillon, and the Kaldor-Quillon partnership ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory, Plainwork Learning, Lumen AI
@@ -30,23 +30,25 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **March, Year 13**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00994`
 - **June, Year 13**: Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018. `EVT-01015`
 - **July, Year 13**: Lumen AI and Quillon Advisory signed a 12-month partnership. `EVT-01030`
+- **July, Year 14**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-01196`
+- **September, Year 14**: Quillon Advisory and Lumen AI signed a 6-month partnership. `EVT-01218`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $23.34B at the latest development.
-- Rafa Quillon: $5,476 when it began, $1.21B at the latest development.
+- Ines Kaldor: $3,088 when it began, $23.04B at the latest development.
+- Rafa Quillon: $5,476 when it began, $1.67B at the latest development.
 
 ## Public statements at the time
-
-> “This year taught me that being underestimated is useful, but only paper keeps you in the game. Demand has to be staffed before it arrives. Dorian is still ahead, and I intend to close that gap through clean contracts and capacity that keeps pace with demand.” (Rafa Quillon, January, Year 11)
-
-> “This year taught me that a big idea needs a boring foundation: operations, verified contracts and honest numbers. I hired hard to chase demand, and sometimes faster than my limits allowed. Expect me to keep building new categories. Expect verified IDs before anyone signs with me. Looking foolish is still allowed. Sloppy paperwork isn't.” (Ines Kaldor, January, Year 12)
 
 > “This year taught me that a handshake is a rumour and paper is a contract. Capacity beats hype, and every ID gets checked on the engine before I sign. Expect Deal Desk to keep growing and my signatures to come slower, but with receipts. Dorian, I'm still watching the gap between us.” (Rafa Quillon, January, Year 12)
 
 > “This year taught me that big ideas only survive if the boring ledger holds. Daybank and Lumen have the demand, and we are staffing to meet it faster than you expect. Grid Settlement Ledger is open ground, so come claim it. Expect us to be bold, and expect us to check every ID first.” (Ines Kaldor, January, Year 13)
 
 > “This year taught me being underestimated is only useful if your books hold up. I hired ahead of demand and paid for it. Expect fewer flashy hires, every deal checked on both ledgers, and Deal Desk back in profit. Dorian still leads. I'm counting carefully.” (Rafa Quillon, January, Year 13)
+
+> “This year taught me a big idea is only as good as its paperwork. We closed staffing gaps late and paid for it in unserved demand. Expect us to hire ahead of demand, fund capacity where sales are capped, and launch something nobody knew was missing. Expect every contract ID checked twice.” (Ines Kaldor, January, Year 14)
+
+> “This year taught me that being fast isn't the same as being right. Idle payroll is not capacity, and every hire has to earn its keep. Expect me to grow Deal Desk only where the numbers prove it, and to hold every rival to paper. I'll still move fast when the ledger says so.” (Rafa Quillon, January, Year 14)
 
 ## Outcome
 

@@ -120,3 +120,11 @@
 - **February, Year 14**: Counterline Retail passed $10.00M in monthly revenue. `EVT-01144`
 - **March, Year 14**: Quillon Advisory now takes 25% of all spending in Deal Ledger Engines. `EVT-01145`
 - **April, Year 14**: Lumen AI now takes 31% of all spending in Ledger Intelligence. `EVT-01159`
+- **July, Year 14**: Stroud Ledger Works created an entirely new market category: Sovereign Ledger Cloud, an offshoot of Technology. `EVT-01189`
+- **July, Year 14**: Kestrel Energy created an entirely new market category: Demand Response Futures, an offshoot of Energy. `EVT-01193`
+- **July, Year 14**: Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B. `EVT-01197`
+- **August, Year 14**: Stroud Ledger Works created an entirely new market category: Ledger Forecast Mesh, an offshoot of Technology. `EVT-01201`
+- **September, Year 14**: Lumen AI created an entirely new market category: Agent Settlement Clearing, an offshoot of Technology. `EVT-01215`
+- **September, Year 14**: Kestrel Energy created an entirely new market category: Microgrid Futures Ledger, an offshoot of Energy. `EVT-01216`
+- **October, Year 14**: Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment. `EVT-01227`
+- **December, Year 14**: Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236`

@@ -1,8 +1,8 @@
-# Stroud and Kaldor Companies Form 12-Month Partnership
+# Stroud-Kaldor Partnership Completes Full Term
 
 **Type:** alliance. **Status:** active. **Began:** December, Year 9.
 
-Stroud Ledger Works and Plainwork Learning signed a 12-month partnership in March, Year 14, linking companies run by Dorian Stroud and Ines Kaldor.
+The Stroud and Kaldor partnership ran its full term, and Stroud Ledger Works signed a 12-month partnership with Plainwork Learning.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works, Plainwork Learning, Kestrel Energy, Lumen AI
@@ -44,11 +44,14 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 - **March, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01146`
 - **March, Year 14**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-01157`
 - **April, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01161`
+- **July, Year 14**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-01195`
+- **September, Year 14**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-01219`
+- **September, Year 14**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-01220`
 
 ## Money
 
-- Ines Kaldor: $224.60M when it began, $19.71B at the latest development.
-- Dorian Stroud: $1.46B when it began, $6.01B at the latest development.
+- Ines Kaldor: $224.60M when it began, $23.04B at the latest development.
+- Dorian Stroud: $1.46B when it began, $6.55B at the latest development.
 
 ## Public statements at the time
 
