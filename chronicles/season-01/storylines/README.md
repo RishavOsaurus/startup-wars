@@ -2,20 +2,18 @@
 
 ## Active
 
-- [Stroud and Quillon Complete Full Partnership, Sign Again](story-2-ties-dorian-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.
-- [Quillon Renews Partnership With Plainwork Learning Again](story-3-ties-abena-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.
-- [Achterberg and Kaldor's Partnership Ran Its Full Term](story-4-ties-ines-meilin.md) (alliance): Kestrel Analog and Achterberg Learning signed a 12-month partnership.
+- [Stroud and Quillon Finish Term, Then Re-sign](story-2-ties-dorian-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Dorian Stroud ran its full term.
+- [Quillon Renews Plainwork Partnership for Another Term](story-3-ties-abena-rafa.md) (alliance): The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.
 - [Kaldor and Quillon's Partnership Ran Its Full Term](story-5-ties-ines-rafa.md) (alliance): The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.
-- [Quillon and Achterberg Extend to Twelve Months](story-6-ties-meilin-rafa.md) (alliance): Quillon Advisory and Achterberg Learning signed a 12-month partnership.
-- [Kaldor and Stroud Deals Stack Up Over Period](story-7-ties-dorian-ines.md) (alliance): Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.
-- [Abena Solheim Breaks Faith With Ines Kaldor](story-12-feud-abena-ines.md) (betrayal): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.
-- [Solheim and Achterberg's Partnership Ran Its Full Term](story-14-ties-abena-meilin.md) (alliance): Plainwork Learning and Achterberg Learning signed a 12-month partnership.
-- [The Economy Turns Down](story-16-cycle-evt-00156.md) (economy): The economy moved from slowdown into recession.
+- [Quillon and Achterberg Extend Their Pact to Twelve Months](story-6-ties-meilin-rafa.md) (alliance): The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.
+- [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](story-7-ties-dorian-ines.md) (alliance): The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.
+- [Achterberg's Breach Tests Solheim's Partnership Ties](story-11-feud-abena-meilin.md) (betrayal): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
+- [Solheim and Kaldor's Partnership Ends in Mutual Breach](story-12-feud-abena-ines.md) (betrayal): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.
 
 ## Quiet
 
+- [Achterberg and Kaldor's Partnership Ran Its Full Term](story-4-ties-ines-meilin.md) (alliance): Kestrel Analog and Achterberg Learning signed a 12-month partnership.
 - [The Rise of Dorian Stroud](story-9-rise-dorian.md) (ascent): Dorian Stroud's net worth passed $1.00M, reaching $1.05M.
-- [Mei-Lin Achterberg Breaks Faith With Abena Solheim](story-11-feud-abena-meilin.md) (betrayal): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [The Rise of Mei-Lin Achterberg](story-13-rise-meilin.md) (ascent): Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.
 
 ## Resolved
@@ -23,7 +21,9 @@
 - [Plainwork–Achterberg Partnership Ends With Contract Breach](story-1-ties-abena-meilin.md) (alliance): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [Kaldor and Solheim Partnership Ends in Contract Breach](story-8-ties-abena-ines.md) (alliance): Abena Solheim broke a partnership contract with Ines Kaldor.
 - [Economy Slides From Boom Into Slowdown](story-10-cycle-evt-00085.md) (economy): The economy moved from boom into slowdown.
+- [Solheim and Achterberg's Alliance Ended in Breach](story-14-ties-abena-meilin.md) (alliance): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [Plainwork and Kestrel Sign Back-to-Back Twelve-Month Partnerships](story-15-ties-abena-ines.md) (alliance): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty.
+- [Recession Gives Way to Expansion in July](story-16-cycle-evt-00156.md) (economy): The economy moved from recession into expansion.
 
 ## Unresolved at the end
 

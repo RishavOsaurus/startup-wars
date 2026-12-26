@@ -1,6 +1,6 @@
 # Achterberg and Kaldor's Partnership Ran Its Full Term
 
-**Type:** alliance. **Status:** active. **Began:** May, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** May, Year 1.
 
 Mei-Lin Achterberg and Ines Kaldor's partnership ran its full term, and Kestrel Analog then signed a new 12-month partnership with Achterberg Learning in October.
 

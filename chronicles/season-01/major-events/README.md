@@ -8,3 +8,6 @@
 - **January, Year 3**: Dorian Stroud's net worth passed $1.00M, reaching $1.05M. `EVT-00111`
 - **October, Year 3**: The economy moved from slowdown into recession. `EVT-00156`
 - **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
+- **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`

@@ -9,28 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$118.5K** |
+| Net worth now | **$138.4K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Stay profitable at current budgets, grow reach through zero-cost partnerships, raise quality, and spend on marketing only after sustained profit.
-- **Next objective:** Keep monthly profit positive at R&D $400 and lift quality from 33 toward 50.
+- **Strategy, in their words:** Survive first: hold budgets at current profit, grow reach through zero-cost partnerships, raise quality, and add marketing only after sustained profit and visible reach gains.
+- **Next objective:** Renew k535 in writing before its October expiry, without overlapping live contracts.
 - **How they see themselves:** Profitable and steady, still small. I trust my process over my pace, and I won't spend margin until reach grows.
 
 ## Lessons they recorded
 
-- Confirm contract IDs and lapse dates in writing before accepting any renewal.
-- When awareness limits sales, extra capacity adds nothing; spend on reach only after margin is proven.
-- Match every offer against my own contract list, because counterparty lists can be stale.
 - A quiet month is a reason to wait, not to spend.
 - Discipline compounds slowly, but it survives.
 - Renewals should be tied to a specific contract ID in writing, not confirmed by memory.
 - Verbal renewal promises don't bind; only a written offer citing the contract ID does.
+- Check every renewal against my full contract list. An overlapping offer is a duplicate, even when the counterparty calls it a renewal.
+- An offer I want to decline can already be accepted. Check acceptance status before planning a response.
+- An accepted offer creates a contract under its own ID; check the contract list before treating an offer as a separate duplicate.
+- A renewal that is already active under a new contract ID makes the old one redundant. Check the full contract list before offering again.
+- Counterparty statements about contracts are only talk. Check my contract list: Abena's message assumed k539 was live, but I had already broken it.
+- Before offering a renewal, check whether the current contract is still live and whether the new offer would overlap it.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $118.5K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $138.4K.
 
 ## Key moments
 
@@ -50,15 +53,17 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **October, Year 3**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00154`
 - **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
 - **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
+- **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
+- **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 93 | 0 | 50 | March, Year 4: broke a contract with Abena Solheim |
-| [Dorian Stroud](dorian.md) | -20 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 40 | March, Year 4: we agreed a partnership deal |
-| [Abena Solheim](abena.md) | 100 | 0 | 55 | October, Year 3: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 89 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
+| [Dorian Stroud](dorian.md) | -24 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 50 | April, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 60 | June, Year 4: accepted my partnership offer |
 
 ## Said in public
 
@@ -92,4 +97,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | October, Year 3 | $134.3K |
 | December, Year 3 | $115.3K |
 | February, Year 4 | $116.1K |
-| March, Year 4 | $118.5K |
+| April, Year 4 | $117.8K |
+| June, Year 4 | $104.5K |
+| August, Year 4 | $125.3K |
+| September, Year 4 | $138.4K |

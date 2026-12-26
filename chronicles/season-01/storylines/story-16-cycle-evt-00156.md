@@ -1,8 +1,8 @@
-# The Economy Turns Down
+# Recession Gives Way to Expansion in July
 
-**Type:** economy. **Status:** active. **Began:** October, Year 3.
+**Type:** economy. **Status:** resolved. **Began:** October, Year 3.
 
-The simulated economy moved from slowdown into recession in October, Year 3.
+The economy slid from slowdown into recession before moving back into expansion in July, Year 4.
 
 **Founders:** the whole economy
 **Companies:** none
@@ -14,6 +14,7 @@ The economy moved from slowdown into recession. `EVT-00156`
 ## Timeline
 
 - **October, Year 3**: The economy moved from slowdown into recession. `EVT-00156`
+- **July, Year 4**: The economy moved from recession into expansion. `EVT-00192`
 
 ## Money
 
@@ -25,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+The economy moved from recession into expansion.

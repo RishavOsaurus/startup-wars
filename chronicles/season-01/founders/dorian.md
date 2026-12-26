@@ -9,29 +9,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$887.5K** |
-| Peak | $1.06M |
+| Net worth now | **$3.73M** |
+| Peak | $3.73M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Build Ledger Rescue to quality 50 and lead its category. Spend on reach only where staffed capacity exists, keep contracts clean, and buy weak rivals cheaply when they fail.
-- **Next objective:** Reach Ledger Rescue quality 50 while keeping monthly profit above $3K.
+- **Strategy, in their words:** Scale Ledger Rescue with staffed capacity leading demand, fund reach only where units can sell, keep contracts clean, and buy weakened rivals cheaply.
+- **Next objective:** Reach 400+ units of staffed capacity while holding monthly profit above $3K.
 - **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure.
 
 ## Lessons they recorded
 
-- Hire and add equipment together, or cash sits idle.
-- Once reach saturates, move marketing into R&D to lift quality.
-- Clean contracts beat cheap ones; partners who keep their word are worth more than discounts.
-- Demand sets capacity. Check staffed headroom before buying reach.
 - Judge rivals by what they do under contract, not by what they say.
 - Demand, not capacity, now limits sales, so reach spending pays before more staff or equipment does.
 - When demand is the bottleneck, marketing is the lever. Keep spending inside the profit floor and let clean partners carry the rest.
 - Staffed headroom, not demand, is the limit now. Add junior ops before buying more reach.
+- Capacity has to lead marketing. Reach spending only pays once there are units to sell.
+- Staffed headroom gates reach spending. Adding one junior ops is cheaper than losing sales to a bottleneck.
+- Equipment caps sales too, not just staff. Check both limits before buying reach.
+- Capacity and staffing must lead marketing, so every reach dollar should follow an added ops hire or equipment unit.
+- Staff and equipment have to move together. Each new ops hire buys about 45 units of headroom, and reach spending should follow that headroom.
+- Equipment and staffing must both lead demand. Check the tighter limit before buying reach.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $887.5K.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $3.73M.
 
 ## Key moments
 
@@ -53,15 +55,16 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
 - **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
 - **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
+- **August, Year 4**: Stroud Ledger Works passed $100.0K in monthly revenue. `EVT-00193`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 40 | March, Year 4: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | -95 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
+| [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | -26 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Abena Solheim](abena.md) | -39 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -95,4 +98,7 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | October, Year 3 | $947.2K |
 | December, Year 3 | $976.2K |
 | February, Year 4 | $886.7K |
-| March, Year 4 | $887.5K |
+| April, Year 4 | $1.11M |
+| June, Year 4 | $1.89M |
+| August, Year 4 | $3.02M |
+| September, Year 4 | $3.73M |

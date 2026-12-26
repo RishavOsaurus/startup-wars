@@ -1,8 +1,8 @@
-# Quillon Renews Partnership With Plainwork Learning Again
+# Quillon Renews Plainwork Partnership for Another Term
 
 **Type:** alliance. **Status:** active. **Began:** March, Year 1.
 
-Rafa Quillon and Abena Solheim's earlier partnership ran its full term, and Quillon Advisory and Plainwork Learning signed a new 12-month partnership in December.
+Quillon Advisory and Plainwork Learning signed a new 12-month partnership after the earlier agreement between Solheim and Quillon ran its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Quillon Advisory, Plainwork Learning

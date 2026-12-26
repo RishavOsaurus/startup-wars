@@ -1,8 +1,8 @@
-# Stroud and Quillon Complete Full Partnership, Sign Again
+# Stroud and Quillon Finish Term, Then Re-sign
 
 **Type:** alliance. **Status:** active. **Began:** March, Year 1.
 
-Dorian Stroud and Rafa Quillon's partnership ran its full term, and the pair signed a new 12-month partnership in December.
+Stroud Ledger Works and Quillon Advisory completed their full 12-month partnership and signed again, starting with the February agreement.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Quillon Advisory, Stroud Ledger Works

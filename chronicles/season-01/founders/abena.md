@@ -9,28 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$8,916** |
+| Net worth now | **$7,658** |
 | Peak | $12.6K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep every partnership written, non-overlapping and cleanly released. Grow Tutor Circles quality and reach steadily, and protect reputation over speed.
-- **Next objective:** Break k469 and k487 once the $200 is on hand and Ines confirms her side in writing.
+- **Strategy, in their words:** Grow Tutor Circles quality and reach from thin profits, using company cash. Keep every partnership written, non-overlapping, and checked against my live list before any renewal.
+- **Next objective:** Get engine-confirmed break records for k487 and k515 with IDs and dates.
 - **How they see themselves:** Steady rather than flashy. Trust is slow to earn and my numbers are thin, but my promises hold.
 
 ## Lessons they recorded
 
-- Check the live contract list before posting any offer.
-- Confirm terms in writing against the existing offer ID.
-- Overlapping contracts cost more trust than slow growth saves.
 - A kept promise is worth more than a fast deal.
 - Check the live contract list before accepting any offer; a stale message can ask for a duplicate.
 - Never describe a commitment as a payment. State what cash is actually on hand before promising a settlement.
 - Fund penalties from company retained earnings before promising breaks; confirm each contract's end date against the live list before replying.
+- With $0 personal cash, I can't promise any penalty settlement; state what cash is actually on hand first.
+- A partner's account of which contracts are live can be wrong. Check the live list and state my own cash before any settlement.
+- Partners' accounts of live contracts can conflict. I verify against my own live list and state my actual cash before any settlement.
+- Check the live contract list before renewing; a renewal can duplicate a contract that is already running.
+- A partner's account of closed contracts is not a record. I verify against my live list and state my own cash before any settlement.
+- A partner's claim that a contract is closed, or still open, is not a record. Only the engine confirmation and my live list count.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $8,916.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $7,658.
 
 ## Key moments
 
@@ -54,14 +57,18 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
 - **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
 - **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
+- **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
+- **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 66 | 25 | 10 | March, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -19 | 75 | 0 | July, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 20 | 30 | October, Year 3: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 80 | 42 | 0 | July, Year 4: broke our partnership contract |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
 
 ## Said in public
@@ -96,4 +103,7 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | October, Year 3 | $11.8K |
 | December, Year 3 | $9,854 |
 | February, Year 4 | $8,701 |
-| March, Year 4 | $8,916 |
+| April, Year 4 | $8,146 |
+| June, Year 4 | $4,871 |
+| August, Year 4 | $6,740 |
+| September, Year 4 | $7,658 |

@@ -1,8 +1,8 @@
-# Kaldor and Stroud Deals Stack Up Over Period
+# Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals
 
 **Type:** alliance. **Status:** active. **Began:** September, Year 1.
 
-The partnership between Ines Kaldor and Dorian Stroud ran its full term twice, and Kestrel Analog then signed a 12-month partnership with Stroud Ledger Works in April.
+Kestrel Analog and Stroud Ledger Works signed a 12-month partnership, and the earlier Kaldor and Stroud agreement ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works
@@ -19,11 +19,12 @@ Kestrel Analog and Stroud Ledger Works signed a 6-month partnership. `EVT-00041`
 - **March, Year 3**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00124`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
 - **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
+- **April, Year 4**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00182`
 
 ## Money
 
-- Ines Kaldor: $3,430 when it began, $11.6K at the latest development.
-- Dorian Stroud: $2,724 when it began, $887.5K at the latest development.
+- Ines Kaldor: $3,430 when it began, $10.3K at the latest development.
+- Dorian Stroud: $2,724 when it began, $1.11M at the latest development.
 
 ## Public statements at the time
 

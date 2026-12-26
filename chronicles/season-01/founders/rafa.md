@@ -9,29 +9,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$29.1K** |
+| Net worth now | **$46.5K** |
 | Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund R&D to quality 50 with equity at outsiders' valuation, then scale reach through clean written partnerships while keeping company cash above $8K.
-- **Next objective:** Reach quality 50 by the March review; keep company cash above $8K.
+- **Strategy, in their words:** Lift Deal Desk quality to 50 with steady R&D, match capacity to demand, and grow reach through clean written partnerships while keeping cash above $8K.
+- **Next objective:** Hit Deal Desk quality 50 by March Y5 with company cash above $8K.
 - **How they see themselves:** Quicker than I was, but I waited too long. Steady profit won't catch Dorian, so I need to move faster and stop letting contracts and quality stall me.
 
 ## Lessons they recorded
 
-- Quality sets the demand ceiling, so R&D is an investment, not overhead to trim.
-- Track runway in months, not monthly profit.
-- Raise equity at the valuation outsiders quote, not my own.
-- A renewal only counts as an open offer with matching ID and terms.
 - Settle overlapping contracts in writing before they cause confusion.
 - A duplicate offer creates more confusion than it saves time. Check existing contract IDs before sending anything.
 - Equity raised at the outsiders' quoted valuation costs less than stalling for a better price.
 - Decline duplicate renewal offers when an existing contract already covers the term.
+- Confirm each contract by ID in writing right after it is accepted, so partners never have to guess which terms are live.
+- Confirming each contract by ID in writing keeps partners aligned and avoids the confusion that duplicate offers create.
+- Confirm each live contract by ID in writing and check existing IDs before sending any new offer.
+- Being underestimated is useful only if I deliver on written promises, so the R&D numbers have to be shared before anyone asks twice.
+- Capacity expansion is cheap ($30 per unit). Staffing, not equipment, was the real bottleneck, so I should check the limiting factor before spending.
+- Check the real limiting factor before spending. Cheap capacity that matches demand beats idle R&D cash.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $42.7K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $68.4K.
 
 ## Key moments
 
@@ -67,9 +69,9 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 69 | 0 | 35 | March, Year 4: broke a contract with Abena Solheim |
+| [Ines Kaldor](ines.md) | 64 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 4: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 76 | 0 | 40 | March, Year 4: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 50 | July, Year 4: broke a contract with Abena Solheim |
 | [Abena Solheim](abena.md) | 100 | 0 | 65 | March, Year 4: partnership agreement completed as promised |
 
 ## Said in public
@@ -104,4 +106,7 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | October, Year 3 | $33.1K |
 | December, Year 3 | $33.1K |
 | February, Year 4 | $28.9K |
-| March, Year 4 | $29.1K |
+| April, Year 4 | $21.1K |
+| June, Year 4 | $31.6K |
+| August, Year 4 | $35.9K |
+| September, Year 4 | $46.5K |

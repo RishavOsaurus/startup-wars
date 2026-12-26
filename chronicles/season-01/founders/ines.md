@@ -9,28 +9,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$11.6K** |
+| Net worth now | **$22.5K** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Stabilise Kestrel's profit, close the abandoned contracts cleanly, keep cash for exit fees, then fund the big idea from dependable earnings.
-- **Next objective:** Close k469 and k487 this month, then confirm k515's status in writing.
+- **Strategy, in their words:** Keep Kestrel profitable and cash-positive, hold personal reserves for exit fees, and fund the big idea from dependable dividends once retained earnings exist.
+- **Next objective:** Get Kestrel retained earnings above zero so a dividend can be paid.
 - **How they see themselves:** Still restless and dreaming big, but I respect small margins now. Kestrel pays its way; I want it to pay more, then fund the big idea from dependable cash.
 
 ## Lessons they recorded
 
-- Check every offer against the full contract list, even when the other side says it's settled.
-- Confirm contract IDs and dates in writing before anything binds.
-- Keep cash for exit fees; a break you can't pay for leaves you stuck with the contract.
 - Fix the books before chasing the big idea.
 - Counterparty claims of waived fees mean nothing; only the contract terms and my own cash settle a break.
 - A counterparty's payment doesn't close a contract on my books. Only my own cash and the engine's break action do.
 - Personal cash for exit fees has to exist before the break. If it doesn't, sell a sliver of equity rather than leave a contract open.
+- Dividends from retained cash can fund exit fees without diluting at a discount. Check that the cash exists before the break is queued.
+- Dividends need retained earnings, not just profit. Raise exit fees through a small equity sale before queuing a break.
+- Dividends need retained cash, and the cash must be checked before the break is queued.
+- Fees need personal cash on hand before the break is queued. A small equity sale is cheaper than leaving a contract open.
+- Confirm a break in the engine and send the confirmation before relying on it. Keep personal cash for fees before queuing any break.
+- A written renewal sent before expiry, citing the contract ID, is the cheapest way to keep a partnership alive.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $11.7K.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $23.4K.
 
 ## Key moments
 
@@ -55,15 +58,19 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **March, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $123. `EVT-00172`
 - **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
 - **March, Year 4**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00177`
+- **May, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $94. `EVT-00184`
+- **July, Year 4**: Ines Kaldor sold 2.0% of Kestrel Analog to outside investors for $373. `EVT-00189`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
+- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 40 | March, Year 4: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 50 | October, Year 3: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 35 | October, Year 3: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 99 | 17 | 25 | September, Year 3: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 50 | April, Year 4: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 50 | September, Year 4: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
 ## Said in public
 
@@ -101,4 +108,7 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | October, Year 3 | $14.0K |
 | December, Year 3 | $18.0K |
 | February, Year 4 | $13.7K |
-| March, Year 4 | $11.6K |
+| April, Year 4 | $10.3K |
+| June, Year 4 | $20.3K |
+| August, Year 4 | $25.8K |
+| September, Year 4 | $22.5K |
