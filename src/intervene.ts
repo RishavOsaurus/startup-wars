@@ -154,3 +154,20 @@ export function triggerAi(w: World): void {
   w.event('anomaly', 3, `Lumen AI, backed by Ines Kaldor with an 80% stake, took off at launch. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers already know its AI assistant, and its valuation is climbing fast.`, ['ines'], [c.id], { market: 'technology' });
   w.revalue();
 }
+
+/** Eighth one-off event set, applied with --trigger-break boom. Every payment goes through the ordinary ledger. */
+export function triggerBoom(w: World): void {
+  const dorian = Object.values(w.s.companies).find(c => c.name === 'Stroud Ledger Works' && c.status === 'active'), c = Object.values(w.s.companies).find(x => x.name === 'Kestrel Energy' && x.status === 'active'), q = c?.products.find(x => x.active && x.market === 'energy');
+  if (!dorian || !c || !q) throw new Error('Stroud and Kestrel Energy must both be active');
+  for (const x of w.owned('ines')) for (const share of [0.4, 0.2, 0.1]) if (execute(w, 'ines', { type: 'pay_dividend', company: x.id, amount: Math.floor(w.cash(x) * share) }).ok) break;
+  const n = Math.min(dorian.shares.dorian ?? 0, Math.max(0, Math.round(w.totalShares(dorian) * 0.45) - (dorian.shares.ines ?? 0))), price = Math.floor(w.ledger.balance('f:ines') * 0.9);
+  w.ledger.transfer('f:ines', 'f:dorian', price, 'share_purchase'); dorian.shares.dorian = (dorian.shares.dorian ?? 0) - n; dorian.shares.ines = (dorian.shares.ines ?? 0) + n;
+  w.event('investment', 3, `Ines Kaldor bought more of ${dorian.name} from Dorian Stroud for $${price.toLocaleString('en-US')}, taking the stake to ${(w.stake(dorian, 'ines') * 100).toFixed(1)}%.`, ['ines', 'dorian'], [dorian.id], { amount: price });
+
+  const m = w.s.markets.energy!;
+  q.awareness = Math.max(q.awareness, 0.6); q.quality = 96; q.capacity = Math.max(q.capacity, 900_000); c.reputation = 92; c.breakthroughs += 4;
+  m.trend = clamp(m.trend * 1.4, 0.5, 1.8);
+  c.staff.push({ role: 'operations', level: 'expert', count: 1700, salaryMult: 1 });
+  w.event('anomaly', 3, `${c.name} shot to the top of the ${m.name} market as homes everywhere switched to ${q.name}. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers now know it, and its valuation is surging.`, ['ines'], [c.id], { market: 'energy' });
+  w.revalue();
+}
