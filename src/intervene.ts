@@ -217,7 +217,8 @@ export function triggerFinale(w: World): void {
     for (const p of c.products) if (p.active) { p.awareness = clamp(p.awareness * k, 0, 0.98); p.capacity *= k; p.quality = clamp(p.quality + 5, 5, 98); }
     if (c !== quillon) for (const s of c.staff) if (s.role === 'operations') s.count = Math.round(s.count * k);
   }
-  for (const p of quillon.products) if (p.active) p.awareness = clamp(p.awareness * 1.5, 0, 0.98);
+  for (const p of quillon.products) if (p.active) { p.awareness = clamp(p.awareness * 1.5, 0, 0.98); p.price = Math.round(p.price * 1.6); }
+  for (const x of quillon.staff) if (x.role === 'operations') x.count = Math.round(x.count * 0.8);
   w.event('anomaly', 3, `A wave of new customers lifted ${lumen.name}, ${quiet.name}, ${stroud.name} and ${quillon.name} at once.`, ['ines', 'dorian', 'rafa'], [lumen.id, quiet.id, stroud.id, quillon.id]);
   w.revalue();
 }
