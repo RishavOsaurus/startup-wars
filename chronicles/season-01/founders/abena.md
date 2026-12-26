@@ -12,6 +12,14 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Net worth now | **$2.95B** |
 | Peak | $6.10B |
 
+## The journey
+
+Confirmed from the event ledger, Abena Solheim began the experiment with $10.0K and spent the early years running Plainwork Learning through a string of partnerships, several of which broke down. Abena broke a contract with Ines Kaldor in July, Year 2 (EVT-00091), Mei-Lin Achterberg broke one in June, Year 2 (EVT-00087), and Ines later broke contracts with Abena in Year 4, paying a $100 penalty (EVT-00173, EVT-00190, EVT-00191), and again in Year 8 (EVT-00378, EVT-00382). Net worth stayed in the thousands for most of those years and reached $0 in Year 10.
+
+The turn came in April, Year 11, when Ines bought 70% of Plainwork Learning for $500,000 (EVT-00638), just as Openbook became a worldwide hit (EVT-00640). Abena's net worth passed $100.00M by May (EVT-00666). In November, Abena founded Quietline Media with $1.20M, planning to sell Quietline Pass at $15 (EVT-00732). When Quietline Pass became a runaway hit, Ines bought 45% for $21,339,727 in August, Year 12, leaving Abena with 55% (EVT-00868, EVT-00869). Net worth passed $1.00B in September (EVT-00900), and Abena's peak reached $6.10B.
+
+In June, Year 13, Ines bought the rest of Quietline Media for $164,959,194 (EVT-01017), and Abena founded Counterline Retail with $25.00M (EVT-01021). Counterline Basket later drew about 3,500,997 buyers (EVT-01133). In July, Year 14, Abena lost $2.96B of net worth in a single month (EVT-01197). Abena finished with $2.95B, third of the five founders.
+
 ## Where they stand
 
 - **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, priced for loyalty. Verify headcount, payroll and capacity before spending. Sign only contracts both ledgers confirm.

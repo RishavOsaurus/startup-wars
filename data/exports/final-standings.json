@@ -1,36 +1,36 @@
 {
- "termination": "Dorian Stroud reached a verified net worth of $1.10B",
- "months": 105,
+ "termination": "emergency stop used by the spectator; Dorian Stroud had been first to $1 billion in September, Year 9, and the race was played on to the time limit",
+ "months": 168,
  "standings": [
   {
    "rank": 1,
-   "id": "dorian",
-   "name": "Dorian Stroud",
-   "netWorth": 1103160527
+   "id": "ines",
+   "name": "Ines Kaldor",
+   "netWorth": 20408320140
   },
   {
    "rank": 2,
-   "id": "ines",
-   "name": "Ines Kaldor",
-   "netWorth": 162977717
+   "id": "dorian",
+   "name": "Dorian Stroud",
+   "netWorth": 5821050992
   },
   {
    "rank": 3,
-   "id": "rafa",
-   "name": "Rafa Quillon",
-   "netWorth": 116097624
+   "id": "abena",
+   "name": "Abena Solheim",
+   "netWorth": 2948308246
   },
   {
    "rank": 4,
-   "id": "meilin",
-   "name": "Mei-Lin Achterberg",
-   "netWorth": 50570
+   "id": "rafa",
+   "name": "Rafa Quillon",
+   "netWorth": 1687100539
   },
   {
    "rank": 5,
-   "id": "abena",
-   "name": "Abena Solheim",
-   "netWorth": 696
+   "id": "meilin",
+   "name": "Mei-Lin Achterberg",
+   "netWorth": 114201
   }
  ]
 }

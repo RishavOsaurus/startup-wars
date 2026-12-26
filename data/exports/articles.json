@@ -1038,5 +1038,650 @@
    "EVT-00405"
   ],
   "author": "ai"
+ },
+ {
+  "id": "ART-0076",
+  "month": 107,
+  "kind": "rivalry update",
+  "label": "confirmed",
+  "headline": "Stroud Pulls Away as Kestrel Wins Buyers and Partners Up",
+  "body": "Dorian Stroud's net worth climbed from $1.10B at the start of the period to $1.49B, leaving every rival far behind. In October, a marketing push built on customer trust helped Kestrel Analog win about 57,441 buyers from Stroud Ledger Works, and Ines Kaldor took a 5% stake in Stroud Ledger Works out of Dorian Stroud's shares. Stroud Ledger Works also put $800.0K into new capacity for Forge Ledger. By December, Kestrel Analog and Stroud Ledger Works had signed a 12-month partnership, and Ines Kaldor's net worth had risen to $185.70M from $162.98M.",
+  "eventIds": [
+   "EVT-00480",
+   "EVT-00481",
+   "EVT-00484",
+   "EVT-00495"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0077",
+  "month": 107,
+  "kind": "breaking news",
+  "label": "confirmed",
+  "headline": "Quillon Breaks Contract With Achterberg Weeks After November Pact",
+  "body": "Rafa Quillon broke a partnership contract with Mei-Lin Achterberg in December, ending a deal that had been signed only in November as a 12-month partnership between Quillon Advisory and Achterberg Learning. Achterberg Learning remains small, with last month revenue of $346 and profit of $84. Mei-Lin Achterberg's net worth stands at $51.9K, up from $50.6K at the start of the period. Quillon Advisory, by contrast, is valued at $194.03M after last month revenue of $6.61M. The supplied facts do not disclose the reasons for the break.",
+  "eventIds": [
+   "EVT-00489",
+   "EVT-00493"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0078",
+  "month": 107,
+  "kind": "investment summary",
+  "label": "analysis",
+  "headline": "Stroud's Capacity Bets Stack Up as Energy Demand Surges",
+  "body": "Capacity spending is shaping the top of the table. Stroud Ledger Works put $800.0K into Forge Ledger in October and $600.0K into Tallyframe in December, while Kestrel Analog put $500.0K into Tickwave. These moves came as consumer interest in Energy surged, moving demand about +25%. Stroud Ledger Works, valued at $1.57B on last month revenue of $33.73M and profit of $6.55M, looks like the clearest beneficiary of this pattern. Lower in the standings, Abena Solheim's net worth fell to $314 from $696, with last month profit at -$116. The facts do not show whether the Energy surge drove these investments.",
+  "eventIds": [
+   "EVT-00484",
+   "EVT-00485",
+   "EVT-00487",
+   "EVT-00494"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0079",
+  "month": 111,
+  "kind": "breaking news",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Loses About 225,000 Customers After Data Breach",
+  "body": "An unexpected data breach at Stroud Ledger Works drove away about 225,000 customers in April, Year 10. Many of those customers moved to Ines Kaldor's Kestrel Analog and to Kestrel Energy, a new venture Kaldor founded in April with $283.3K, planning to sell its first product, Daybank, at $150. Daybank opened to strong demand. Dorian Stroud's net worth now stands at $620.99M, down from $898.32M at the start of the period, though Stroud Ledger Works still posted $24.27M in last month revenue.",
+  "eventIds": [
+   "EVT-00534",
+   "EVT-00535",
+   "EVT-00536"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0080",
+  "month": 111,
+  "kind": "economic report",
+  "label": "confirmed",
+  "headline": "Economy Shifts Into Expansion as Quillon and Kestrel Energy Surge",
+  "body": "The economy moved from slowdown into expansion in April, Year 10. Quillon Advisory passed $10.00M in monthly revenue, and Rafa Quillon's net worth climbed to $230.99M from $180.52M at the start of the period. Kestrel Energy passed $100.0K and $1.00M in monthly revenue, while Kestrel Analog paid a $1.00M dividend. Quillon Advisory also put $270.0K into new capacity for Deal Desk Retainer. Mei-Lin Achterberg's net worth sits at $48.0K, barely changed from $48.6K.",
+  "eventIds": [
+   "EVT-00538",
+   "EVT-00542",
+   "EVT-00548",
+   "EVT-00550",
+   "EVT-00552",
+   "EVT-00553"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0081",
+  "month": 111,
+  "kind": "market analysis",
+  "label": "prediction",
+  "headline": "Ines Kaldor's Kestrel Momentum Could Narrow the Gap",
+  "body": "This is a prediction, not a recorded result. Ines Kaldor's net worth stands at $164.02M, behind Rafa Quillon's $230.99M and well behind Dorian Stroud's $620.99M. If Kestrel Energy keeps passing new monthly revenue milestones, as it did this month, and Daybank's demand holds after the customer shift from Stroud Ledger Works, Kaldor could close some distance on second place. Kestrel Analog's $1.00M dividend and its 12-month partnership with Stroud Ledger Works support that case. Stroud's breach-driven loss is the main variable to watch.",
+  "eventIds": [
+   "EVT-00536",
+   "EVT-00538",
+   "EVT-00547",
+   "EVT-00553"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0082",
+  "month": 115,
+  "kind": "breaking news",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Invents Ledger Audit Automation and Prices Auditor Pro at $40",
+  "body": "Stroud Ledger Works created an entirely new market category, Ledger Audit Automation, an offshoot of Technology, in July. In August it announced Auditor Pro, a Ledger Audit Automation product priced at $40. It is the only new market category in this period's event log. The company leads the standings with a $1.24B net worth, up from $620.99M at the start of the period. Its last month revenue was $44.93M, with profit of $6.39M and a valuation of $1.30B. In July it also paid an $8.00M dividend.",
+  "eventIds": [
+   "EVT-00575",
+   "EVT-00584",
+   "EVT-00578"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0083",
+  "month": 115,
+  "kind": "investment summary",
+  "label": "confirmed",
+  "headline": "Quillon Advisory Pours Steady Capital Into Deal Desk Retainer",
+  "body": "Quillon Advisory put money into new capacity for Deal Desk Retainer in each month of this period: $250.0K in May, $300.0K in June, $300.0K in July and $285.0K in August. Its last month revenue was $18.87M, with profit of $3.64M and a valuation of $777.43M. Net worth now stands at $529.18M, up from $230.99M at the start of the period. Quillon also signed a 12-month partnership with Kestrel Analog in May and an 11-month partnership with Stroud Ledger Works in August.",
+  "eventIds": [
+   "EVT-00558",
+   "EVT-00566",
+   "EVT-00576",
+   "EVT-00583",
+   "EVT-00562",
+   "EVT-00588"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0084",
+  "month": 115,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Stroud Leads a Three-Way Race as Two Founders Trail Far Behind",
+  "body": "Dorian Stroud leads the standings at $1.24B, ahead of Ines Kaldor at $599.21M and Rafa Quillon at $529.18M. The top three are the only founders with net worths in the hundreds of millions or more, while Mei-Lin Achterberg sits at $51.1K and Abena Solheim at $0. Stroud paid an $8.00M dividend in July, and Kestrel Analog paid a $2.50M dividend in June. Kestrel Analog's last month profit was $2.39M, while Plainwork Learning posted a last month loss of -$160. Whether anyone reaches the $1 billion milestone is not something this period's facts settle.",
+  "eventIds": [
+   "EVT-00578",
+   "EVT-00567"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0085",
+  "month": 119,
+  "kind": "acquisition",
+  "label": "confirmed",
+  "headline": "Quillon Advisory Sells 30% Stake as Rafa Quillon's Net Worth Falls to $315.45M",
+  "body": "Rafa Quillon's net worth dropped to $315.45M from $589.82M at the start of the period. In October, Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. Quillon Advisory then put $300.0K into new capacity for Deal Desk Retainer, and in December it added $500.0K more to the same product. The company reported last-month revenue of $26.88M and profit of $4.42M, and it is valued at $827.00M. The supplied facts do not explain the decline in Rafa Quillon's net worth.",
+  "eventIds": [
+   "EVT-00595",
+   "EVT-00598",
+   "EVT-00610"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0086",
+  "month": 119,
+  "kind": "company report",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Pours Millions Into Capacity as Dorian Stroud Leads at $1.61B",
+  "body": "Dorian Stroud leads the race with a net worth of $1.61B, up from $1.57B at the start of the period. Stroud Ledger Works reported last-month revenue of $53.27M and profit of $8.77M, and its valuation reached $1.68B. In October, its researchers achieved a technical breakthrough. In November, the company put $970.0K into Ledger Rescue, $8.00M into Forge Ledger and $2.00M into Tallyframe. Dorian Stroud's net worth sits above the $1 billion milestone.",
+  "eventIds": [
+   "EVT-00601",
+   "EVT-00604",
+   "EVT-00605",
+   "EVT-00606"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0087",
+  "month": 119,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Entertainment Demand Jumps 25% as Education Demand Slumps 20%",
+  "body": "Consumer interest moved sharply in October, with Entertainment demand rising about 25% and Education demand falling about 20%. The learning-focused founders at the bottom of the standings show the weakest results: Achterberg Learning booked $181 in last-month revenue and an $8 loss, while Plainwork Learning posted $33 in revenue and a $180 loss. Achterberg Learning also signed an 8-month partnership with Quillon Advisory in November. Linking the demand slump to these results is our inference, since the supplied facts do not state that link directly.",
+  "eventIds": [
+   "EVT-00599",
+   "EVT-00600",
+   "EVT-00607"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0088",
+  "month": 123,
+  "kind": "acquisition",
+  "label": "confirmed",
+  "headline": "Ines Kaldor Takes Control of Plainwork Learning for $500,000",
+  "body": "Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it, leaving Abena with 30%. The deal sits alongside Plainwork's launch of Openbook, an Education product priced at $50. Openbook became a worldwide hit, with about 1,279,048 buyers now aware of it, and the company is back from the brink. Plainwork then passed $100.0K, $1.00M and $10.00M in monthly revenue. Openbook's success also lifted sales interest across Kaldor's other companies, Kestrel Analog and Kestrel Energy included.",
+  "eventIds": [
+   "EVT-00638",
+   "EVT-00639",
+   "EVT-00640",
+   "EVT-00641",
+   "EVT-00650",
+   "EVT-00651",
+   "EVT-00652"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0089",
+  "month": 123,
+  "kind": "founder profile",
+  "label": "confirmed",
+  "headline": "Abena Solheim Climbs to $58.22M After Plainwork Sale",
+  "body": "Abena Solheim's net worth passed $100.0K, then $1.00M and $10.00M, reaching $58.22M, up from $0 at the start of the period. Abena also sold 70% of Plainwork Learning to Ines Kaldor for $500,000, keeping 30% of the company. Abena now ranks fourth in the standings, ahead of Mei-Lin Achterberg, whose net worth is $43.0K. The partnership agreement between Mei-Lin Achterberg and Abena Solheim also ran its full term.",
+  "eventIds": [
+   "EVT-00638",
+   "EVT-00647",
+   "EVT-00653",
+   "EVT-00654",
+   "EVT-00655"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0090",
+  "month": 123,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Stroud's Fire Barely Dents Lead as Kaldor Closes In",
+  "body": "Dorian Stroud still leads the standings at $908.54M, but a fire tore through Stroud Ledger Works's main site, destroying about 40% of its capacity and driving customers away. Stroud Ledger Works responded by putting $600.0K into new capacity for Ledger Rescue. Ines Kaldor also bought 0.7% more of the company for $6,685,299, and the Stroud-Kaldor Kestrel partnership ran its full term. Analysis: Stroud's net worth started the period at $904.08M, so the lead barely moved despite the damage. Kaldor's rise, from $597.66M to $748.31M, suggests the gap is narrowing from below.",
+  "eventIds": [
+   "EVT-00636",
+   "EVT-00642",
+   "EVT-00644",
+   "EVT-00620",
+   "EVT-00648"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0091",
+  "month": 127,
+  "kind": "breaking news",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Invents Inventory Ledger Automation",
+  "body": "Stroud Ledger Works created an entirely new market category, Inventory Ledger Automation, an offshoot of Manufacturing, in July. In August it announced Stock Ledger Suite, a product in that category priced at $200. Dorian Stroud, who runs the company, now holds a net worth of $3.70B, up from $908.54M at the start of the period. The company reported last month revenue of $90.61M and profit of $15.40M, and it put $4.00M into new Forge Ledger capacity in August.",
+  "eventIds": [
+   "EVT-00685",
+   "EVT-00696",
+   "EVT-00693"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0092",
+  "month": 127,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Quillon Advisory Takes 26% of Professional Services Spending",
+  "body": "Quillon Advisory now takes 26% of all spending in Professional Services, a share that puts it at the center of that market. The firm, run by Rafa Quillon, is valued at $1.43B, with last month revenue of $55.01M and profit of $6.69M. Its two 12-month partnerships, with Stroud Ledger Works and Kestrel Analog, and its $900.0K bets on Deal Desk Retainer in May and July, suggest a deliberate push. The record does not yet show how rivals will respond.",
+  "eventIds": [
+   "EVT-00689",
+   "EVT-00664",
+   "EVT-00631",
+   "EVT-00658",
+   "EVT-00676"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0093",
+  "month": 127,
+  "kind": "economic report",
+  "label": "confirmed",
+  "headline": "Stroud Holds $3.70B Lead as Achterberg Trails at $41.7K",
+  "body": "Dorian Stroud still leads the race with a net worth of $3.70B, up from $908.54M at the start of the period. Ines Kaldor is second at $2.10B, after passing $1.00B in June and reaching $1.30B at that point. Rafa Quillon stands at $546.42M and Abena Solheim at $296.31M, after Solheim passed $100.00M, reaching $129.51M. Mei-Lin Achterberg trails at $41.7K, down from $43.0K, as Achterberg Learning posted last month revenue of $118 and profit of -$52.",
+  "eventIds": [
+   "EVT-00675",
+   "EVT-00666"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0094",
+  "month": 131,
+  "kind": "acquisition",
+  "label": "confirmed",
+  "headline": "Ines Kaldor Buys Into Stroud Ledger Works and Plainwork Learning",
+  "body": "Ines Kaldor made two stake purchases in November, Year 11. Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%. Separately, Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,026, lifting the stake to 90.0%. Kaldor also founded Lumen AI with $8.50M, backed by an 80% stake, and the AI assistant has passed $10.00M in monthly revenue. Kaldor's net worth rose to $3.07B from $2.28B at the start of the period, leaving Kaldor first in the standings.",
+  "eventIds": [
+   "EVT-00725",
+   "EVT-00726",
+   "EVT-00727",
+   "EVT-00728",
+   "EVT-00747"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0095",
+  "month": 131,
+  "kind": "company report",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Passes $100.00M in Monthly Revenue",
+  "body": "Stroud Ledger Works passed $100.00M in monthly revenue in November, Year 11. The company, valued at $2.99B, put $9.60M into new capacity for Forge Ledger, $1.00M into Auditor Pro, $1.50M into Tallyframe, and $450.0K into Ledger Rescue. In December, it added $2.00M more to Tallyframe. Its latest monthly figures show revenue of $113.86M and profit of $21.55M. Founder Dorian Stroud, who sold a 10% stake to Ines Kaldor in November, ended the period with a net worth of $2.55B, down from $2.71B at the start.",
+  "eventIds": [
+   "EVT-00743",
+   "EVT-00736",
+   "EVT-00738",
+   "EVT-00739",
+   "EVT-00741",
+   "EVT-00725",
+   "EVT-00753"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0096",
+  "month": 131,
+  "kind": "market analysis",
+  "label": "prediction",
+  "headline": "Kaldor's Lead May Widen as Lumen AI Climbs",
+  "body": "Based on current standings, Ines Kaldor leads with $3.07B, ahead of Dorian Stroud at $2.55B. Lumen AI launched in November, Year 11, and already has about 3,265,132 buyers aware of its AI assistant, with its valuation climbing fast. If Lumen keeps passing revenue milestones, which it has done at $100.0K, $1.00M and $10.00M, Kaldor's gap could grow further. Abena Solheim faces the opposite pressure: net worth fell to $125.68M from $295.84M after selling a 20% stake in Plainwork Learning and launching Quietline Media, which posted a profit of -$32.7K. This is a prediction, not a settled outcome.",
+  "eventIds": [
+   "EVT-00728",
+   "EVT-00745",
+   "EVT-00746",
+   "EVT-00747",
+   "EVT-00726",
+   "EVT-00732"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0097",
+  "month": 135,
+  "kind": "rivalry update",
+  "label": "confirmed",
+  "headline": "Kaldor Rejects Stroud's Offers While Holding 15.7% of Ledger Works",
+  "body": "Dorian Stroud's net worth reached $7.13B, up from $2.55B at the start of the period, and Stroud leads the standings. Ines Kaldor sits second at $4.99B, up from $3.07B. Kaldor rejected Stroud's partnership offers twice and also rejected a noncompete offer. Yet Kaldor bought 10% more of Stroud Ledger Works from Stroud for $12,750,809, taking that stake to 15.7%. Stroud's company sits at the center of this rivalry.",
+  "eventIds": [
+   "EVT-00531",
+   "EVT-00571",
+   "EVT-00807",
+   "EVT-00725"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0098",
+  "month": 135,
+  "kind": "market analysis",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Takes 27% of Audit Automation Spending",
+  "body": "Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation and 35% of Inventory Ledger Automation. It also takes 26% of all spending in Manufacturing. Consumer interest in Ledger Audit Automation surged in March, moving demand about 25%, and researchers at the company achieved a technical breakthrough the same month. Stroud Ledger Works posted last-month revenue of $216.24M and profit of $42.43M, and is valued at $8.42B. Its Forge Ledger line received $9.60M in new capacity in February and $10.40M in March.",
+  "eventIds": [
+   "EVT-00809",
+   "EVT-00812",
+   "EVT-00813",
+   "EVT-00825",
+   "EVT-00810",
+   "EVT-00783",
+   "EVT-00796"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0099",
+  "month": 135,
+  "kind": "founder profile",
+  "label": "confirmed",
+  "headline": "Achterberg Learning Stalls as Partnerships Are Its Only Period News",
+  "body": "Mei-Lin Achterberg's net worth slipped to $41.2K from $41.5K over the period, the lowest balance in the standings. Achterberg Learning booked last-month revenue of $86 and a loss of $73, and is valued at $41.2K. Its two January deals were 12-month partnerships: one with Quillon Advisory and one with Quietline Media. The only period events involving Achterberg Learning were those two partnerships, so little else happened for the company this period.",
+  "eventIds": [
+   "EVT-00770",
+   "EVT-00774"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0100",
+  "month": 139,
+  "kind": "acquisition",
+  "label": "confirmed",
+  "headline": "Kaldor Pays $21,339,727 for 45% of Quietline Media",
+  "body": "Ines Kaldor has bought 45% of Quietline Media from Abena Solheim for $21,339,727, leaving Abena with 55% and still running the company. The deal arrives as Quietline Pass, the company's Entertainment product, becomes a runaway hit, with about 8,072,029 buyers now aware of it. Quietline Media also passed $100.0K, $1.00M and $10.00M in monthly revenue during August. That success has carried over to every company Kaldor runs, which now show more customers and bigger teams.",
+  "eventIds": [
+   "EVT-00868",
+   "EVT-00869",
+   "EVT-00870",
+   "EVT-00879",
+   "EVT-00880",
+   "EVT-00881"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0101",
+  "month": 139,
+  "kind": "rivalry update",
+  "label": "confirmed",
+  "headline": "Kaldor Lifts Stroud Ledger Works Stake to 45.0%",
+  "body": "Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking Kaldor's stake to 45.0%. The purchase follows a 12-month partnership between Plainwork Learning and Stroud Ledger Works, and the agreement between Kaldor and Stroud ran its full term. Stroud Ledger Works also put $3.92M into new capacity for Stock Ledger Suite during August. Dorian Stroud's net worth now stands at $4.66B, down from $6.97B at the start of the period.",
+  "eventIds": [
+   "EVT-00806",
+   "EVT-00840",
+   "EVT-00862",
+   "EVT-00874"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0102",
+  "month": 139,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Kaldor's Lead Over the Field Keeps Widening",
+  "body": "Ines Kaldor now holds the top net worth at $11.36B, up from $5.82B at the start of the period. Two August deals and a surge in Kestrel Energy help explain the gap. Kestrel Energy shot to the top of the Energy market as homes switched to Daybank, with about 1,793,103 buyers now aware of it. Dorian Stroud sits second at $4.66B, down from $6.97B. Rafa Quillon has slipped to $590.15M from $704.35M, while Abena Solheim is third at $738.29M. Mei-Lin Achterberg's $40.8K, down from $40.9K, shows the least movement of the field.",
+  "eventIds": [
+   "EVT-00862",
+   "EVT-00863",
+   "EVT-00868"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0103",
+  "month": 143,
+  "kind": "market analysis",
+  "label": "confirmed",
+  "headline": "Kestrel Energy Takes 27% of Energy and Opens Grid Settlement Ledger",
+  "body": "Kestrel Energy now takes 27% of all spending in Energy. In October it put $12.00M into new capacity for Daybank, then added $60.00M more in November. In December it created an entirely new market category, Grid Settlement Ledger, an offshoot of Energy. Last month the company posted revenue of $202.23M and profit of $32.17M, and it is valued at $6.49B.",
+  "eventIds": [
+   "EVT-00905",
+   "EVT-00910",
+   "EVT-00911",
+   "EVT-00935"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0104",
+  "month": 143,
+  "kind": "founder profile",
+  "label": "confirmed",
+  "headline": "Ines Kaldor Leads the Field at $18.77B",
+  "body": "Ines Kaldor leads the standings with a net worth of $18.77B, up from $11.36B at the start of the period. Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. Stroud Ledger Works and Plainwork Learning also signed an 18-month partnership, and the partnership agreement between Stroud and Kaldor ran its full term. Kaldor's portfolio spans Plainwork Learning, Kestrel Analog, Kestrel Energy and Lumen AI.",
+  "eventIds": [
+   "EVT-00862",
+   "EVT-00896",
+   "EVT-00899"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0105",
+  "month": 143,
+  "kind": "company report",
+  "label": "confirmed",
+  "headline": "Quillon Advisory Cuts Staff Twice as Net Worth Falls",
+  "body": "Quillon Advisory laid off 600 junior operations staff in September and 700 more in December. Rafa Quillon's net worth fell to $268.33M from $590.15M at the start of the period. The company posted last month revenue of $76.78M and a loss of -$1.55M, and it is valued at $703.25M. In November it created Deal Clearing Services, an offshoot of Professional Services, and Achterberg Learning has since announced a $300 product in that category. Quillon also rejected a partnership offer from Dorian Stroud.",
+  "eventIds": [
+   "EVT-00887",
+   "EVT-00925",
+   "EVT-00916",
+   "EVT-00927",
+   "EVT-00939"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0106",
+  "month": 147,
+  "kind": "market analysis",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Now Dominates Technology and Professional Services",
+  "body": "Stroud Ledger Works now takes 26% of all spending in Technology, and by April it held 28% of Professional Services. In February the company created a new category, Ledger Intelligence, an offshoot of Technology, and in April it announced a Ledger Intelligence product priced at $40. Capacity spending has been heavy: $8.00M went into Tallyframe in February, $7.00M more in March, and $15.00M into Forge Ledger in April. Last month the company booked revenue of $426.75M and profit of $52.03M, valued at $10.27B. Its founder, Dorian Stroud, lifted net worth to $5.74B from $4.39B at the start of the period.",
+  "eventIds": [
+   "EVT-00978",
+   "EVT-00996",
+   "EVT-00974",
+   "EVT-01002",
+   "EVT-00967",
+   "EVT-00984",
+   "EVT-00997"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0107",
+  "month": 147,
+  "kind": "economic report",
+  "label": "confirmed",
+  "headline": "Ines Kaldor Still Leads, but Net Worth Has Slipped",
+  "body": "Ines Kaldor remains the richest founder at $15.81B, although that is below the $18.77B recorded at the start of the period. Kaldor's Kestrel Energy reported last-month revenue of $224.43M and profit of $36.49M, valued at $5.30B. In January the company created the Grid Settlement Ledger category and announced Settlement Ledger, priced at $150. In March it put $5.00M into new capacity for that product. Kaldor's Lumen AI posted revenue of $94.43M and profit of $20.95M, valued at $3.02B. The record does not explain the decline in net worth, so this report states the drop without a cause.",
+  "eventIds": [
+   "EVT-00935",
+   "EVT-00961",
+   "EVT-00985",
+   "EVT-00948"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0108",
+  "month": 147,
+  "kind": "founder profile",
+  "label": "confirmed",
+  "headline": "Rafa Quillon Turns Down Stroud and Signs With Quietline",
+  "body": "Rafa Quillon's net worth stands at $213.74M, down from $268.33M at the start of the period. Quillon Advisory posted last-month revenue of $77.80M but a loss of $170.6K, and is valued at $559.85M. Quillon rejected a partnership offer from Dorian Stroud, whose Stroud Ledger Works is valued at $10.27B. In March, Quillon Advisory and Quietline Media signed a 12-month partnership. Quillon's earlier partnership with Abena Solheim ran its full term, as did Quillon's partnership with Mei-Lin Achterberg.",
+  "eventIds": [
+   "EVT-00939",
+   "EVT-00976",
+   "EVT-00990",
+   "EVT-00517",
+   "EVT-00962"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0109",
+  "month": 151,
+  "kind": "investment summary",
+  "label": "confirmed",
+  "headline": "Kaldor Buys Out Quietline and Doubles Down on Lumen AI",
+  "body": "Ines Kaldor (The Visionary) ended the period with a net worth of $26.17B, up from $15.71B at its start. One move was buying the rest of Quietline Media from Abena Solheim for $164,959,194, giving Kaldor full ownership. Kaldor also put $131,967,356 more into Lumen AI, taking the stake to 81.0%. Kaldor sold 30% of Stroud Ledger Works back to Dorian Stroud for $144,167,838. A wave of new customers lifted Lumen AI, Quietline Media, Stroud Ledger Works and Quillon Advisory at once.",
+  "eventIds": [
+   "EVT-01016",
+   "EVT-01017",
+   "EVT-01018",
+   "EVT-01019"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0110",
+  "month": 151,
+  "kind": "market analysis",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Takes 33% of Ledger Intelligence and Opens Three New Markets",
+  "body": "Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. In July the company created three entirely new market categories: Ledger Oracle, an offshoot of Technology; Autonomous Grid Ledgers, an offshoot of Energy; and Deal Ledger Engines, an offshoot of Professional Services. Stroud Ledger Works, valued at $10.21B, paid a $305.29M dividend in June. Its last-month revenue reached $584.94M and profit was $24.54M. Dorian Stroud's net worth rose to $7.09B from $6.71B at the start of the period.",
+  "eventIds": [
+   "EVT-01012",
+   "EVT-01014",
+   "EVT-01032",
+   "EVT-01035",
+   "EVT-01037"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0111",
+  "month": 151,
+  "kind": "rivalry update",
+  "label": "confirmed",
+  "headline": "Rafa Quillon Passes $1B and Rejects Kaldor",
+  "body": "Rafa Quillon's net worth passed $1.00B in July, reaching $1.21B, and now stands at $1.85B, up from $190.63M at the start of the period. Quillon rejected Ines Kaldor's partnership offer. In June, Rafa Quillon bought back all of Kaldor's shares in Quillon Advisory for $27,258,018. In July, Quillon Advisory signed a 12-month partnership with Lumen AI and achieved a technical breakthrough. Quillon Advisory, valued at $2.71B, paid a $91.70M dividend in June.",
+  "eventIds": [
+   "EVT-01013",
+   "EVT-01015",
+   "EVT-01030",
+   "EVT-01046",
+   "EVT-01048",
+   "EVT-01050"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0112",
+  "month": 159,
+  "kind": "acquisition",
+  "label": "confirmed",
+  "headline": "Dorian Stroud Buys Back Ines Kaldor's Stake in Stroud Ledger Works",
+  "body": "Dorian Stroud has regained full ownership of Stroud Ledger Works, buying back all of Ines Kaldor's shares for $215,051,244 in February, Year 14. The same month, Kaldor bought out every other owner of Plainwork Learning, Kestrel Analog and Lumen AI, paying $82,303,081, $16,608,983 and $660,252,497 respectively, and now owns 100% of each. Kaldor still leads the standings at $19.71B, up from $18.54B at the start of the period. Stroud climbed to $6.01B from $3.60B, and Stroud Ledger Works paid a $245.32M dividend.",
+  "eventIds": [
+   "EVT-01123",
+   "EVT-01124",
+   "EVT-01130",
+   "EVT-01131",
+   "EVT-01132"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0113",
+  "month": 159,
+  "kind": "market analysis",
+  "label": "analysis",
+  "headline": "Quillon Advisory and Lumen AI Tighten Their Grip on Three Markets",
+  "body": "Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks and 25% of Deal Ledger Engines, the category Stroud Ledger Works created. Lumen AI now takes 31% of Ledger Intelligence, a market where consumer demand slumped about -20% in February. Quillon also announced Quillon Deal Engine at $360 and paid a $30.00M dividend. A majority share in one market and a quarter share in another suggests Quillon's position is strengthening, while Lumen AI's 31% share arrives as demand there cools.",
+  "eventIds": [
+   "EVT-01037",
+   "EVT-01122",
+   "EVT-01136",
+   "EVT-01137",
+   "EVT-01141",
+   "EVT-01145",
+   "EVT-01159"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0114",
+  "month": 159,
+  "kind": "founder profile",
+  "label": "confirmed",
+  "headline": "Abena Solheim's Counterline Retail Passes $10M Monthly Revenue",
+  "body": "Counterline Retail became the shop everyone talks about in February, Year 14, with about 3,500,997 buyers now knowing Counterline Basket and orders pouring in. The company passed $1.00M in monthly revenue, then $10.00M. Founder Abena Solheim's net worth rose to $5.33B from $381.01M at the start of the period, placing Abena third in the standings. In March, Quillon Advisory and Counterline Retail signed a 12-month partnership. Counterline's last-month profit was $30.51M on $89.55M revenue, and the company is valued at $5.06B.",
+  "eventIds": [
+   "EVT-01133",
+   "EVT-01143",
+   "EVT-01144",
+   "EVT-01155"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0115",
+  "month": 163,
+  "kind": "breaking news",
+  "label": "confirmed",
+  "headline": "Abena Solheim Loses $2.96B in One Month",
+  "body": "Abena Solheim had a rough July. The Idealist lost $2.96B of net worth in a single month, falling to $2.49B. Earlier, Solheim had passed $1.00B, reaching $1.24B. Solheim now stands at $2.56B in the latest standings, third in the race behind Ines Kaldor and Dorian Stroud. Solheim runs Counterline Retail, which last month posted revenue of $80.92M and profit of $27.58M, valued at $2.30B. The supplied facts do not say what caused the July drop.",
+  "eventIds": [
+   "EVT-01197",
+   "EVT-00900"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0116",
+  "month": 163,
+  "kind": "company report",
+  "label": "confirmed",
+  "headline": "Stroud Ledger Works Opens Two New Market Categories",
+  "body": "Stroud Ledger Works is opening new ground. In July it created Sovereign Ledger Cloud, an offshoot of Technology, and in August it created Ledger Forecast Mesh, also an offshoot of Technology. Capacity spending included $6.00M into Auditor Pro in June, $500.0K into Ledger Rescue that month, and $2.00M more into Auditor Pro in July. Last month the company posted revenue of $625.20M and profit of $42.10M, valued at $7.15B. Owner Dorian Stroud's net worth is $7.18B, up from $6.01B at the start of the period.",
+  "eventIds": [
+   "EVT-01189",
+   "EVT-01201",
+   "EVT-01180",
+   "EVT-01182",
+   "EVT-01187"
+  ],
+  "author": "ai"
+ },
+ {
+  "id": "ART-0117",
+  "month": 163,
+  "kind": "rivalry update",
+  "label": "analysis",
+  "headline": "Kaldor Still Leads the Race at $22.11B",
+  "body": "Ines Kaldor still leads the race at $22.11B, up from $19.71B at the start of the period. Dorian Stroud is second at $7.18B, and Abena Solheim trails at $2.56B. Kaldor's lead is built on five companies, including Kestrel Energy, which put $30.00M into Daybank in August and created Demand Response Futures in July. Analysis: the gap between first and second is wide, and Kaldor's spread across several businesses suggests the lead is not reliant on one company, though the supplied facts do not show how the race will develop.",
+  "eventIds": [
+   "EVT-01204",
+   "EVT-01193"
+  ],
+  "author": "ai"
  }
 ]

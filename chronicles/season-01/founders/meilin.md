@@ -12,6 +12,16 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Net worth now | **$114.2K** |
 | Peak | $174.8K |
 
+## The journey
+
+Mei-Lin Achterberg began with a $10.0K stake and founded Achterberg Learning in Education with $7,000, planning to sell Study Circles at $50 (EVT-00006). Over the years the company signed a steady run of partnerships with Plainwork Learning, Kestrel Analog and Quillon Advisory, mostly on 12-month terms (EVT-00011, EVT-00084, EVT-00154). Not every deal held. Achterberg broke a contract with Abena Solheim in Year 2 and again in Year 4 (EVT-00087, EVT-00188), and Rafa Quillon broke one in December Year 9 (EVT-00493).
+
+Net worth first passed $100.0K in August Year 2, reaching $105.5K (EVT-00093). Growth then faded. The yearly figure sank to $38.8K by the end of Year 12, with a low of $3,893 along the way. Achterberg's own account in January Year 11 was blunt: "Growth stalled because my margin could not repay customer acquisition."
+
+The rebound came late and was built on a new product. Achterberg announced Deal Clearing Desk, a Deal Clearing Services product priced at $300, in December Year 12 (EVT-00927), and signed with Quietline Media in May Year 13 (EVT-01004). Net worth ended Year 13 at $115.5K. The timing fits the recovery, though the record does not prove the product caused it.
+
+Achterberg then kept spending tight. A three-month partnership with Quillon Advisory began in June Year 14 (EVT-01185), and the company closed at $114.2K, fifth of five and far behind Ines Kaldor's $20.41B. Achterberg's closing reflection was "patience is a strategy, not a delay."
+
 ## Where they stand
 
 - **Strategy, in their words:** Survive first. Fund reach only when lifetime margin per buyer clears its cost several times over. Settle partnerships on shared written records.

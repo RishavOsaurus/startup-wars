@@ -12,6 +12,14 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Net worth now | **$1.69B** |
 | Peak | $1.85B |
 
+## The journey
+
+The confirmed facts show Rafa Quillon, the founder behind Quillon Advisory, starting with $10.0K and finishing fourth at $1.69B, after a peak of $1.85B and a low of $5,476. Quillon Advisory passed $1.00M in monthly revenue in October, Year 7 (EVT-00350) and $10.00M in April, Year 10 (EVT-00550). Investments in Deal Desk Retainer capacity ran from $270.0K (EVT-00542) to $2.00M in January, Year 12 (EVT-00768). Rafa's net worth passed $100.00M in June, Year 9 (EVT-00457) and $1.00B in July, Year 13 (EVT-01048).
+
+The path was not smooth. Dorian Stroud paid a $1,000 penalty for breaking a partnership in December, Year 7 (EVT-00358), while Rafa broke contracts with Abena Solheim (EVT-00477) and Mei-Lin Achterberg (EVT-00493). Quillon Advisory laid off 600 junior operations staff in September, Year 12 (EVT-00887), then 700 more in December (EVT-00925). Ines Kaldor had bought 30% of the company for $628,226 (EVT-00595), and Rafa bought back all of those shares for $27,258,018 in June, Year 13 (EVT-01015).
+
+Analysis: the record suggests staffing that outran demand, followed by layoffs, with Retainer Clearing Networks reaching a 51% share (EVT-01122). Rafa's January, Year 14 statement put it plainly: "Idle payroll is not capacity, and every hire has to earn its keep." No prediction is offered.
+
 ## Where they stand
 
 - **Strategy, in their words:** Reconcile payroll to headcount and list pay first. Then measure Deal Desk units per ops worker over two months before any hire, expansion or launch.

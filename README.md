@@ -3,9 +3,9 @@
 Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. The richest when the three-hour race ends wins.
 
 <!-- LIVE-STATUS:START (generated, do not edit) -->
-## Live status
+## Final results
 
-Season 1, **reporting**.
+**Ines Kaldor won the timed race with $20.41B.** Dorian Stroud was first to $1 billion, in September, Year 9. Read the [final report](chronicles/season-01/final/FINAL_REPORT.md).
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
@@ -18,14 +18,14 @@ Season 1, **reporting**.
 | | |
 |---|---|
 | Simulated date | December, Year 14 (168 months completed) |
-| Real time elapsed | 2h 45m 53s |
-| Real time remaining | 0h 14m 06s |
+| Real time elapsed | 2h 46m 20s |
+| Ended because | emergency stop used by the spectator; Dorian Stroud had been first to $1 billion in September, Year 9, and the race was played on to the time limit |
 | Active companies | 9 of 9 founded |
 | Total economic output | $42.36B |
 | Latest major event | Plainwork Learning passed $100.00M in monthly revenue. `EVT-01253` |
-| Last update | 2026-12-26T18:25:46.248Z |
+| Last update | 2026-12-26T18:26:13.650Z |
 
-**Storylines:** none yet ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Stroud Ledger Works invents Ledger Forecast Mesh](chronicles/season-01/storylines/story-75-industry-m3200.md) · [Lumen AI invents Agent Settlement Clearing](chronicles/season-01/storylines/story-76-industry-m3216.md) · [Kestrel Energy invents Microgrid Futures Ledger](chronicles/season-01/storylines/story-77-industry-m3217.md) · [Quietline Media invents Attention Futures Exchange](chronicles/season-01/storylines/story-78-industry-m3241.md) · [Stroud Ledger Works takes over Sovereign Ledger Cloud](chronicles/season-01/storylines/story-79-monopoly-m3174-c5.md) · [Lumen AI invents Consensus Reasoning Ledgers](chronicles/season-01/storylines/story-80-industry-m3258.md) ([all](chronicles/season-01/storylines/README.md))
 
 **Reports:** [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) · [update-022](chronicles/season-01/updates/update-022.md) · [update-023](chronicles/season-01/updates/update-023.md) · [update-024](chronicles/season-01/updates/update-024.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->

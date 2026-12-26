@@ -396,8 +396,8 @@
   "id": "story-4",
   "key": "ties:ines:meilin",
   "kind": "alliance",
-  "title": "Kestrel and Achterberg Move to Twelve-Month Partnership",
-  "summary": "Kestrel Analog and Achterberg Learning moved from a 6-month partnership to a 12-month one, after the Kaldor and Achterberg agreement ran its full term.",
+  "title": "Kestrel and Achterberg Sign Twelve-Month Partnership",
+  "summary": "Kestrel Analog and Achterberg Learning signed a 12-month partnership, and the Kaldor and Achterberg agreement ran its full term.",
   "founders": [
    "meilin",
    "ines"
@@ -407,7 +407,7 @@
    "c7"
   ],
   "startMonth": 4,
-  "lastMonth": 100,
+  "lastMonth": 126,
   "status": "unresolved",
   "beats": [
    {
@@ -523,6 +523,24 @@
     "eventId": "EVT-00450",
     "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
     "turning": false
+   },
+   {
+    "month": 111,
+    "eventId": "EVT-00549",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 114,
+    "eventId": "EVT-00580",
+    "text": "Kestrel Analog and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 126,
+    "eventId": "EVT-00686",
+    "text": "The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -531,18 +549,20 @@
   "id": "story-5",
   "key": "ties:ines:rafa",
   "kind": "alliance",
-  "title": "Kestrel and Quillon Ink 24-Month Partnership",
-  "summary": "The earlier Kaldor and Quillon partnership ran its full term, and in November Kestrel Analog and Quillon Advisory became partners for 24 months.",
+  "title": "Kaldor-Quillon Partnership Runs Full Term After Buyback",
+  "summary": "Quillon Advisory bought back all of Ines Kaldor's shares for $27,258,018, Lumen AI signed a 12-month partnership with Quillon, and the Kaldor-Quillon partnership ran its full term.",
   "founders": [
    "ines",
    "rafa"
   ],
   "companies": [
    "c7",
-   "c3"
+   "c3",
+   "c1",
+   "c2537"
   ],
   "startMonth": 5,
-  "lastMonth": 94,
+  "lastMonth": 164,
   "status": "unresolved",
   "beats": [
    {
@@ -586,6 +606,78 @@
     "eventId": "EVT-00411",
     "text": "Kestrel Analog and Quillon Advisory became partners for 24 months.",
     "turning": false
+   },
+   {
+    "month": 112,
+    "eventId": "EVT-00562",
+    "text": "Quillon Advisory and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 117,
+    "eventId": "EVT-00595",
+    "text": "Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226.",
+    "turning": false
+   },
+   {
+    "month": 118,
+    "eventId": "EVT-00608",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 122,
+    "eventId": "EVT-00631",
+    "text": "Quillon Advisory and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 124,
+    "eventId": "EVT-00665",
+    "text": "The partnership agreement between Rafa Quillon and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 134,
+    "eventId": "EVT-00803",
+    "text": "Plainwork Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 134,
+    "eventId": "EVT-00811",
+    "text": "The partnership agreement between Rafa Quillon and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00994",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 149,
+    "eventId": "EVT-01015",
+    "text": "Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018.",
+    "turning": false
+   },
+   {
+    "month": 150,
+    "eventId": "EVT-01030",
+    "text": "Lumen AI and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 162,
+    "eventId": "EVT-01196",
+    "text": "The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 164,
+    "eventId": "EVT-01218",
+    "text": "Quillon Advisory and Lumen AI signed a 6-month partnership.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -595,7 +687,7 @@
   "key": "ties:meilin:rafa",
   "kind": "alliance",
   "title": "Quillon and Achterberg Trade Back-to-Back Twelve-Month Pacts",
-  "summary": "Quillon Advisory and Achterberg Learning have signed back-to-back 12-month partnerships, and an earlier Quillon–Achterberg term ran its full course.",
+  "summary": "Quillon Advisory and Achterberg Learning signed a 12-month partnership earlier and again in November, before Rafa Quillon broke a partnership contract with Mei-Lin Achterberg in December.",
   "founders": [
    "rafa",
    "meilin"
@@ -605,8 +697,8 @@
    "c10"
   ],
   "startMonth": 6,
-  "lastMonth": 96,
-  "status": "unresolved",
+  "lastMonth": 107,
+  "status": "resolved",
   "beats": [
    {
     "month": 6,
@@ -697,9 +789,21 @@
     "eventId": "EVT-00427",
     "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
     "turning": false
+   },
+   {
+    "month": 106,
+    "eventId": "EVT-00489",
+    "text": "Quillon Advisory and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 107,
+    "eventId": "EVT-00493",
+    "text": "Rafa Quillon broke a partnership contract with Mei-Lin Achterberg.",
+    "turning": true
    }
   ],
-  "ending": "Still open when the experiment ended."
+  "ending": "The relationship ruptured. Rafa Quillon broke a partnership contract with Mei-Lin Achterberg."
  },
  {
   "id": "story-7",
@@ -1220,7 +1324,7 @@
   ],
   "companies": [],
   "startMonth": 46,
-  "lastMonth": 101,
+  "lastMonth": 150,
   "status": "unresolved",
   "beats": [
    {
@@ -1246,6 +1350,12 @@
     "eventId": "EVT-00457",
     "text": "Rafa Quillon's net worth passed $100.00M, reaching $107.11M.",
     "turning": true
+   },
+   {
+    "month": 150,
+    "eventId": "EVT-01048",
+    "text": "Rafa Quillon's net worth passed $1.00B, reaching $1.21B.",
+    "turning": true
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1254,18 +1364,19 @@
   "id": "story-18",
   "key": "ties:abena:meilin",
   "kind": "alliance",
-  "title": "Achterberg and Solheim's Partnership Reaches Full Term",
-  "summary": "Achterberg Learning and Plainwork Learning signed a 12-month partnership in March, after an earlier Achterberg–Solheim agreement ran its full term.",
+  "title": "Solheim-Achterberg Pact Ends as Quietline Partners Achterberg",
+  "summary": "The Solheim-Achterberg partnership ran its full term, and Quietline Media also signed a 12-month partnership with Achterberg Learning.",
   "founders": [
    "meilin",
    "abena"
   ],
   "companies": [
    "c10",
-   "c1"
+   "c1",
+   "c2540"
   ],
   "startMonth": 53,
-  "lastMonth": 98,
+  "lastMonth": 160,
   "status": "unresolved",
   "beats": [
    {
@@ -1303,6 +1414,60 @@
     "eventId": "EVT-00438",
     "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
     "turning": false
+   },
+   {
+    "month": 110,
+    "eventId": "EVT-00532",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 111,
+    "eventId": "EVT-00546",
+    "text": "Achterberg Learning and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 121,
+    "eventId": "EVT-00626",
+    "text": "Plainwork Learning and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 123,
+    "eventId": "EVT-00647",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 132,
+    "eventId": "EVT-00774",
+    "text": "Quietline Media and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 133,
+    "eventId": "EVT-00789",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 144,
+    "eventId": "EVT-00963",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 148,
+    "eventId": "EVT-01004",
+    "text": "Quietline Media and Achterberg Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 160,
+    "eventId": "EVT-01177",
+    "text": "The partnership agreement between Abena Solheim and Mei-Lin Achterberg ran its full term.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1311,8 +1476,8 @@
   "id": "story-19",
   "key": "courtship:ines:meilin",
   "kind": "courtship",
-  "title": "Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection",
-  "summary": "Mei-Lin Achterberg rejected a partnership offer from Ines Kaldor, the latest rebuff in their ongoing courtship.",
+  "title": "Kaldor and Achterberg Trade Partnership Rejections",
+  "summary": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offers twice, and Ines Kaldor later rejected Mei-Lin Achterberg's partnership offer.",
   "founders": [
    "meilin",
    "ines"
@@ -1322,7 +1487,7 @@
    "c7"
   ],
   "startMonth": 55,
-  "lastMonth": 91,
+  "lastMonth": 113,
   "status": "unresolved",
   "beats": [
    {
@@ -1342,6 +1507,12 @@
     "eventId": "EVT-00397",
     "text": "Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.",
     "turning": false
+   },
+   {
+    "month": 113,
+    "eventId": "EVT-00570",
+    "text": "Ines Kaldor rejected Mei-Lin Achterberg's partnership offer.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1350,8 +1521,8 @@
   "id": "story-20",
   "key": "courtship:meilin:rafa",
   "kind": "courtship",
-  "title": "Achterberg Rejects Quillon's Partnership Offer",
-  "summary": "Mei-Lin Achterberg rejected a partnership offer from Rafa Quillon, though the two have signed partnerships before in the record.",
+  "title": "Achterberg Repeatedly Turns Down Quillon's Partnership Offers",
+  "summary": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer in three separate recorded events.",
   "founders": [
    "meilin",
    "rafa"
@@ -1361,12 +1532,24 @@
    "c3"
   ],
   "startMonth": 68,
-  "lastMonth": 68,
+  "lastMonth": 146,
   "status": "unresolved",
   "beats": [
    {
     "month": 68,
     "eventId": "EVT-00283",
+    "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 122,
+    "eventId": "EVT-00632",
+    "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00989",
     "text": "Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.",
     "turning": false
    }
@@ -1494,14 +1677,14 @@
   "id": "story-24",
   "key": "rise:ines",
   "kind": "ascent",
-  "title": "Kaldor Passes $100.00M in Net Worth",
-  "summary": "Ines Kaldor's net worth passed $1.00M, $10.00M and then $100.00M, reaching $115.23M in July and ranking second at $137.98M.",
+  "title": "Kaldor Clears $1.00B in Net Worth Milestone",
+  "summary": "Ines Kaldor's net worth passed $100.00M reaching $115.23M before passing $1.00B to reach $1.30B.",
   "founders": [
    "ines"
   ],
   "companies": [],
   "startMonth": 82,
-  "lastMonth": 102,
+  "lastMonth": 125,
   "status": "unresolved",
   "beats": [
    {
@@ -1527,6 +1710,12 @@
     "eventId": "EVT-00462",
     "text": "Ines Kaldor's net worth passed $100.00M, reaching $115.23M.",
     "turning": true
+   },
+   {
+    "month": 125,
+    "eventId": "EVT-00675",
+    "text": "Ines Kaldor's net worth passed $1.00B, reaching $1.30B.",
+    "turning": true
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1535,8 +1724,8 @@
   "id": "story-25",
   "key": "ties:dorian:rafa",
   "kind": "alliance",
-  "title": "Stroud and Quillon Split, Then Re-sign Twelve-Month Deal",
-  "summary": "Their partnership ran its full term, a November client dispute ended it, and in December Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+  "title": "Stroud and Quillon Partnership Runs Full Term",
+  "summary": "Stroud Ledger Works and Quillon Advisory signed 11-month and 12-month partnerships, and the agreement between Dorian Stroud and Rafa Quillon has now run its full term.",
   "founders": [
    "dorian",
    "rafa"
@@ -1546,7 +1735,7 @@
    "c3"
   ],
   "startMonth": 84,
-  "lastMonth": 95,
+  "lastMonth": 136,
   "status": "unresolved",
   "beats": [
    {
@@ -1566,6 +1755,36 @@
     "eventId": "EVT-00419",
     "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
     "turning": false
+   },
+   {
+    "month": 107,
+    "eventId": "EVT-00501",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 115,
+    "eventId": "EVT-00588",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 11-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 124,
+    "eventId": "EVT-00664",
+    "text": "Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 126,
+    "eventId": "EVT-00687",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 136,
+    "eventId": "EVT-00841",
+    "text": "The partnership agreement between Dorian Stroud and Rafa Quillon ran its full term.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1574,8 +1793,8 @@
   "id": "story-26",
   "key": "courtship:dorian:rafa",
   "kind": "courtship",
-  "title": "Stroud's Partnership Pursuit of Quillon Hits Rejection",
-  "summary": "Rafa Quillon has rejected Dorian Stroud's partnership offer on two recorded occasions.",
+  "title": "Stroud's Pursuit of Quillon Meets Repeated Rejection",
+  "summary": "Dorian Stroud's partnership overtures to Rafa Quillon were turned down, and Stroud also rejected a Quillon noncompete offer.",
   "founders": [
    "rafa",
    "dorian"
@@ -1585,7 +1804,7 @@
    "c5"
   ],
   "startMonth": 89,
-  "lastMonth": 104,
+  "lastMonth": 152,
   "status": "unresolved",
   "beats": [
    {
@@ -1605,6 +1824,66 @@
     "eventId": "EVT-00478",
     "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
     "turning": false
+   },
+   {
+    "month": 107,
+    "eventId": "EVT-00499",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 108,
+    "eventId": "EVT-00515",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 116,
+    "eventId": "EVT-00594",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 136,
+    "eventId": "EVT-00830",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 140,
+    "eventId": "EVT-00895",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 140,
+    "eventId": "EVT-00897",
+    "text": "Dorian Stroud rejected Rafa Quillon's noncompete offer.",
+    "turning": false
+   },
+   {
+    "month": 143,
+    "eventId": "EVT-00939",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 145,
+    "eventId": "EVT-00976",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 151,
+    "eventId": "EVT-01053",
+    "text": "Rafa Quillon rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 152,
+    "eventId": "EVT-01074",
+    "text": "Rafa Quillon rejected Dorian Stroud's noncompete offer.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1622,7 +1901,7 @@
    "c7"
   ],
   "startMonth": 95,
-  "lastMonth": 95,
+  "lastMonth": 110,
   "status": "unresolved",
   "beats": [
    {
@@ -1630,6 +1909,12 @@
     "eventId": "EVT-00415",
     "text": "Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology.",
     "turning": true
+   },
+   {
+    "month": 110,
+    "eventId": "EVT-00530",
+    "text": "Kestrel Analog announced Ambient Timekeeping, a Ambient Timekeeping Networks product priced at $40.",
+    "turning": false
    }
   ],
   "ending": "Still open when the experiment ended."
@@ -1683,6 +1968,1701 @@
     "month": 104,
     "eventId": "EVT-00477",
     "text": "Rafa Quillon broke a partnership contract with Abena Solheim.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-30",
+  "key": "feud:meilin:rafa",
+  "kind": "betrayal",
+  "title": "Rafa Quillon breaks faith with Mei-Lin Achterberg",
+  "summary": "Rafa Quillon broke a partnership contract with Mei-Lin Achterberg in December, after the two had signed a 12-month partnership in November.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "startMonth": 107,
+  "lastMonth": 107,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 107,
+    "eventId": "EVT-00493",
+    "text": "Rafa Quillon broke a partnership contract with Mei-Lin Achterberg.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-31",
+  "key": "ties:dorian:ines",
+  "kind": "alliance",
+  "title": "Stroud-Kaldor Partnership Completes Full Term",
+  "summary": "The Stroud and Kaldor partnership ran its full term, and Stroud Ledger Works signed a 12-month partnership with Plainwork Learning.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5",
+   "c1",
+   "c2140",
+   "c2537"
+  ],
+  "startMonth": 107,
+  "lastMonth": 167,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 107,
+    "eventId": "EVT-00495",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 108,
+    "eventId": "EVT-00514",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 110,
+    "eventId": "EVT-00533",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 111,
+    "eventId": "EVT-00547",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 115,
+    "eventId": "EVT-00587",
+    "text": "Stroud Ledger Works and Kestrel Analog signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 119,
+    "eventId": "EVT-00611",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 120,
+    "eventId": "EVT-00620",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 123,
+    "eventId": "EVT-00642",
+    "text": "Ines Kaldor bought 0.7% more of Stroud Ledger Works from Dorian Stroud for $6,685,299.",
+    "turning": false
+   },
+   {
+    "month": 123,
+    "eventId": "EVT-00648",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 124,
+    "eventId": "EVT-00661",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 127,
+    "eventId": "EVT-00700",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 128,
+    "eventId": "EVT-00708",
+    "text": "Stroud Ledger Works and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 130,
+    "eventId": "EVT-00725",
+    "text": "Ines Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%.",
+    "turning": false
+   },
+   {
+    "month": 133,
+    "eventId": "EVT-00787",
+    "text": "Plainwork Learning and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 134,
+    "eventId": "EVT-00806",
+    "text": "Plainwork Learning and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 136,
+    "eventId": "EVT-00840",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 139,
+    "eventId": "EVT-00862",
+    "text": "Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%.",
+    "turning": false
+   },
+   {
+    "month": 140,
+    "eventId": "EVT-00896",
+    "text": "Stroud Ledger Works and Plainwork Learning signed a 18-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 140,
+    "eventId": "EVT-00899",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 144,
+    "eventId": "EVT-00948",
+    "text": "Kestrel Energy and Stroud Ledger Works signed a 18-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 145,
+    "eventId": "EVT-00977",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00988",
+    "text": "Stroud Ledger Works and Lumen AI signed a 18-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00991",
+    "text": "Lumen AI and Stroud Ledger Works signed a 18-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00995",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 149,
+    "eventId": "EVT-01016",
+    "text": "Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838.",
+    "turning": false
+   },
+   {
+    "month": 155,
+    "eventId": "EVT-01097",
+    "text": "Kestrel Analog and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 156,
+    "eventId": "EVT-01113",
+    "text": "Plainwork Learning and Stroud Ledger Works signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 157,
+    "eventId": "EVT-01124",
+    "text": "Dorian Stroud bought back all of Ines Kaldor's shares in Stroud Ledger Works for $215,051,244 and owns all of it again.",
+    "turning": false
+   },
+   {
+    "month": 158,
+    "eventId": "EVT-01146",
+    "text": "Stroud Ledger Works and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 158,
+    "eventId": "EVT-01157",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 159,
+    "eventId": "EVT-01161",
+    "text": "Stroud Ledger Works and Plainwork Learning signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 162,
+    "eventId": "EVT-01195",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 164,
+    "eventId": "EVT-01219",
+    "text": "The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 164,
+    "eventId": "EVT-01220",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 167,
+    "eventId": "EVT-01252",
+    "text": "The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-32",
+  "key": "ties:meilin:rafa",
+  "kind": "alliance",
+  "title": "Achterberg and Quillon Chain Back-to-Back Partnerships",
+  "summary": "Achterberg Learning and Quillon Advisory completed a 12-month partnership, then signed a 3-month partnership in June, Year 14.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "startMonth": 108,
+  "lastMonth": 164,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 108,
+    "eventId": "EVT-00516",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 118,
+    "eventId": "EVT-00607",
+    "text": "Achterberg Learning and Quillon Advisory signed a 8-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 126,
+    "eventId": "EVT-00688",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 132,
+    "eventId": "EVT-00770",
+    "text": "Achterberg Learning and Quillon Advisory signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 144,
+    "eventId": "EVT-00962",
+    "text": "The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 161,
+    "eventId": "EVT-01185",
+    "text": "Quillon Advisory and Achterberg Learning signed a 3-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 164,
+    "eventId": "EVT-01221",
+    "text": "The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-33",
+  "key": "ties:abena:rafa",
+  "kind": "alliance",
+  "title": "Quillon Advisory Builds Partnerships With Solheim and Quietline",
+  "summary": "Quillon Advisory signed 12-month partnerships with Counterline Retail and Quietline Media, and its agreement with Rafa Quillon and Abena Solheim ran its full term.",
+  "founders": [
+   "rafa",
+   "abena"
+  ],
+  "companies": [
+   "c3",
+   "c1",
+   "c2540",
+   "c2927"
+  ],
+  "startMonth": 108,
+  "lastMonth": 158,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 108,
+    "eventId": "EVT-00517",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   },
+   {
+    "month": 146,
+    "eventId": "EVT-00990",
+    "text": "Quillon Advisory and Quietline Media signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 158,
+    "eventId": "EVT-01155",
+    "text": "Quillon Advisory and Counterline Retail signed a 12-month partnership.",
+    "turning": false
+   },
+   {
+    "month": 158,
+    "eventId": "EVT-01158",
+    "text": "The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-34",
+  "key": "courtship:dorian:ines",
+  "kind": "courtship",
+  "title": "Kaldor Keeps Refusing Stroud's Offers",
+  "summary": "Ines Kaldor has rejected two Dorian Stroud partnership offers and one noncompete offer.",
+  "founders": [
+   "ines",
+   "dorian"
+  ],
+  "companies": [
+   "c7",
+   "c5"
+  ],
+  "startMonth": 110,
+  "lastMonth": 134,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 110,
+    "eventId": "EVT-00531",
+    "text": "Ines Kaldor rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 113,
+    "eventId": "EVT-00571",
+    "text": "Ines Kaldor rejected Dorian Stroud's partnership offer.",
+    "turning": false
+   },
+   {
+    "month": 134,
+    "eventId": "EVT-00807",
+    "text": "Ines Kaldor rejected Dorian Stroud's noncompete offer.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-35",
+  "key": "industry:m2199",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Invents Ledger Audit Automation",
+  "summary": "Stroud Ledger Works created the new market category Ledger Audit Automation in July and announced Auditor Pro, priced at $40, in August.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 114,
+  "lastMonth": 115,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 114,
+    "eventId": "EVT-00575",
+    "text": "Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology.",
+    "turning": true
+   },
+   {
+    "month": 115,
+    "eventId": "EVT-00584",
+    "text": "Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-36",
+  "key": "takeover:abena:ines",
+  "kind": "takeover",
+  "title": "Ines Kaldor Takes Control of Plainwork Learning",
+  "summary": "Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it, leaving Abena with 30%.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "startMonth": 123,
+  "lastMonth": 123,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 123,
+    "eventId": "EVT-00638",
+    "text": "Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-37",
+  "key": "rise:abena",
+  "kind": "ascent",
+  "title": "Solheim Passed $1.00B, Then Fell to $2.49B",
+  "summary": "Abena Solheim's net worth passed $1.00B to reach $1.24B before losing $2.96B in July and falling to $2.49B.",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "startMonth": 123,
+  "lastMonth": 162,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 123,
+    "eventId": "EVT-00653",
+    "text": "Abena Solheim's net worth passed $100.0K, reaching $58.22M.",
+    "turning": true
+   },
+   {
+    "month": 123,
+    "eventId": "EVT-00654",
+    "text": "Abena Solheim's net worth passed $1.00M, reaching $58.22M.",
+    "turning": true
+   },
+   {
+    "month": 123,
+    "eventId": "EVT-00655",
+    "text": "Abena Solheim's net worth passed $10.00M, reaching $58.22M.",
+    "turning": true
+   },
+   {
+    "month": 124,
+    "eventId": "EVT-00666",
+    "text": "Abena Solheim's net worth passed $100.00M, reaching $129.51M.",
+    "turning": true
+   },
+   {
+    "month": 140,
+    "eventId": "EVT-00900",
+    "text": "Abena Solheim's net worth passed $1.00B, reaching $1.24B.",
+    "turning": true
+   },
+   {
+    "month": 162,
+    "eventId": "EVT-01197",
+    "text": "Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-38",
+  "key": "industry:m2446",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Invents Inventory Ledger Automation",
+  "summary": "Stroud Ledger Works created the Inventory Ledger Automation category, an offshoot of Manufacturing, and then announced Stock Ledger Suite priced at $200.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 126,
+  "lastMonth": 127,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 126,
+    "eventId": "EVT-00685",
+    "text": "Stroud Ledger Works created an entirely new market category: Inventory Ledger Automation, an offshoot of Manufacturing.",
+    "turning": true
+   },
+   {
+    "month": 127,
+    "eventId": "EVT-00696",
+    "text": "Stroud Ledger Works announced Stock Ledger Suite, a Inventory Ledger Automation product priced at $200.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-39",
+  "key": "monopoly:services:c3",
+  "kind": "monopoly",
+  "title": "Quillon Advisory Takes 26% of Professional Services",
+  "summary": "Quillon Advisory now takes 26% of all spending in Professional Services, the single largest claim on that market in the record.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "startMonth": 127,
+  "lastMonth": 127,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 127,
+    "eventId": "EVT-00689",
+    "text": "Quillon Advisory now takes 26% of all spending in Professional Services.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-40",
+  "key": "cycle:EVT-00709",
+  "kind": "economy",
+  "title": "Economy Cools From Boom Back to Expansion",
+  "summary": "The economy moved from boom back into expansion in February Year 12, following an earlier move from expansion into boom.",
+  "founders": [],
+  "companies": [],
+  "startMonth": 128,
+  "lastMonth": 133,
+  "status": "resolved",
+  "beats": [
+   {
+    "month": 128,
+    "eventId": "EVT-00709",
+    "text": "The economy moved from expansion into boom.",
+    "turning": false
+   },
+   {
+    "month": 133,
+    "eventId": "EVT-00788",
+    "text": "The economy moved from boom into expansion.",
+    "turning": false
+   }
+  ],
+  "ending": "The economy moved from boom into expansion."
+ },
+ {
+  "id": "story-41",
+  "key": "ties:abena:ines",
+  "kind": "alliance",
+  "title": "Kaldor Consolidates Solheim's Companies Piece by Piece",
+  "summary": "Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727, then the rest for $164,959,194, and now owns all of it, while also buying out Plainwork Learning for $82,303,081.",
+  "founders": [
+   "ines",
+   "abena"
+  ],
+  "companies": [
+   "c1",
+   "c2540"
+  ],
+  "startMonth": 130,
+  "lastMonth": 157,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 130,
+    "eventId": "EVT-00726",
+    "text": "Ines Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,026, taking the stake to 90.0%.",
+    "turning": false
+   },
+   {
+    "month": 139,
+    "eventId": "EVT-00868",
+    "text": "Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727. Abena keeps 55% and still runs it.",
+    "turning": false
+   },
+   {
+    "month": 149,
+    "eventId": "EVT-01017",
+    "text": "Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it.",
+    "turning": false
+   },
+   {
+    "month": 157,
+    "eventId": "EVT-01130",
+    "text": "Ines Kaldor bought out every other owner of Plainwork Learning for $82,303,081 and now owns 100%.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-42",
+  "key": "industry:m2598",
+  "kind": "new industry",
+  "title": "Lumen AI Creates Autonomous Reasoning Agents Category",
+  "summary": "Lumen AI created the Autonomous Reasoning Agents category, a Technology offshoot, and announced Lumen Agents priced at $40.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 132,
+  "lastMonth": 133,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 132,
+    "eventId": "EVT-00771",
+    "text": "Lumen AI created an entirely new market category: Autonomous Reasoning Agents, an offshoot of Technology.",
+    "turning": true
+   },
+   {
+    "month": 133,
+    "eventId": "EVT-00786",
+    "text": "Lumen AI announced Lumen Agents, a Autonomous Reasoning Agents product priced at $40.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-43",
+  "key": "industry:m2600",
+  "kind": "new industry",
+  "title": "Plainwork Invents Adaptive Learning Pathways",
+  "summary": "Plainwork Learning created the Adaptive Learning Pathways category, an Education offshoot, in January Year 12.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "startMonth": 132,
+  "lastMonth": 132,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 132,
+    "eventId": "EVT-00772",
+    "text": "Plainwork Learning created an entirely new market category: Adaptive Learning Pathways, an offshoot of Education.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-44",
+  "key": "industry:m2648",
+  "kind": "new industry",
+  "title": "Plainwork Pushes Living Curriculum Graphs Into Market",
+  "summary": "Plainwork Learning created the Living Curriculum Graphs category, an Education offshoot, and announced Curriculum Graph Studio priced at $50.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "startMonth": 134,
+  "lastMonth": 135,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 134,
+    "eventId": "EVT-00799",
+    "text": "Plainwork Learning created an entirely new market category: Living Curriculum Graphs, an offshoot of Education.",
+    "turning": true
+   },
+   {
+    "month": 135,
+    "eventId": "EVT-00823",
+    "text": "Plainwork Learning announced Curriculum Graph Studio, a Living Curriculum Graphs product priced at $50.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-45",
+  "key": "monopoly:m2199:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works Takes 27% of Audit Automation",
+  "summary": "Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation, a category where consumer demand surged about 25% in March.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 135,
+  "lastMonth": 135,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 135,
+    "eventId": "EVT-00812",
+    "text": "Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-46",
+  "key": "monopoly:m2446:c5",
+  "kind": "monopoly",
+  "title": "Stroud Takes 35% of Inventory Automation Spending",
+  "summary": "Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 135,
+  "lastMonth": 135,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 135,
+    "eventId": "EVT-00813",
+    "text": "Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-47",
+  "key": "monopoly:manufacturing:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works Takes 26% of Manufacturing",
+  "summary": "Stroud Ledger Works now takes 26% of all spending in Manufacturing.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 136,
+  "lastMonth": 136,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 136,
+    "eventId": "EVT-00825",
+    "text": "Stroud Ledger Works now takes 26% of all spending in Manufacturing.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-48",
+  "key": "monopoly:education:c1",
+  "kind": "monopoly",
+  "title": "Plainwork Learning takes over Education",
+  "summary": "Plainwork Learning now takes 26% of all spending in Education.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "startMonth": 138,
+  "lastMonth": 138,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 138,
+    "eventId": "EVT-00849",
+    "text": "Plainwork Learning now takes 26% of all spending in Education.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-49",
+  "key": "industry:m2773",
+  "kind": "new industry",
+  "title": "Lumen AI Invents Sealed Reasoning Ledgers",
+  "summary": "In October Lumen AI created the new market category Sealed Reasoning Ledgers, an offshoot of Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 141,
+  "lastMonth": 141,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 141,
+    "eventId": "EVT-00909",
+    "text": "Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-50",
+  "key": "monopoly:energy:c2140",
+  "kind": "monopoly",
+  "title": "Kestrel Energy Takes Over Energy",
+  "summary": "Kestrel Energy now takes 27% of all spending in Energy.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2140"
+  ],
+  "startMonth": 142,
+  "lastMonth": 142,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 142,
+    "eventId": "EVT-00910",
+    "text": "Kestrel Energy now takes 27% of all spending in Energy.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-51",
+  "key": "industry:m2780",
+  "kind": "new industry",
+  "title": "Quillon Advisory Invents Deal Clearing Services",
+  "summary": "Quillon Advisory created Deal Clearing Services, an offshoot of Professional Services, and Achterberg Learning announced a $300 product in that category.",
+  "founders": [
+   "rafa",
+   "meilin"
+  ],
+  "companies": [
+   "c3",
+   "c10"
+  ],
+  "startMonth": 142,
+  "lastMonth": 143,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 142,
+    "eventId": "EVT-00916",
+    "text": "Quillon Advisory created an entirely new market category: Deal Clearing Services, an offshoot of Professional Services.",
+    "turning": true
+   },
+   {
+    "month": 143,
+    "eventId": "EVT-00927",
+    "text": "Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-52",
+  "key": "industry:m2792",
+  "kind": "new industry",
+  "title": "Kestrel Energy Invents Grid Settlement Ledger Category",
+  "summary": "Kestrel Energy created the Grid Settlement Ledger market category and announced Settlement Ledger priced at $150.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2140"
+  ],
+  "startMonth": 143,
+  "lastMonth": 144,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 143,
+    "eventId": "EVT-00935",
+    "text": "Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy.",
+    "turning": true
+   },
+   {
+    "month": 144,
+    "eventId": "EVT-00961",
+    "text": "Kestrel Energy announced Settlement Ledger, a Grid Settlement Ledger product priced at $150.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-53",
+  "key": "industry:m2844",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Invents Ledger Intelligence Category",
+  "summary": "Stroud Ledger Works created the Ledger Intelligence category and announced a Ledger Intelligence product priced at $40.",
+  "founders": [
+   "dorian",
+   "ines"
+  ],
+  "companies": [
+   "c5",
+   "c2537"
+  ],
+  "startMonth": 145,
+  "lastMonth": 153,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 145,
+    "eventId": "EVT-00974",
+    "text": "Stroud Ledger Works created an entirely new market category: Ledger Intelligence, an offshoot of Technology.",
+    "turning": true
+   },
+   {
+    "month": 147,
+    "eventId": "EVT-01002",
+    "text": "Stroud Ledger Works announced Ledger Intelligence, a Ledger Intelligence product priced at $40.",
+    "turning": false
+   },
+   {
+    "month": 153,
+    "eventId": "EVT-01084",
+    "text": "Lumen AI announced Lumen Intelligence, a Ledger Intelligence product priced at $40.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-54",
+  "key": "monopoly:technology:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works Claims 26% of Technology Spending",
+  "summary": "Stroud Ledger Works now takes 26% of all spending in Technology.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 146,
+  "lastMonth": 146,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 146,
+    "eventId": "EVT-00978",
+    "text": "Stroud Ledger Works now takes 26% of all spending in Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-55",
+  "key": "monopoly:entertainment:c2540",
+  "kind": "monopoly",
+  "title": "Quietline Media Claims 27% of Entertainment Spending",
+  "summary": "Quietline Media now takes 27% of all spending in Entertainment.",
+  "founders": [
+   "abena"
+  ],
+  "companies": [
+   "c2540"
+  ],
+  "startMonth": 146,
+  "lastMonth": 146,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 146,
+    "eventId": "EVT-00979",
+    "text": "Quietline Media now takes 27% of all spending in Entertainment.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-56",
+  "key": "monopoly:services:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works Claims 28% of Professional Services",
+  "summary": "Stroud Ledger Works now takes 28% of all spending in Professional Services.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 147,
+  "lastMonth": 147,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 147,
+    "eventId": "EVT-00996",
+    "text": "Stroud Ledger Works now takes 28% of all spending in Professional Services.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-57",
+  "key": "monopoly:m2844:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works Takes Over Ledger Intelligence Spending",
+  "summary": "Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 149,
+  "lastMonth": 149,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 149,
+    "eventId": "EVT-01012",
+    "text": "Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-58",
+  "key": "monopoly:technology:c2537",
+  "kind": "monopoly",
+  "title": "Lumen AI Takes Over Technology Spending",
+  "summary": "Lumen AI now takes 30% of all spending in Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 150,
+  "lastMonth": 150,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 150,
+    "eventId": "EVT-01029",
+    "text": "Lumen AI now takes 30% of all spending in Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-59",
+  "key": "industry:m2956",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Invents Ledger Oracle",
+  "summary": "Stroud Ledger Works created Ledger Oracle, a new market category and offshoot of Technology.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 150,
+  "lastMonth": 152,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 150,
+    "eventId": "EVT-01032",
+    "text": "Stroud Ledger Works created an entirely new market category: Ledger Oracle, an offshoot of Technology.",
+    "turning": true
+   },
+   {
+    "month": 152,
+    "eventId": "EVT-01067",
+    "text": "Stroud Ledger Works announced Ledger Oracle, a Ledger Oracle product priced at $40.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-60",
+  "key": "industry:m2958",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Invents Autonomous Grid Ledgers",
+  "summary": "Stroud Ledger Works created Autonomous Grid Ledgers, a new market category and offshoot of Energy.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 150,
+  "lastMonth": 153,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 150,
+    "eventId": "EVT-01035",
+    "text": "Stroud Ledger Works created an entirely new market category: Autonomous Grid Ledgers, an offshoot of Energy.",
+    "turning": true
+   },
+   {
+    "month": 153,
+    "eventId": "EVT-01078",
+    "text": "Stroud Ledger Works announced Autonomous Grid Ledgers, a Autonomous Grid Ledgers product priced at $150.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-61",
+  "key": "industry:m2961",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works Creates Deal Ledger Engines Market",
+  "summary": "Stroud Ledger Works created Deal Ledger Engines, an offshoot of Professional Services, and Quillon Advisory has since announced Quillon Deal Engine priced at $360.",
+  "founders": [
+   "dorian",
+   "rafa"
+  ],
+  "companies": [
+   "c5",
+   "c3"
+  ],
+  "startMonth": 150,
+  "lastMonth": 157,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 150,
+    "eventId": "EVT-01037",
+    "text": "Stroud Ledger Works created an entirely new market category: Deal Ledger Engines, an offshoot of Professional Services.",
+    "turning": true
+   },
+   {
+    "month": 157,
+    "eventId": "EVT-01136",
+    "text": "Quillon Advisory announced Quillon Deal Engine, a Deal Ledger Engines product priced at $360.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-62",
+  "key": "courtship:ines:rafa",
+  "kind": "courtship",
+  "title": "Kaldor Keeps Pursuing Quillon and Gets Rejected",
+  "summary": "Rafa Quillon rejected Ines Kaldor's partnership offer, so the courtship has not yet produced a deal.",
+  "founders": [
+   "rafa",
+   "ines"
+  ],
+  "companies": [
+   "c3",
+   "c2537"
+  ],
+  "startMonth": 151,
+  "lastMonth": 151,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 151,
+    "eventId": "EVT-01050",
+    "text": "Rafa Quillon rejected Ines Kaldor's partnership offer.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-63",
+  "key": "monopoly:m2792:c2140",
+  "kind": "monopoly",
+  "title": "Kestrel Energy Takes Over Grid Settlement Ledger",
+  "summary": "Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2140"
+  ],
+  "startMonth": 152,
+  "lastMonth": 152,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 152,
+    "eventId": "EVT-01061",
+    "text": "Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-64",
+  "key": "monopoly:m2598:c2537",
+  "kind": "monopoly",
+  "title": "Lumen AI Takes Over Autonomous Reasoning Agents",
+  "summary": "Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 152,
+  "lastMonth": 152,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 152,
+    "eventId": "EVT-01062",
+    "text": "Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-65",
+  "key": "monopoly:m2956:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works takes over Ledger Oracle",
+  "summary": "Stroud Ledger Works now takes 44% of all spending in Ledger Oracle.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 154,
+  "lastMonth": 154,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 154,
+    "eventId": "EVT-01086",
+    "text": "Stroud Ledger Works now takes 44% of all spending in Ledger Oracle.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-66",
+  "key": "monopoly:m2958:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works takes over Autonomous Grid Ledgers",
+  "summary": "Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 155,
+  "lastMonth": 155,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 155,
+    "eventId": "EVT-01095",
+    "text": "Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-67",
+  "key": "industry:m3036",
+  "kind": "new industry",
+  "title": "Quillon Advisory invents Retainer Clearing Networks",
+  "summary": "Quillon Advisory created an entirely new market category: Retainer Clearing Networks, an offshoot of Professional Services.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "startMonth": 155,
+  "lastMonth": 156,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 155,
+    "eventId": "EVT-01096",
+    "text": "Quillon Advisory created an entirely new market category: Retainer Clearing Networks, an offshoot of Professional Services.",
+    "turning": true
+   },
+   {
+    "month": 156,
+    "eventId": "EVT-01114",
+    "text": "Quillon Advisory announced Retainer Clearing, a Retainer Clearing Networks product priced at $380.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-68",
+  "key": "monopoly:m2648:c1",
+  "kind": "monopoly",
+  "title": "Plainwork Learning takes over Living Curriculum Graphs",
+  "summary": "Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c1"
+  ],
+  "startMonth": 156,
+  "lastMonth": 156,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 156,
+    "eventId": "EVT-01106",
+    "text": "Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-69",
+  "key": "monopoly:m3036:c3",
+  "kind": "monopoly",
+  "title": "Quillon Advisory Takes 51% of Retainer Clearing Networks",
+  "summary": "Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks, the largest single monopoly share among the listed storylines.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "startMonth": 157,
+  "lastMonth": 157,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 157,
+    "eventId": "EVT-01122",
+    "text": "Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-70",
+  "key": "monopoly:m2961:c3",
+  "kind": "monopoly",
+  "title": "Quillon Advisory Takes 25% of Deal Ledger Engines",
+  "summary": "Quillon Advisory now takes 25% of all spending in Deal Ledger Engines, a new category created by Stroud Ledger Works.",
+  "founders": [
+   "rafa"
+  ],
+  "companies": [
+   "c3"
+  ],
+  "startMonth": 158,
+  "lastMonth": 158,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 158,
+    "eventId": "EVT-01145",
+    "text": "Quillon Advisory now takes 25% of all spending in Deal Ledger Engines.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-71",
+  "key": "monopoly:m2844:c2537",
+  "kind": "monopoly",
+  "title": "Lumen AI Takes 31% of Ledger Intelligence",
+  "summary": "Lumen AI now takes 31% of all spending in Ledger Intelligence in April, Year 14, as consumer demand in that category slumped about -20% in February.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 159,
+  "lastMonth": 159,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 159,
+    "eventId": "EVT-01159",
+    "text": "Lumen AI now takes 31% of all spending in Ledger Intelligence.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-72",
+  "key": "industry:m3174",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works invents Sovereign Ledger Cloud",
+  "summary": "In July, Stroud Ledger Works created the new market category Sovereign Ledger Cloud, an offshoot of Technology.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 162,
+  "lastMonth": 165,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 162,
+    "eventId": "EVT-01189",
+    "text": "Stroud Ledger Works created an entirely new market category: Sovereign Ledger Cloud, an offshoot of Technology.",
+    "turning": true
+   },
+   {
+    "month": 165,
+    "eventId": "EVT-01226",
+    "text": "Stroud Ledger Works announced Sovereign Ledger Cloud, a Sovereign Ledger Cloud product priced at $40.",
+    "turning": false
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-73",
+  "key": "industry:m3183",
+  "kind": "new industry",
+  "title": "Kestrel Energy invents Demand Response Futures",
+  "summary": "In July, Kestrel Energy created the new market category Demand Response Futures, an offshoot of Energy.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2140"
+  ],
+  "startMonth": 162,
+  "lastMonth": 162,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 162,
+    "eventId": "EVT-01193",
+    "text": "Kestrel Energy created an entirely new market category: Demand Response Futures, an offshoot of Energy.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-74",
+  "key": "fall:abena",
+  "kind": "fall",
+  "title": "Abena Solheim's Fortune Unravels in July",
+  "summary": "Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B.",
+  "founders": [
+   "abena"
+  ],
+  "companies": [],
+  "startMonth": 162,
+  "lastMonth": 162,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 162,
+    "eventId": "EVT-01197",
+    "text": "Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-75",
+  "key": "industry:m3200",
+  "kind": "new industry",
+  "title": "Stroud Ledger Works invents Ledger Forecast Mesh",
+  "summary": "In August, Stroud Ledger Works created the new market category Ledger Forecast Mesh, an offshoot of Technology.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 163,
+  "lastMonth": 163,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 163,
+    "eventId": "EVT-01201",
+    "text": "Stroud Ledger Works created an entirely new market category: Ledger Forecast Mesh, an offshoot of Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-76",
+  "key": "industry:m3216",
+  "kind": "new industry",
+  "title": "Lumen AI invents Agent Settlement Clearing",
+  "summary": "Lumen AI created an entirely new market category: Agent Settlement Clearing, an offshoot of Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 164,
+  "lastMonth": 164,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 164,
+    "eventId": "EVT-01215",
+    "text": "Lumen AI created an entirely new market category: Agent Settlement Clearing, an offshoot of Technology.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-77",
+  "key": "industry:m3217",
+  "kind": "new industry",
+  "title": "Kestrel Energy invents Microgrid Futures Ledger",
+  "summary": "Kestrel Energy created an entirely new market category: Microgrid Futures Ledger, an offshoot of Energy.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2140"
+  ],
+  "startMonth": 164,
+  "lastMonth": 164,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 164,
+    "eventId": "EVT-01216",
+    "text": "Kestrel Energy created an entirely new market category: Microgrid Futures Ledger, an offshoot of Energy.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-78",
+  "key": "industry:m3241",
+  "kind": "new industry",
+  "title": "Quietline Media invents Attention Futures Exchange",
+  "summary": "Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2540"
+  ],
+  "startMonth": 165,
+  "lastMonth": 165,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 165,
+    "eventId": "EVT-01227",
+    "text": "Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-79",
+  "key": "monopoly:m3174:c5",
+  "kind": "monopoly",
+  "title": "Stroud Ledger Works takes over Sovereign Ledger Cloud",
+  "summary": "Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud.",
+  "founders": [
+   "dorian"
+  ],
+  "companies": [
+   "c5"
+  ],
+  "startMonth": 167,
+  "lastMonth": 167,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 167,
+    "eventId": "EVT-01236",
+    "text": "Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud.",
+    "turning": true
+   }
+  ],
+  "ending": "Still open when the experiment ended."
+ },
+ {
+  "id": "story-80",
+  "key": "industry:m3258",
+  "kind": "new industry",
+  "title": "Lumen AI invents Consensus Reasoning Ledgers",
+  "summary": "Lumen AI created an entirely new market category: Consensus Reasoning Ledgers, an offshoot of Technology.",
+  "founders": [
+   "ines"
+  ],
+  "companies": [
+   "c2537"
+  ],
+  "startMonth": 167,
+  "lastMonth": 167,
+  "status": "unresolved",
+  "beats": [
+   {
+    "month": 167,
+    "eventId": "EVT-01245",
+    "text": "Lumen AI created an entirely new market category: Consensus Reasoning Ledgers, an offshoot of Technology.",
     "turning": true
    }
   ],

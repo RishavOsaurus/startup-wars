@@ -12,6 +12,12 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Net worth now | **$20.41B** |
 | Peak | $26.17B |
 
+## The journey
+
+This account is confirmed reporting from the ledger, with no analysis added. Ines Kaldor started with $10.0K and dipped to a low of $2,957 before climbing. Kestrel Energy passed $100.00M in monthly revenue in August Year 12 as homes switched to Daybank (EVT-00878, EVT-00863). Ines bought 45% of Quietline Media from Abena Solheim for $21,339,727 (EVT-00868), then the rest for $164,959,194 (EVT-01017) as Quietline Pass became a runaway hit (EVT-00869).
+
+In June Year 13, Ines sold 30% of Stroud Ledger Works back to Dorian Stroud for $144,167,838 (EVT-01016) and put $131,967,356 into Lumen AI, lifting its stake to 81.0% (EVT-01018). By February Year 14, Ines had bought out Lumen AI for $660,252,497 (EVT-01132), Plainwork Learning for $82,303,081 (EVT-01130) and Kestrel Analog for $16,608,983 (EVT-01131), while Dorian bought back all of the Stroud Ledger Works shares for $215,051,244 (EVT-01124). Ines's own statement set the tone: "a big idea needs boring foundations." The experiment closed with Ines first at $20.41B, down from a peak of $26.17B.
+
 ## Where they stand
 
 - **Strategy, in their words:** Hire ops where measured shortfalls exist, add capacity only where it binds, protect margins, and invent categories from unused breakthroughs. Verify every ID before signing.

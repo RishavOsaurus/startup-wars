@@ -13,13 +13,14 @@ const none = t => `<p class="empty">${t}</p>`;
 const rank = () => [...D.founders].sort((a, b) => b.netWorth - a.netWorth);
 const change = f => { const o = f.worth.at(-13) ?? f.worth[0], r = o ? f.netWorth / o - 1 : 0; return `<span class="${r >= 0 ? 'up' : 'down'}">${r >= 0 ? '▲' : '▼'} ${Math.abs(r * 100).toFixed(0)}%</span> over ${f.worth.length > 13 ? '12 months' : 'the run'}`; };
 
-/* Net worth race on a log scale, from $1K to the $1B finish line. */
+/* Net worth race on a log scale, from $1K to $1B or beyond. */
 const charts = {};
 function lines(id, series, { h = 430, log = true, goal = false, label = true, start = 0 } = {}) {
   const W = innerWidth < 700 ? 480 : 980, L = 58, R = label ? 128 : 14, T = 22, B = 28, n = Math.max(2, ...series.map(s => s.v.length));
-  const all = series.flatMap(s => s.v), lo = log ? 1e3 : Math.min(0, ...all), hi = goal ? 1e9 : log ? 10 ** Math.ceil(Math.log10(Math.max(1e4, ...all))) : Math.max(1, ...all) * 1.08;
+  const all = series.flatMap(s => s.v), lo = log ? 1e3 : Math.min(0, ...all), hi = goal ? log ? Math.max(1e9, 10 ** Math.ceil(Math.log10(Math.max(1, ...all)))) : Math.max(1e9, ...all) * 1.08 : log ? 10 ** Math.ceil(Math.log10(Math.max(1e4, ...all))) : Math.max(1, ...all) * 1.08;
   const x = i => L + (W - L - R) * i / (n - 1), y = v => { const t = log ? (Math.log10(Math.max(v, lo)) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo)) : (v - lo) / (hi - lo); return h - B - (h - T - B) * Math.min(1, t); };
   const ticks = log ? Array.from({ length: Math.round(Math.log10(hi / lo)) + 1 }, (_, i) => lo * 10 ** i) : (() => { const raw = (hi - lo) / 4, p = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 5, 10].find(k => k * p >= raw) * p; return Array.from({ length: Math.floor(hi / st) - Math.ceil(lo / st) + 1 }, (_, i) => (Math.ceil(lo / st) + i) * st); })();
+  if (goal && !ticks.includes(1e9)) ticks.push(1e9);
   const step = Math.max(1, Math.ceil(n / (W < 600 ? 4 : 9) / 3) * 3), ends = series.map(s => ({ s, y: y(s.v.at(-1) ?? 0) })).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 17) ends[i].y = ends[i - 1].y + 17;
   const over = Math.max(0, (ends.at(-1)?.y ?? 0) - (h - B)); if (over) for (let i = ends.length - 1; i >= 0; i--) ends[i].y = Math.min(ends[i].y, h - B - (ends.length - 1 - i) * 17);
@@ -45,13 +46,14 @@ const feed = (ev, cls = '') => ev.length ? `<ul class="feed ${cls}">${ev.map(e =
 const article = (a, lead) => `<article class="${lead ? 'lead' : ''}"><h3>${esc(a.headline)}</h3><p class="meta">${esc(a.date)}, ${esc(a.kind)} <span class="tag">${esc(a.label)}</span></p><p>${esc(a.body)}</p><p class="meta">Based on ${a.eventIds.map(esc).join(', ') || 'published standings'}</p></article>`;
 const story = t => `<li><a href="#/storylines/${t.id}">${esc(t.title)}</a><time>${esc(t.kind)}, ${esc(t.status)}, since ${esc(t.start)}</time>${esc(t.beats.at(-1)?.text)}</li>`;
 const DEALS = ['investment', 'acquisition', 'merger', 'partnership', 'noncompete', 'founder_loan', 'founder_payment', 'share_sale'];
+let scale = 'dollars';
 const raceSeries = () => D.founders.map(f => ({ name: f.name.split(' ')[0], c: f.color, v: f.worth }));
 const active = () => D.companies.filter(c => c.status === 'active').sort((a, b) => b.valuation - a.valuation);
 
 const views = {
   home() {
     const news = [...D.articles].reverse(), ev = [...D.events].reverse();
-    return `<div class="stage"><section class="race"><h1 style="font-size:24px;margin:0 0 4px 6px">The climb from $10,000 to $1 billion</h1>${lines('race', raceSeries(), { goal: true })}</section>
+    return `<div class="stage"><section class="race"><h1 style="font-size:24px;margin:0 0 4px 6px">The race from $10,000</h1>${`<div class="filters" style="margin:4px 6px 0">${[['dollars', 'Dollars'], ['growth', 'Growth']].map(([k, t]) => `<button data-scale="${k}" aria-pressed="${scale === k}">${t}</button>`).join('')}</div>` + lines('race', raceSeries(), { goal: true, log: scale === 'growth' })}</section>
     <section><h2>Net worth</h2><ol class="ranks">${rank().map(f => `<li><a href="#/founder/${f.id}" style="--c:${f.color}"><i></i><strong>${esc(f.name)}</strong><span class="w">${usd(f.netWorth)}</span><small>${esc(f.archetype)}, ${change(f)}</small><small>${esc(active().filter(c => c.founderId === f.id).map(c => c.name).join(', ') || 'No company')}</small></a></li>`).join('')}</ol></section></div>
     <dl class="facts"><div><dt>Economy</dt><dd>${esc(D.macro.regime)}</dd></div><div><dt>Total output</dt><dd>${usd(D.consumerSpend)}</dd></div><div><dt>Sales last month</dt><dd>${usd(D.outputHistory.at(-1) ?? 0)}</dd></div><div><dt>Active companies</dt><dd>${active().length}</dd></div><div><dt>Base interest</dt><dd>${(D.macro.rate * 100).toFixed(1)}%</dd></div><div><dt>Founder decisions</dt><dd>${D.decisions}</dd></div><div><dt>Model calls</dt><dd>${D.meta.usage.calls} of ${D.meta.maxCalls}</dd></div><div><dt>Cost at list price</dt><dd>$${D.meta.usage.cost.toFixed(2)} of $${D.meta.maxCost}</dd></div></dl>
     <div class="cols"><section><h2>Startup Wars Daily</h2>${news.length ? news.slice(0, 4).map((a, i) => article(a, !i)).join('') : none('The first edition comes out after four simulated months.')}</section>
@@ -122,7 +124,7 @@ async function load() {
 }
 addEventListener('hashchange', () => { render(true); $('#main').focus({ preventScroll: true }); });
 addEventListener('pointermove', hover); addEventListener('resize', () => render());
-document.addEventListener('click', e => { const f = e.target.closest('[data-filter]'); if (f) { filter = f.dataset.filter; render(); } if (e.target.id === 'stopbtn') { $('#stopword').value = ''; $('#stopgo').disabled = true; $('#stop').showModal(); } });
+document.addEventListener('click', e => { const g = e.target.closest('[data-scale]'); if (g) { scale = g.dataset.scale; render(); } const f = e.target.closest('[data-filter]'); if (f) { filter = f.dataset.filter; render(); } if (e.target.id === 'stopbtn') { $('#stopword').value = ''; $('#stopgo').disabled = true; $('#stop').showModal(); } });
 document.addEventListener('change', e => { if (e.target.id === 'who') { who = e.target.value; render(); } });
 $('#stopword').addEventListener('input', e => { $('#stopgo').disabled = e.target.value !== 'STOP'; });
 $('#stop').addEventListener('close', () => { if ($('#stop').returnValue === 'yes' && $('#stopword').value === 'STOP') fetch('api/emergency-stop', { method: 'POST', headers: { 'X-Confirm': 'STOP' } }); });

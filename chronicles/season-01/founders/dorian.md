@@ -12,6 +12,16 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Net worth now | **$5.82B** |
 | Peak | $8.41B |
 
+## The journey
+
+Confirmed (facts): Dorian Stroud, The Capitalist, started with $10.0K and finished second at $5.82B, behind Ines Kaldor's $20.41B, when the experiment was stopped at the 168-month limit. Stroud was first to $1 billion in September, Year 9, peaked at $8.41B and bottomed at $1,566. Stroud Ledger Works kept adding capacity to Tallyframe and Forge Ledger (EVT-00917, EVT-00919, EVT-00929), and took 27% of Ledger Audit Automation spending (EVT-00812) and 35% of Inventory Ledger Automation (EVT-00813).
+
+Product bets were mixed. Ledger Intelligence was discontinued in September, Year 13 (EVT-01065), and Ledger Oracle, which reached 44% of its market (EVT-01086), was discontinued in October, Year 14 (EVT-01223). Autonomous Grid Ledgers reached 54% (EVT-01095), and Sovereign Ledger Cloud, priced at $40 (EVT-01226), reached 35% (EVT-01236).
+
+Capital moved both ways. Stroud paid a $305.29M dividend (EVT-01014), bought back 30% of its stake from Ines Kaldor for $144,167,838 (EVT-01016), and later bought back all of Kaldor's shares for $215,051,244 (EVT-01124). The company closed with a lifetime profit of $1.63B and last monthly revenue of $603.77M.
+
+Analysis: Stroud's stated approach was to keep capacity ahead of demand, and its last public statement said "demand is the easy part; execution decides who keeps the margin." Its pattern of launching and retiring products suggests execution was uneven, though the ledger does not show why Kaldor pulled ahead.
+
 ## Where they stand
 
 - **Strategy, in their words:** Fill cheap unmet demand with staff and capacity, lift weak Sovereign quality with R&D, and convert saturated products into breakthroughs. Verify both ledgers before signing. Keep the Ines partnership clean.
