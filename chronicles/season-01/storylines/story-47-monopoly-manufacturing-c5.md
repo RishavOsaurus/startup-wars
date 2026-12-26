@@ -1,6 +1,6 @@
 # Stroud Ledger Works Takes 26% of Manufacturing
 
-**Type:** monopoly. **Status:** active. **Began:** May, Year 12.
+**Type:** monopoly. **Status:** dormant. **Began:** May, Year 12.
 
 Stroud Ledger Works now takes 26% of all spending in Manufacturing.
 

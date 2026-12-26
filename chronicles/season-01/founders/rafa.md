@@ -9,13 +9,13 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$268.33M** |
+| Net worth now | **$190.63M** |
 | Peak | $704.35M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Hire only up to measured unmet demand, keep marketing near its efficient level, sign partnerships only when both ledgers show the same ID, and restore Deal Desk to over $10M monthly profit.
-- **Next objective:** Return Deal Desk to monthly profit above $10M by year-end.
+- **Strategy, in their words:** Grow Deal Desk only when measured unmet demand exceeds proven ops output. Keep marketing near efficient levels. Sign only contracts both ledgers confirm.
+- **Next objective:** Get Deal Desk ops output to about 300K units/month before any new hiring.
 - **How they see themselves:** Chastened but steadier. Net worth roughly halved this year, so I now trust ledgers over momentum and treat every hire as a decision to justify.
 
 ## Lessons they recorded
@@ -25,14 +25,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - When operations is over-hired, trim excess operators quickly and keep marketing, which still earns a return.
 - Insist on paper and verify before signing, even with friends.
 - Growth that outruns demand can halve net worth in a single year.
+- Measure the unmet-demand gap before adding payroll; a contract is real only when both ledgers show the same ID.
+- Unmet demand can be real but still not worth hiring into until the last hires prove productive.
+- Ops hires must show output before I scale. Unmet demand is only worth payroll after the last hires prove productive.
+- Idle cash isn't capacity. Hire only when the last cohort's output is proven.
+- Capacity on paper is not output. Check sales against ops capacity before adding payroll.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $703.25M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $499.15M.
 
 ## Key moments
 
-- **November, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00352`
 - **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
 - **August, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00400`
 - **November, Year 8**: A dispute over shared clients split Stroud Ledger Works and Quillon Advisory, and any partnership between them ended. `EVT-00410`
@@ -77,15 +81,16 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **September, Year 12**: Researchers at Quillon Advisory achieved a technical breakthrough. `EVT-00898`
 - **November, Year 12**: Quillon Advisory created an entirely new market category: Deal Clearing Services, an offshoot of Professional Services. `EVT-00916`
 - **December, Year 12**: Quillon Advisory laid off 700 junior operations staff. `EVT-00925`
+- **March, Year 13**: Quillon Advisory and Quietline Media signed a 12-month partnership. `EVT-00990`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 12: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 92 | 45 | September, Year 12: rejected my noncompete offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 12: we agreed a partnership deal |
-| [Abena Solheim](abena.md) | 100 | 1 | 100 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | March, Year 13: rejected my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 13: accepted my partnership offer |
 
 ## Said in public
 
@@ -130,4 +135,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | June, Year 11 | $480.66M |
 | January, Year 12 | $563.33M |
 | August, Year 12 | $590.15M |
-| December, Year 12 | $268.33M |
+| March, Year 13 | $232.59M |
+| May, Year 13 | $190.63M |

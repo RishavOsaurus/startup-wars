@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $18.77B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI |
-| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $4.39B | Stroud Ledger Works |
-| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $1.53B | Quietline Media |
-| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $268.33M | Quillon Advisory |
-| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $38.8K | Achterberg Learning |
+| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $15.71B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI |
+| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $6.71B | Stroud Ledger Works |
+| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $1.27B | Quietline Media |
+| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $190.63M | Quillon Advisory |
+| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $38.2K | Achterberg Learning |
 
 | | |
 |---|---|
-| Simulated date | December, Year 12 (144 months completed) |
-| Real time elapsed | 2h 19m 18s |
-| Real time remaining | 0h 10m 41s |
+| Simulated date | May, Year 13 (149 months completed) |
+| Real time elapsed | 2h 24m 27s |
+| Real time remaining | 0h 05m 32s |
 | Active companies | 8 of 8 founded |
-| Total economic output | $9.75B |
-| Latest major event | Lumen AI passed $100.00M in monthly revenue. `EVT-00942` |
-| Last update | 2026-12-26T17:59:11.538Z |
+| Total economic output | $14.67B |
+| Latest major event | Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. `EVT-01012` |
+| Last update | 2026-12-26T18:04:20.714Z |
 
-**Storylines:** [Stroud Ledger Works Takes 26% of Manufacturing](chronicles/season-01/storylines/story-47-monopoly-manufacturing-c5.md) · [Plainwork Learning takes over Education](chronicles/season-01/storylines/story-48-monopoly-education-c1.md) · [Lumen AI invents Sealed Reasoning Ledgers](chronicles/season-01/storylines/story-49-industry-m2773.md) · [Kestrel Energy takes over Energy](chronicles/season-01/storylines/story-50-monopoly-energy-c2140.md) · [Quillon Advisory invents Deal Clearing Services](chronicles/season-01/storylines/story-51-industry-m2780.md) · [Kestrel Energy invents Grid Settlement Ledger](chronicles/season-01/storylines/story-52-industry-m2792.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Kestrel Energy Invents Grid Settlement Ledger Category](chronicles/season-01/storylines/story-52-industry-m2792.md) · [Stroud Ledger Works Invents Ledger Intelligence Category](chronicles/season-01/storylines/story-53-industry-m2844.md) · [Stroud Ledger Works Claims 26% of Technology Spending](chronicles/season-01/storylines/story-54-monopoly-technology-c5.md) · [Quietline Media Claims 27% of Entertainment Spending](chronicles/season-01/storylines/story-55-monopoly-entertainment-c2540.md) · [Stroud Ledger Works Claims 28% of Professional Services](chronicles/season-01/storylines/story-56-monopoly-services-c5.md) · [Stroud Ledger Works takes over Ledger Intelligence](chronicles/season-01/storylines/story-57-monopoly-m2844-c5.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-016](chronicles/season-01/updates/update-016.md) · [update-017](chronicles/season-01/updates/update-017.md) · [update-018](chronicles/season-01/updates/update-018.md) · [update-019](chronicles/season-01/updates/update-019.md) · [update-020](chronicles/season-01/updates/update-020.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-017](chronicles/season-01/updates/update-017.md) · [update-018](chronicles/season-01/updates/update-018.md) · [update-019](chronicles/season-01/updates/update-019.md) · [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

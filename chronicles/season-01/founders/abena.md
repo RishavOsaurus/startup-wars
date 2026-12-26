@@ -9,13 +9,13 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.53B** |
+| Net worth now | **$1.27B** |
 | Peak | $1.70B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Quietline Pass with operations hiring matched to capacity, keep marketing near 15% of revenue, hold price for trust, and sign only contracts both engines confirm.
-- **Next objective:** Get Mei-Lin's engine to confirm k2606, then post the February replacement.
+- **Strategy, in their words:** Scale Quillon-style Quietline Pass with operations ahead of demand, keep marketing near 15% of revenue, hold price for trust, and sign only contracts both ledgers confirm.
+- **Next objective:** Get Mei-Lin to sign o2891 once both ledgers match on terms and dates.
 - **How they see themselves:** Still small in reach but well reserved, and stricter than ever about what I sign. Quietline Pass must earn its place before anything else follows.
 
 ## Lessons they recorded
@@ -25,19 +25,19 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - Reconcile contracts on both engines before posting anything new.
 - Juniors give more output per payroll dollar than experts at current pay.
 - Trust compounds; broken promises cost more than they save.
+- Message the exact terms before posting a binding offer, so both engines reconcile cleanly.
+- Juniors give more output per payroll dollar than experts, so I should hire them to clear the operations bottleneck.
+- Scale operations ahead of a sold-out product; capacity is not the limit when sales trail demand.
+- Juniors give more output per payroll dollar than experts at current pay, so hire them to clear the operations bottleneck while sales trail demand.
+- Clearing the operations bottleneck is cheap relative to margin, but I must be honest about what my ledger can and cannot certify.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.93B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.37B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $1.96B.
 
 ## Key moments
 
-- **March, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00120`
-- **June, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00140`
-- **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
-- **September, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00151`
-- **October, Year 3**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00155`
 - **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
 - **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
 - **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
@@ -78,15 +78,20 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **September, Year 12**: Quietline Media put $6.00M into new capacity for Quietline Pass. `EVT-00885`
 - **September, Year 12**: Abena Solheim's net worth passed $1.00B, reaching $1.24B. `EVT-00900`
 - **November, Year 12**: Quietline Media put $6.00M into new capacity for Quietline Pass. `EVT-00913`
+- **February, Year 13**: Quietline Media put $5.00M into new capacity for Quietline Pass. `EVT-00969`
+- **March, Year 13**: Quietline Media now takes 27% of all spending in Entertainment. `EVT-00979`
+- **March, Year 13**: Quillon Advisory and Quietline Media signed a 12-month partnership. `EVT-00990`
+- **May, Year 13**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-01004`
+- **May, Year 13**: Quietline Media passed $100.00M in monthly revenue. `EVT-01011`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -46 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -50 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 25 | 90 | February, Year 12: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 92 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 13: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 22 | 75 | March, Year 13: we agreed a partnership deal |
 
 ## Said in public
 
@@ -131,4 +136,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | June, Year 11 | $210.03M |
 | January, Year 12 | $134.78M |
 | August, Year 12 | $738.29M |
-| December, Year 12 | $1.53B |
+| March, Year 13 | $1.11B |
+| May, Year 13 | $1.27B |

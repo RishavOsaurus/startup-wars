@@ -1,6 +1,6 @@
 # Stroud Takes 35% of Inventory Automation Spending
 
-**Type:** monopoly. **Status:** active. **Began:** April, Year 12.
+**Type:** monopoly. **Status:** dormant. **Began:** April, Year 12.
 
 Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation.
 

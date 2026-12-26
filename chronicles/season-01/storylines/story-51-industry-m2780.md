@@ -1,8 +1,8 @@
-# Quillon Advisory invents Deal Clearing Services
+# Quillon Advisory Invents Deal Clearing Services
 
 **Type:** new industry. **Status:** active. **Began:** November, Year 12.
 
-Quillon Advisory created an entirely new market category: Deal Clearing Services, an offshoot of Professional Services.
+Quillon Advisory created Deal Clearing Services, an offshoot of Professional Services, and Achterberg Learning announced a $300 product in that category.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Quillon Advisory, Achterberg Learning

@@ -88,3 +88,9 @@
 - **November, Year 12**: Quillon Advisory created an entirely new market category: Deal Clearing Services, an offshoot of Professional Services. `EVT-00916`
 - **December, Year 12**: Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy. `EVT-00935`
 - **December, Year 12**: Lumen AI passed $100.00M in monthly revenue. `EVT-00942`
+- **February, Year 13**: Stroud Ledger Works created an entirely new market category: Ledger Intelligence, an offshoot of Technology. `EVT-00974`
+- **March, Year 13**: Stroud Ledger Works now takes 26% of all spending in Technology. `EVT-00978`
+- **March, Year 13**: Quietline Media now takes 27% of all spending in Entertainment. `EVT-00979`
+- **April, Year 13**: Stroud Ledger Works now takes 28% of all spending in Professional Services. `EVT-00996`
+- **May, Year 13**: Quietline Media passed $100.00M in monthly revenue. `EVT-01011`
+- **June, Year 13**: Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. `EVT-01012`

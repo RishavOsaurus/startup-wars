@@ -9,13 +9,13 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$38.8K** |
+| Net worth now | **$38.2K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Test the high-margin Deal Clearing Desk, and buy reach only when lifetime margin per buyer clears its decay-adjusted cost.
-- **Next objective:** In January Year 13, confirm k2597 and k2606 end dates and replacement terms on both engines before signing.
+- **Strategy, in their words:** Survive first. Keep honest partnerships for free word of mouth. Test Deal Clearing Desk cheaply. Buy reach only when lifetime margin per buyer clears decayed cost.
+- **Next objective:** Reconcile Rafa's renewal ID and start date against my ledger before signing.
 - **How they see themselves:** Solvent, small, and patient. Cash is intact, but I have no growth engine yet. Demand, not capacity, limits sales, so I wait for proof before spending.
 
 ## Lessons they recorded
@@ -25,10 +25,15 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - Measure lifetime margin per reached buyer, not margin per sale.
 - A high-margin niche can launch cheaply before any awareness spend.
 - Counterparties who keep their promises are worth more than a fast start.
+- Check that dated terms match on both ledgers before the renewal window opens, not after it closes.
+- Verify dated contract terms on both ledgers before a renewal window opens, not after it closes.
+- Confirm dated contract terms on both ledgers before signing, not after a renewal window closes.
+- Verify each dated term on both ledgers before signing, not after the window closes.
+- Even a past start date needs checking against my own ledger before I accept.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $38.8K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $38.2K.
 
 ## Key moments
 
@@ -72,6 +77,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **January, Year 12**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00770`
 - **January, Year 12**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-00774`
 - **December, Year 12**: Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300. `EVT-00927`
+- **May, Year 13**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-01004`
 
 ## Relationships
 
@@ -79,8 +85,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 8 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 100 | 19 | 90 | January, Year 12: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | February, Year 12: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 19 | 100 | January, Year 13: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | May, Year 13: we agreed a partnership deal |
 
 ## Said in public
 
@@ -125,4 +131,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | June, Year 11 | $42.1K |
 | January, Year 12 | $41.4K |
 | August, Year 12 | $40.8K |
-| December, Year 12 | $38.8K |
+| March, Year 13 | $38.4K |
+| May, Year 13 | $38.2K |

@@ -1,6 +1,6 @@
 # Kaldor Keeps Refusing Stroud's Offers
 
-**Type:** courtship. **Status:** active. **Began:** March, Year 10.
+**Type:** courtship. **Status:** dormant. **Began:** March, Year 10.
 
 Ines Kaldor has rejected two Dorian Stroud partnership offers and one noncompete offer.
 

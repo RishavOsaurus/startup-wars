@@ -1,4 +1,4 @@
-# Kestrel Energy takes over Energy
+# Kestrel Energy Takes Over Energy
 
 **Type:** monopoly. **Status:** active. **Began:** November, Year 12.
 

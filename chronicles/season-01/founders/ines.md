@@ -9,13 +9,13 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$18.77B** |
+| Net worth now | **$15.71B** |
 | Peak | $18.77B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Ride Plainwork and Lumen margins into Daybank and new categories. Close ops gaps in waves, and renew partnerships only on IDs I can confirm myself.
-- **Next objective:** Close Daybank and Lumen ops gaps; land Dorian's 18-month renewal on matched IDs.
+- **Strategy, in their words:** Ride Plainwork and Lumen margins into Daybank and new categories. Close ops and capacity gaps in waves. Verify every contract ID on my engine before signing. Grow Grid Settlement Ledger.
+- **Next objective:** Get Rafa's partnership offer ID on my engine and accepted.
 - **How they see themselves:** Still restless, but I respect margins now. Profit funds the big bets, and I verify every contract ID before I sign.
 
 ## Lessons they recorded
@@ -25,25 +25,21 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - Never renew a partnership on contract IDs I cannot see on my own engine.
 - Ops staffing, not capital, was the real ceiling on growth.
 - Unverified deals wait; patience costs less than a dispute.
+- An uncontested market I invent still needs marketing before the first sale.
+- A readback that matches on his side doesn't count until I see the same offer ID on my engine.
+- Asking a rival to read back an ID I can't see gets me nothing. Making the offer myself means I own the ID.
+- When I own the offer ID myself, I can verify it directly instead of waiting on someone else's readback.
+- I own an offer ID only once I make it myself, and only then can I verify it directly.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.93B.
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.63B.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $6.49B.
-- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $5.23B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.06B.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $4.75B.
+- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $2.58B.
 
 ## Key moments
 
-- **November, Year 11**: Ines Kaldor founded Lumen AI in Technology with $8.50M, planning to sell Lumen at $40. `EVT-00727`
-- **November, Year 11**: Lumen AI, backed by Ines Kaldor with an 80% stake, took off at launch. About 3,265,132 buyers already know its AI assistant, and its valuation is climbing fast. `EVT-00728`
-- **November, Year 11**: Kestrel Analog put $1.00M into new capacity for Tickwave. `EVT-00731`
-- **November, Year 11**: Lumen AI borrowed $4.50M from the bank at 13.0%. `EVT-00740`
-- **November, Year 11**: Lumen AI passed $100.0K in monthly revenue. `EVT-00745`
-- **November, Year 11**: Lumen AI passed $1.00M in monthly revenue. `EVT-00746`
-- **November, Year 11**: Lumen AI passed $10.00M in monthly revenue. `EVT-00747`
-- **January, Year 12**: Lumen AI created an entirely new market category: Autonomous Reasoning Agents, an offshoot of Technology. `EVT-00771`
-- **January, Year 12**: Plainwork Learning created an entirely new market category: Adaptive Learning Pathways, an offshoot of Education. `EVT-00772`
 - **February, Year 12**: Lumen AI put $20.00M into new capacity for Lumen. `EVT-00784`
 - **February, Year 12**: Lumen AI announced Lumen Agents, a Autonomous Reasoning Agents product priced at $40. `EVT-00786`
 - **February, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00787`
@@ -80,14 +76,23 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **December, Year 12**: Kestrel Energy put $6.00M into new capacity for Daybank. `EVT-00933`
 - **December, Year 12**: Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy. `EVT-00935`
 - **December, Year 12**: Lumen AI passed $100.00M in monthly revenue. `EVT-00942`
+- **January, Year 13**: Kestrel Energy and Stroud Ledger Works signed a 18-month partnership. `EVT-00948`
+- **January, Year 13**: Kestrel Analog put $300.0K into new capacity for Ambient Timekeeping. `EVT-00958`
+- **January, Year 13**: Kestrel Energy announced Settlement Ledger, a Grid Settlement Ledger product priced at $150. `EVT-00961`
+- **March, Year 13**: Kestrel Energy put $5.00M into new capacity for Settlement Ledger. `EVT-00985`
+- **March, Year 13**: Stroud Ledger Works and Lumen AI signed a 18-month partnership. `EVT-00988`
+- **March, Year 13**: Lumen AI and Stroud Ledger Works signed a 18-month partnership. `EVT-00991`
+- **April, Year 13**: Plainwork Learning put $600.0K into new capacity for Openbook. `EVT-01000`
+- **May, Year 13**: Lumen AI put $5.00M into new capacity for Lumen. `EVT-01007`
+- **May, Year 13**: Kestrel Analog put $4.00M into new capacity for Tickwave. `EVT-01008`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 3 | 100 | September, Year 12: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 12: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | May, Year 13: rejected my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
@@ -133,4 +138,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | June, Year 11 | $1.30B |
 | January, Year 12 | $3.29B |
 | August, Year 12 | $11.36B |
-| December, Year 12 | $18.77B |
+| March, Year 13 | $17.21B |
+| May, Year 13 | $15.71B |

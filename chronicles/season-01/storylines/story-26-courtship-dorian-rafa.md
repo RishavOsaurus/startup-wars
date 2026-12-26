@@ -1,8 +1,8 @@
-# Stroud's Partnership Pursuit of Quillon Hits Rejection
+# Stroud's Pursuit of Quillon Meets Repeated Rejection
 
 **Type:** courtship. **Status:** active. **Began:** June, Year 8.
 
-Rafa Quillon rejected Dorian Stroud's partnership offer on three recorded occasions.
+Dorian Stroud's partnership overtures to Rafa Quillon were turned down, and Stroud also rejected a Quillon noncompete offer.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Quillon Advisory, Stroud Ledger Works
@@ -23,11 +23,12 @@ Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00392`
 - **September, Year 12**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00895`
 - **September, Year 12**: Dorian Stroud rejected Rafa Quillon's noncompete offer. `EVT-00897`
 - **December, Year 12**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00939`
+- **February, Year 13**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00976`
 
 ## Money
 
-- Rafa Quillon: $23.69M when it began, $268.33M at the latest development.
-- Dorian Stroud: $209.54M when it began, $4.39B at the latest development.
+- Rafa Quillon: $23.69M when it began, $232.52M at the latest development.
+- Dorian Stroud: $209.54M when it began, $4.97B at the latest development.
 
 ## Public statements at the time
 

@@ -1,6 +1,6 @@
 # Plainwork Pushes Living Curriculum Graphs Into Market
 
-**Type:** new industry. **Status:** active. **Began:** March, Year 12.
+**Type:** new industry. **Status:** dormant. **Began:** March, Year 12.
 
 Plainwork Learning created the Living Curriculum Graphs category, an Education offshoot, and announced Curriculum Graph Studio priced at $50.
 
