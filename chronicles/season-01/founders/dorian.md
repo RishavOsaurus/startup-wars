@@ -9,58 +9,32 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$3.70B** |
-| Peak | $3.70B |
+| Net worth now | **$5.60B** |
+| Peak | $5.60B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund capacity where payback is under three months, staff in capped stages, and push into empty or hot categories. Keep contracts clean and dated.
-- **Next objective:** Clear Forge and Tallyframe staffing gaps and reach Stock Ledger Suite break-even by Year 12.
-- **How they see themselves:** Still the richest person in the room, and still hungry. Profit is strong, but Rescue carries too much of it. Demand isn't my problem. Execution is.
+- **Strategy, in their words:** Staff operations to match demand, expand capacity where payback is under three months, defend Tallyframe against Lumen, and keep partnerships on verified engine IDs.
+- **Next objective:** Close Tallyframe and Forge staffing gaps by mid-Year 13, then reach Stock Ledger break-even.
+- **How they see themselves:** Still the richest in the room and still hungry. Demand isn't the problem. Execution is, and I'm fixing it.
 
 ## Lessons they recorded
 
-- Never overstate a penalty claim. It costs trust you cannot buy back quickly.
-- Awareness spending only pays once staff can serve the extra demand.
-- Hiring caps are per action. Plan staffing in stages, and check the cap before committing to a large stack.
-- Hiring caps are per action, so the stacking plan has to be staged month by month, with capacity added alongside each stage.
-- Stage hires within the per-action cap, and add capacity in step with each stage.
-- Hiring caps apply per action, so the staffing plan must be staged month by month with capacity added in step.
-- Hiring caps are per action, so staff in stages and add capacity in step. Don't overstate penalty claims.
-- Compare capacity cost per unit against margin per unit before expanding. Forge pays back in under two months at $160 per unit.
-- Capacity cost per unit against margin per unit decides which gap to close first. Auditor at $10 per unit is the cheapest growth.
-- Hiring caps are per action, so stage hires and add capacity alongside each stage. Clean contract IDs and dates prevent disputes.
+- Capacity without operations staff sells nothing. Stage hires and capacity together.
+- Rank growth by capacity cost per unit against margin per unit.
+- An ID the engine can't match is not a contract.
+- Never overstate a penalty. Admitting the mistake costs less than the trust it burns.
+- When a rival enters your market, defend the flagship first.
+- Demand is not the constraint right now. Operations headcount is, and it pays back faster than any capacity spend.
+- Work out the staffing shortfall in workers before hiring: unit demand divided by units per worker gives the real number.
+- Operations headcount limits sales more than capacity does, so check worker shortfalls against actual demand before expanding.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $3.90B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.62B.
 
 ## Key moments
 
-- **July, Year 9**: Stroud Ledger Works put $2.00M into new capacity for Tallyframe. `EVT-00458`
-- **September, Year 9**: Stroud Ledger Works put $7.70M into new capacity for Forge Ledger. `EVT-00470`
-- **September, Year 9**: Stroud Ledger Works put $580.0K into new capacity for Ledger Rescue. `EVT-00472`
-- **September, Year 9**: Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479`
-- **October, Year 9**: A marketing push built on customer trust helped Kestrel Analog win over about 57,441 buyers from Stroud Ledger Works. `EVT-00480`
-- **October, Year 9**: Ines Kaldor took a 5% stake in Stroud Ledger Works out of Dorian Stroud's shares. `EVT-00481`
-- **October, Year 9**: Stroud Ledger Works put $800.0K into new capacity for Forge Ledger. `EVT-00484`
-- **December, Year 9**: Stroud Ledger Works put $600.0K into new capacity for Tallyframe. `EVT-00494`
-- **December, Year 9**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495`
-- **January, Year 10**: Stroud Ledger Works put $1.50M into new capacity for Forge Ledger. `EVT-00510`
-- **January, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00514`
-- **February, Year 10**: Stroud Ledger Works put $1.50M into new capacity for Tallyframe. `EVT-00521`
-- **February, Year 10**: Stroud Ledger Works put $2.00M into new capacity for Forge Ledger. `EVT-00523`
-- **February, Year 10**: Stroud Ledger Works put $600.0K into new capacity for Ledger Rescue. `EVT-00524`
-- **April, Year 10**: An unexpected data breach at Stroud Ledger Works drove away about 225,000 customers. `EVT-00534`
-- **April, Year 10**: Many of those customers moved to Ines Kaldor's Kestrel Analog and to the new Kestrel Energy, whose first product, Daybank, opened to strong demand. `EVT-00536`
-- **April, Year 10**: Stroud Ledger Works put $1.60M into new capacity for Tallyframe. `EVT-00543`
-- **April, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00547`
-- **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
-- **July, Year 10**: Stroud Ledger Works paid a $8.00M dividend. `EVT-00578`
-- **August, Year 10**: Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40. `EVT-00584`
-- **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
-- **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
-- **October, Year 10**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00601`
 - **November, Year 10**: Stroud Ledger Works put $970.0K into new capacity for Ledger Rescue. `EVT-00604`
 - **November, Year 10**: Stroud Ledger Works put $8.00M into new capacity for Forge Ledger. `EVT-00605`
 - **November, Year 10**: Stroud Ledger Works put $2.00M into new capacity for Tallyframe. `EVT-00606`
@@ -82,19 +56,41 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **July, Year 11**: Stroud Ledger Works created an entirely new market category: Inventory Ledger Automation, an offshoot of Manufacturing. `EVT-00685`
 - **August, Year 11**: Stroud Ledger Works put $4.00M into new capacity for Forge Ledger. `EVT-00693`
 - **August, Year 11**: Stroud Ledger Works announced Stock Ledger Suite, a Inventory Ledger Automation product priced at $200. `EVT-00696`
+- **September, Year 11**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-00708`
+- **October, Year 11**: Stroud Ledger Works put $1.50M into new capacity for Tallyframe. `EVT-00715`
+- **October, Year 11**: Stroud Ledger Works put $3.20M into new capacity for Forge Ledger. `EVT-00718`
+- **October, Year 11**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00720`
+- **November, Year 11**: Ines Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%. `EVT-00725`
+- **November, Year 11**: Stroud Ledger Works put $9.60M into new capacity for Forge Ledger. `EVT-00736`
+- **November, Year 11**: Stroud Ledger Works put $450.0K into new capacity for Ledger Rescue. `EVT-00738`
+- **November, Year 11**: Stroud Ledger Works put $1.50M into new capacity for Tallyframe. `EVT-00739`
+- **November, Year 11**: Stroud Ledger Works put $1.00M into new capacity for Auditor Pro. `EVT-00741`
+- **November, Year 11**: Stroud Ledger Works passed $100.00M in monthly revenue. `EVT-00743`
+- **December, Year 11**: Stroud Ledger Works put $2.00M into new capacity for Tallyframe. `EVT-00753`
+- **February, Year 12**: Stroud Ledger Works put $600.0K into new capacity for Ledger Rescue. `EVT-00780`
+- **February, Year 12**: Stroud Ledger Works put $1.30M into new capacity for Tallyframe. `EVT-00782`
+- **February, Year 12**: Stroud Ledger Works put $9.60M into new capacity for Forge Ledger. `EVT-00783`
+- **February, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00787`
+- **March, Year 12**: Stroud Ledger Works put $800.0K into new capacity for Tallyframe. `EVT-00792`
+- **March, Year 12**: Stroud Ledger Works put $1.60M into new capacity for Auditor Pro. `EVT-00794`
+- **March, Year 12**: Stroud Ledger Works put $10.40M into new capacity for Forge Ledger. `EVT-00796`
+- **March, Year 12**: Stroud Ledger Works put $6.40M into new capacity for Stock Ledger Suite. `EVT-00798`
+- **March, Year 12**: Stroud Ledger Works put $300.0K into new capacity for Ledger Rescue. `EVT-00800`
+- **March, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00806`
+- **March, Year 12**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00810`
+- **April, Year 12**: Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation. `EVT-00812`
+- **April, Year 12**: Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation. `EVT-00813`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | August, Year 11: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 3 | 100 | March, Year 12: rejected my noncompete offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
 | [Rafa Quillon](rafa.md) | 100 | 56 | 75 | July, Year 11: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
-
-> “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.” (January, Year 4)
 
 > “This year taught me that capacity wins fights before marketing does. Every dollar of reach needs headroom behind it. Expect me to keep Ledger Rescue ahead of demand and hunt for a second product. Mei-Lin should expect nothing from me but a long memory.” (January, Year 5)
 
@@ -109,6 +105,8 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 > “This year taught me the market rewards whoever keeps capacity ahead of demand, and punishes sloppy paperwork. I'm at $1.49 billion and not slowing down. Expect Forge margins to climb, Rescue to shrink as a share of profit, and me to keep closing the gap at the top.” (January, Year 10)
 
 > “This year taught me demand is easy to find and hard to serve. Staffing and capacity decided everything, so I learned to size them together. Expect Tallyframe pushed past 800K aware buyers, Forge and Rescue fully staffed, and new categories from my breakthroughs. I'll keep taking the room's margin.” (January, Year 11)
+
+> “This year taught me margins are a verdict and staffing is the bottleneck, not demand. Rivals should expect more operators, more capacity, and a hard fight for Tallyframe against Lumen AI. Partnerships only count when the contract IDs match the engine. Watch where the money goes next.” (January, Year 12)
 
 ## Net worth
 
@@ -136,4 +134,5 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | June, Year 10 | $479.70M |
 | December, Year 10 | $1.61B |
 | June, Year 11 | $1.94B |
-| August, Year 11 | $3.70B |
+| December, Year 11 | $2.55B |
+| March, Year 12 | $5.60B |

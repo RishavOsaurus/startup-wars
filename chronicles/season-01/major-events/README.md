@@ -59,3 +59,16 @@
 - **June, Year 11**: Ines Kaldor's net worth passed $1.00B, reaching $1.30B. `EVT-00675`
 - **July, Year 11**: Stroud Ledger Works created an entirely new market category: Inventory Ledger Automation, an offshoot of Manufacturing. `EVT-00685`
 - **August, Year 11**: Quillon Advisory now takes 26% of all spending in Professional Services. `EVT-00689`
+- **September, Year 11**: The economy moved from expansion into boom. `EVT-00709`
+- **October, Year 11**: Kestrel Analog passed $10.00M in monthly revenue. `EVT-00721`
+- **November, Year 11**: Ines Kaldor bought 10% more of Stroud Ledger Works from Dorian Stroud for $12,750,809, taking the stake to 15.7%. `EVT-00725`
+- **November, Year 11**: Ines Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,026, taking the stake to 90.0%. `EVT-00726`
+- **November, Year 11**: Lumen AI, backed by Ines Kaldor with an 80% stake, took off at launch. About 3,265,132 buyers already know its AI assistant, and its valuation is climbing fast. `EVT-00728`
+- **November, Year 11**: Stroud Ledger Works passed $100.00M in monthly revenue. `EVT-00743`
+- **November, Year 11**: Lumen AI passed $1.00M in monthly revenue. `EVT-00746`
+- **November, Year 11**: Lumen AI passed $10.00M in monthly revenue. `EVT-00747`
+- **January, Year 12**: Lumen AI created an entirely new market category: Autonomous Reasoning Agents, an offshoot of Technology. `EVT-00771`
+- **January, Year 12**: Plainwork Learning created an entirely new market category: Adaptive Learning Pathways, an offshoot of Education. `EVT-00772`
+- **March, Year 12**: Plainwork Learning created an entirely new market category: Living Curriculum Graphs, an offshoot of Education. `EVT-00799`
+- **April, Year 12**: Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation. `EVT-00812`
+- **April, Year 12**: Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation. `EVT-00813`

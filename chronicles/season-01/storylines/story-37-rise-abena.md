@@ -1,8 +1,8 @@
-# The Rise of Abena Solheim
+# Abena Solheim Climbs Past $100.00M Net Worth
 
-**Type:** ascent. **Status:** active. **Began:** April, Year 11.
+**Type:** ascent. **Status:** dormant. **Began:** April, Year 11.
 
-Abena Solheim's net worth passed $100.0K, $1.00M and $10.00M, reaching $58.22M from a $0 start to the period.
+Abena Solheim's net worth passed $1.00M and $10.00M before passing $100.00M to reach $129.51M.
 
 **Founders:** [Abena Solheim](../founders/abena.md)
 **Companies:** none

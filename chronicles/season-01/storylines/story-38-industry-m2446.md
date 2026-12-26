@@ -1,8 +1,8 @@
-# Stroud Ledger Works invents Inventory Ledger Automation
+# Stroud Ledger Works Invents Inventory Ledger Automation
 
 **Type:** new industry. **Status:** active. **Began:** July, Year 11.
 
-Stroud Ledger Works created an entirely new market category: Inventory Ledger Automation, an offshoot of Manufacturing.
+Stroud Ledger Works created the Inventory Ledger Automation category, an offshoot of Manufacturing, and then announced Stock Ledger Suite priced at $200.
 
 **Founders:** [Dorian Stroud](../founders/dorian.md)
 **Companies:** Stroud Ledger Works

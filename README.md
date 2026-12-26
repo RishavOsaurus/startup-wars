@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $3.70B | Stroud Ledger Works |
-| 2 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $2.10B | Plainwork Learning, Kestrel Analog, Kestrel Energy |
-| 3 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $546.42M | Quillon Advisory |
-| 4 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $296.31M | none |
-| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $41.7K | Achterberg Learning |
+| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $5.60B | Stroud Ledger Works |
+| 2 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $4.45B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI |
+| 3 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $688.07M | Quillon Advisory |
+| 4 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $154.14M | Quietline Media |
+| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $41.3K | Achterberg Learning |
 
 | | |
 |---|---|
-| Simulated date | August, Year 11 (128 months completed) |
-| Real time elapsed | 2h 01m 04s |
-| Real time remaining | 0h 28m 55s |
-| Active companies | 6 of 6 founded |
-| Total economic output | $2.29B |
-| Latest major event | Quillon Advisory now takes 26% of all spending in Professional Services. `EVT-00689` |
-| Last update | 2026-12-26T17:40:57.408Z |
+| Simulated date | March, Year 12 (135 months completed) |
+| Real time elapsed | 2h 08m 49s |
+| Real time remaining | 0h 21m 10s |
+| Active companies | 8 of 8 founded |
+| Total economic output | $4.17B |
+| Latest major event | Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation. `EVT-00813` |
+| Last update | 2026-12-26T17:48:42.740Z |
 
-**Storylines:** [Stroud and Kaldor's Kestrel Partnership Runs Full Term](chronicles/season-01/storylines/story-31-ties-dorian-ines.md) · [Rafa Quillon and Mei-Lin Achterberg Do Business](chronicles/season-01/storylines/story-32-ties-meilin-rafa.md) · [Ines Kaldor Takes Control of Plainwork Learning](chronicles/season-01/storylines/story-36-takeover-abena-ines.md) · [The Rise of Abena Solheim](chronicles/season-01/storylines/story-37-rise-abena.md) · [Stroud Ledger Works invents Inventory Ledger Automation](chronicles/season-01/storylines/story-38-industry-m2446.md) · [Quillon Advisory takes over Professional Services](chronicles/season-01/storylines/story-39-monopoly-services-c3.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Kaldor Buys 20% of Plainwork from Solheim](chronicles/season-01/storylines/story-41-ties-abena-ines.md) · [Lumen AI invents Autonomous Reasoning Agents](chronicles/season-01/storylines/story-42-industry-m2598.md) · [Plainwork Learning invents Adaptive Learning Pathways](chronicles/season-01/storylines/story-43-industry-m2600.md) · [Plainwork Learning invents Living Curriculum Graphs](chronicles/season-01/storylines/story-44-industry-m2648.md) · [Stroud Ledger Works takes over Ledger Audit Automation](chronicles/season-01/storylines/story-45-monopoly-m2199-c5.md) · [Stroud Ledger Works takes over Inventory Ledger Automation](chronicles/season-01/storylines/story-46-monopoly-m2446-c5.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-014](chronicles/season-01/updates/update-014.md) · [update-015](chronicles/season-01/updates/update-015.md) · [update-016](chronicles/season-01/updates/update-016.md) · [update-017](chronicles/season-01/updates/update-017.md) · [update-018](chronicles/season-01/updates/update-018.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-015](chronicles/season-01/updates/update-015.md) · [update-016](chronicles/season-01/updates/update-016.md) · [update-017](chronicles/season-01/updates/update-017.md) · [update-018](chronicles/season-01/updates/update-018.md) · [update-019](chronicles/season-01/updates/update-019.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

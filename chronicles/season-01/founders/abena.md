@@ -9,37 +9,33 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$296.31M** |
+| Net worth now | **$154.14M** |
 | Peak | $296.31M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Rebuild through engine-verified, written terms. Keep reserves, enter hot markets only once cash flow steadies, and rely on reliable partners.
-- **Next objective:** Get the Plainwork partnership replacement confirmed on the engine, with matching IDs and end dates.
-- **How they see themselves:** Small and rebuilding, with a clean record and one reliable partner. The product must earn its place before the rest follows.
+- **Strategy, in their words:** Grow Quietline Pass on verified awareness and steady quality. Expand only where demand is clear. Keep Mei-Lin close and document every term in writing.
+- **Next objective:** Confirm k2606 dates on both ledgers, then post a non-overlapping replacement offer to Mei-Lin.
+- **How they see themselves:** Small in reach, large in reserves, and strict about what I will sign. Quietline Pass has to earn its place before anything else follows.
 
 ## Lessons they recorded
 
-- Fixed overhead drains cash even with no staff, so review recurring costs before cutting R&D.
-- Borrow in small amounts at the runway threshold, not after cash turns critical.
-- Borrow at the runway threshold, not after cash turns critical. Loan minimum is $500.
-- Send a counterparty my company ID and the exact contract end date before renewal, so both ledgers match.
-- Check end dates against the engine contract, not the counterparty's ledger.
-- Verify contract IDs and end dates against the engine before any renewal, and confirm them with counterparties in writing.
-- Confirm whether a new term replaces an existing contract before filing, so the ledgers don't double up.
-- Confirm who controls a company before promising to sign for it, and check whether a renewal replaces the existing contract before filing.
-- Don't cite an offer ID as existing until the engine shows it; o2143 was never confirmed on either ledger.
-- Only cite offer IDs the engine shows. Confirm controller and replacement status before any filing.
+- Cite only offer IDs the engine shows.
+- Confirm who controls a company before promising any signature.
+- Written, checkable terms beat verbal assurances.
+- Keep a cash reserve; launches take longer than planned.
+- A reliable partner is worth more than a fast one.
+- Show the engine's IDs and terms before anyone is asked to sign.
+- Confirm each offer ID and its dates on both engines before treating a deal as signed.
+- Offers without a start-date field can overlap live contracts, so check the dates on both engines before posting.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $986.00M.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.45B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $971.9K.
 
 ## Key moments
 
-- **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
-- **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
-- **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
 - **September, Year 1**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00038`
 - **September, Year 1**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00042`
 - **January, Year 2**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00067`
@@ -82,19 +78,20 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **April, Year 11**: Abena Solheim's net worth passed $1.00M, reaching $58.22M. `EVT-00654`
 - **April, Year 11**: Abena Solheim's net worth passed $10.00M, reaching $58.22M. `EVT-00655`
 - **May, Year 11**: Abena Solheim's net worth passed $100.00M, reaching $129.51M. `EVT-00666`
+- **November, Year 11**: Ines Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,026, taking the stake to 90.0%. `EVT-00726`
+- **November, Year 11**: Abena Solheim founded Quietline Media in Entertainment with $1.20M, planning to sell Quietline Pass at $15. `EVT-00732`
+- **January, Year 12**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-00774`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -56 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -38 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 28 | 75 | April, Year 11: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 67 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 25 | 90 | February, Year 12: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 86 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (January, Year 4)
 
 > “This year taught me that a falling number can still mean a year of keeping promises. My net worth is down to $4,074, and I won't hide it. Expect slow, checked growth from me: written terms, no settlements without engine records, and Tutor Circles grown from profit, not hype.” (January, Year 5)
 
@@ -109,6 +106,8 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 > “This year taught me that a clean record earns trust slowly and cash runs out quickly. Tutor Circles still has to earn its place, and my lost net worth is the price of spending on reach before the product was ready. Next year I'll raise quality first, then spend on marketing. Rivals should expect me to keep my word and to read every contract before I sign.” (January, Year 10)
 
 > “This year taught me that a product must prove demand before I spend on reach, and that cash runs out faster than expected. Rivals should expect patience from me, and written terms they can check.” (January, Year 11)
+
+> “This year taught me that a deal is only as good as the record it's written on. I held filings until the ledgers matched, which cost time but kept my word intact. Rivals should expect slower announcements and fewer surprises from me. Quietline Pass will earn its place one verified sale at a time, and I'll keep my reserve while I build it.” (January, Year 12)
 
 ## Net worth
 
@@ -136,4 +135,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | June, Year 10 | $0 |
 | December, Year 10 | $0 |
 | June, Year 11 | $210.03M |
-| August, Year 11 | $296.31M |
+| December, Year 11 | $125.68M |
+| March, Year 12 | $154.14M |

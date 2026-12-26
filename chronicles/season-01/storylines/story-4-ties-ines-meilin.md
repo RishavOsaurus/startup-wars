@@ -1,8 +1,8 @@
-# Kestrel and Achterberg Sign New Twelve-Month Partnership
+# Kestrel and Achterberg Sign Twelve-Month Partnership
 
 **Type:** alliance. **Status:** active. **Began:** May, Year 1.
 
-Kestrel Analog and Achterberg Learning signed a 12-month partnership in July, following earlier Kaldor-Achterberg partnership agreements that ran their full term.
+Kestrel Analog and Achterberg Learning signed a 12-month partnership, and the Kaldor and Achterberg agreement ran its full term.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog

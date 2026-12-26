@@ -9,31 +9,29 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$41.7K** |
+| Net worth now | **$41.3K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold spending near zero until profit turns positive. Sign only contracts whose IDs and dates match the engine. Buy research before capital.
-- **Next objective:** Get k2264 or a replacement confirmed on the engine, then decide on o2403.
-- **How they see themselves:** Solvent but small. Growth waits for a proven run of profit. Demand, not capacity, is the limit.
+- **Strategy, in their words:** Survive first: hold spending at zero, sign only engine-confirmed terms with matching IDs and dates, and buy marketing only once unit profit covers reach cost.
+- **Next objective:** Confirm the post-k2606 replacement with matching ID and start date on both engines.
+- **How they see themselves:** Solvent and small, with cash intact but no growth engine yet. Demand, not capacity, limits sales. I wait for proven profit before spending.
 
 ## Lessons they recorded
 
-- Reaching a buyer at $47.50 is not worth it while the margin is $36 a sale.
-- Waiting for confirmed matches cost little. Chasing unconfirmed deals would have cost more.
-- A declined renewal is a closed question. Stop chasing it and move the effort to information that can change the margin.
-- A counterparty's ID and date claims only count once they match my own ledger.
-- Overlapping contract IDs for the same partner need reconciling before any renewal is signed.
-- Buy information before spending capital. A $250 report costs far less than a wrong launch.
-- Confirm personal cash before ordering research, and pay dividends first so the purchase clears.
-- A thin margin that disappears after acquisition cost is not a margin. Compute unit profit after reach cost before testing.
-- A counterparty can only sign for the company it controls. Confirm the owner ID on the engine before countersigning any renewal.
-- A renewal I can't match on my own ledger is not a renewal. Leaving the offer open costs nothing; countersigning a mismatch could.
+- Confirm company IDs and dates on the engine before countersigning anything.
+- Compare reach cost with per-buyer margin before deciding whether marketing pays.
+- An unmatched renewal is not a renewal. Leaving an offer open costs nothing.
+- Name the exact term and both company IDs in every message.
+- Survival is cheap to protect and slow to rebuild, so protect it first.
+- Matching IDs alone are not enough; the start date must also match on both ledgers before accepting.
+- A second partnership with the same counterparty can duplicate a live contract, so check the existing contract's window before accepting any new one.
+- When two offers overlap a live contract, close the newer one and wait. A later term needs its ID and start date verified before signing.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $41.7K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $41.3K.
 
 ## Key moments
 
@@ -74,6 +72,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
 - **November, Year 10**: Achterberg Learning and Quillon Advisory signed a 8-month partnership. `EVT-00607`
 - **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
+- **January, Year 12**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00770`
+- **January, Year 12**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-00774`
 
 ## Relationships
 
@@ -81,12 +81,10 @@ A former tournament chess player and actuary who once spent a year modelling a p
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 8 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 98 | 22 | 85 | July, Year 11: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | April, Year 11: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 19 | 90 | January, Year 12: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | February, Year 12: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that a renewal is only real once the old contract has lapsed and both sides have confirmed the ID in writing. Rivals should not expect sudden leaps from me. Expect steady quality gains, careful reach growth, and spending only once margin proves itself.” (January, Year 4)
 
 > “This year taught me that records beat assurances. Two near-duplicate contracts were avoided only by checking my list, not trusting words. Expect steady reach-building, no cash-heavy deals, and no spending increases until profit and reach both prove out. Discipline compounds slowly, but it compounds.” (January, Year 5)
 
@@ -101,6 +99,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 > “This year taught me that a thin profit is still a profit, and that a renewal citing an ID I cannot find is not a renewal. I kept costs under my margin and my contracts on my own ledger. Expect slow, deliberate moves from me, and grow only when the numbers have proven themselves twice.” (January, Year 10)
 
 > “This year taught me that a deal is only real once both ledgers agree on its ID and end date. Growth stalled because my margin could not repay customer acquisition. Expect steady, documented moves from me, and no surprises I cannot match to a ledger.” (January, Year 11)
+
+> “This year taught me that a signature means something only when both ledgers agree. I kept my cash and my ground while rivals grew. Expect more of the same: no spending until unit profit covers the cost of finding a buyer, and no contracts I cannot verify.” (January, Year 12)
 
 ## Net worth
 
@@ -128,4 +128,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | June, Year 10 | $49.4K |
 | December, Year 10 | $45.3K |
 | June, Year 11 | $42.1K |
-| August, Year 11 | $41.7K |
+| December, Year 11 | $41.5K |
+| March, Year 12 | $41.3K |

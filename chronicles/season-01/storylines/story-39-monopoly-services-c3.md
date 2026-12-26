@@ -1,8 +1,8 @@
-# Quillon Advisory takes over Professional Services
+# Quillon Advisory Takes 26% of Professional Services
 
 **Type:** monopoly. **Status:** active. **Began:** August, Year 11.
 
-Quillon Advisory now takes 26% of all spending in Professional Services.
+Quillon Advisory now takes 26% of all spending in Professional Services, the single largest claim on that market in the record.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md)
 **Companies:** Quillon Advisory

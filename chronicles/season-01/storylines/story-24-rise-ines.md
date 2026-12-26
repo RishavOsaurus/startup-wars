@@ -1,8 +1,8 @@
-# Kaldor Passes $100.00M in Net Worth
+# Kaldor Clears $1.00B in Net Worth Milestone
 
 **Type:** ascent. **Status:** active. **Began:** November, Year 7.
 
-Ines Kaldor's net worth passed $1.00M, $10.00M and then $100.00M, reaching $115.23M in July and ranking second at $137.98M.
+Ines Kaldor's net worth passed $100.00M reaching $115.23M before passing $1.00B to reach $1.30B.
 
 **Founders:** [Ines Kaldor](../founders/ines.md)
 **Companies:** none

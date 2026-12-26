@@ -9,41 +9,32 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$546.42M** |
-| Peak | $589.82M |
+| Net worth now | **$688.07M** |
+| Peak | $688.07M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Staff and market to effective operator output, never headcount. Sign only verified, non-overlapping partnerships. Grow Deal Desk toward demand while protecting trust.
-- **Next objective:** Reach 190K effective monthly Deal Desk units by early Year 12.
-- **How they see themselves:** Sharper and steadier now. Contracts are on the engine, operations are under control, and Dorian is still the number to beat.
+- **Strategy, in their words:** Keep operators ahead of demand, raise awareness to fill capacity, and sign only engine-verified paper with matched IDs.
+- **Next objective:** Lift awareness toward half of the buyer pool and clear the unmet backlog by mid Year 12.
+- **How they see themselves:** Sharper and steadier. Capacity is ahead of demand, operations are under control, and I'm still hunting Dorian's number.
 
 ## Lessons they recorded
 
-- Check operator count against demand before the month closes.
-- Admit mistakes quickly; a broken contract you own costs less than a dispute you hide.
-- A message about a contract is not the contract. Compare IDs and end dates on the engine before anyone signs again.
-- Demand that outruns operators is lost revenue, but marketing that outruns operators is also wasted, so pace the two together.
-- Junior operators deliver about 38 units a month, not 45, so staffing must be planned on effective output.
-- Demand outruns output when juniors deliver 38 units, not 45, so staffing has to follow effective output, not headcount.
-- Demand that outruns operators is lost revenue, so staff from effective output, not headcount. Verify IDs before every signature.
-- A rival's renewal can duplicate a contract you already hold, doubling penalty exposure. Check overlaps before accepting.
-- Renewals can duplicate contracts already held. Check overlaps on the engine before accepting anything.
-- Demand beyond effective output is lost, and marketing beyond output is wasted. Pace hiring and marketing together.
+- Capacity, not marketing, is the binding limit. Expand equipment before demand goes unserved.
+- Verify every contract ID on the engine before signing or citing anything.
+- A handshake is a rumour; paper is a contract.
+- Renewals can duplicate contracts you already hold. Check overlaps first.
+- Own your mistakes in public. It costs less than hiding them.
+- After fixing equipment, operations became the bottleneck. Check the binding constraint every month.
+- Verify both contract IDs on both ledgers before treating any offer as settled. The engine is the record, not the message.
+- When demand is the constraint, spend on reach before adding capacity, and keep renewals on hold until both ledgers agree.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $1.43B.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $1.81B.
 
 ## Key moments
 
-- **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
-- **December, Year 5**: Rafa Quillon's net worth passed $1.00M, reaching $1.07M. `EVT-00257`
-- **January, Year 6**: Quillon Advisory passed $100.0K in monthly revenue. `EVT-00265`
-- **February, Year 6**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00269`
-- **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
-- **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
-- **January, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00304`
 - **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
 - **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
 - **June, Year 7**: Rafa Quillon's net worth passed $10.00M, reaching $12.54M. `EVT-00330`
@@ -82,19 +73,24 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **May, Year 11**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00664`
 - **July, Year 11**: Quillon Advisory put $900.0K into new capacity for Deal Desk Retainer. `EVT-00676`
 - **August, Year 11**: Quillon Advisory now takes 26% of all spending in Professional Services. `EVT-00689`
+- **September, Year 11**: Quillon Advisory put $450.0K into new capacity for Deal Desk Retainer. `EVT-00703`
+- **October, Year 11**: Quillon Advisory put $750.0K into new capacity for Deal Desk Retainer. `EVT-00716`
+- **November, Year 11**: Quillon Advisory put $400.0K into new capacity for Deal Desk Retainer. `EVT-00734`
+- **December, Year 11**: Quillon Advisory put $480.0K into new capacity for Deal Desk Retainer. `EVT-00750`
+- **January, Year 12**: Quillon Advisory put $2.00M into new capacity for Deal Desk Retainer. `EVT-00768`
+- **January, Year 12**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00770`
+- **March, Year 12**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00803`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 11: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -79 | 91 | 35 | July, Year 11: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | July, Year 11: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 12: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -100 | 91 | 35 | July, Year 11: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 12: we agreed a partnership deal |
 | [Abena Solheim](abena.md) | 100 | 1 | 100 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.” (January, Year 4)
 
 > “This year taught me that being underestimated is a head start, but only if you deliver on written promises. Quillon's profits are real now. Dorian's ahead, sure. Expect me to move faster, hire sooner, and stop waiting on perfect terms. Watch quality hit 50 by March.” (January, Year 5)
 
@@ -109,6 +105,8 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 > “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.” (January, Year 10)
 
 > “This year taught me that being underestimated is useful, but only paper keeps you in the game. Demand has to be staffed before it arrives. Dorian is still ahead, and I intend to close that gap through clean contracts and capacity that keeps pace with demand.” (January, Year 11)
+
+> “This year taught me that a handshake is a rumour and paper is a contract. Capacity beats hype, and every ID gets checked on the engine before I sign. Expect Deal Desk to keep growing and my signatures to come slower, but with receipts. Dorian, I'm still watching the gap between us.” (January, Year 12)
 
 ## Net worth
 
@@ -136,4 +134,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | June, Year 10 | $393.84M |
 | December, Year 10 | $315.45M |
 | June, Year 11 | $480.66M |
-| August, Year 11 | $546.42M |
+| December, Year 11 | $534.89M |
+| March, Year 12 | $688.07M |
