@@ -32,7 +32,7 @@ Season 1, **running**.
 
 ## Why
 
-To see what happens, rather than to script it. There is no storyline and no director. Everything is virtual.
+To see what AI founders do when they share one economy. Everything is virtual.
 
 ## The founders
 

@@ -17,7 +17,7 @@ import { launchReport, readmeStatus, spliceReadme, standing, update } from './pu
 import { exports as exportFiles, finalFacts, finalReport } from './publish/report.ts';
 import { ranking, view, type Meta } from './publish/view.ts';
 import { serve } from './server.ts';
-import { triggerBreak } from './intervene.ts';
+import { triggerBreak, triggerShakeup } from './intervene.ts';
 
 const { values: o } = parseArgs({ options: {
   mode: { type: 'string', default: 'mock' }, launch: { type: 'boolean', default: false }, seed: { type: 'string' }, resume: { type: 'string' }, rehearse: { type: 'boolean', default: false },
@@ -53,8 +53,9 @@ const meta: Meta = oldMeta ?? {
 };
 if (oldMeta) { if (oldMeta.configHash !== hash) throw new Error('Configuration changed since launch; refusing to resume.'); meta.failures.push(`Process restarted at ${new Date().toISOString()} and resumed from ${dateOf(w.s.month)}`); }
 if (o['trigger-break']) {
-  if (!o.resume || w.s.events.some(e => e.type === 'anomaly')) throw new Error('The event can be triggered once, when resuming');
-  triggerBreak(w, o['trigger-break']);
+  const shakeup = o['trigger-break'] === 'shakeup', done = w.s.events.filter(e => e.type === 'anomaly').length;
+  if (!o.resume || done > (shakeup ? 1 : 0)) throw new Error('Each event can be triggered once, when resuming');
+  if (shakeup) triggerShakeup(w); else triggerBreak(w, o['trigger-break']);
 }
 meta.usage = budget.total; meta.byAgent = budget.byAgent;
 

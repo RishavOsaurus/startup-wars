@@ -13,3 +13,30 @@ export function triggerBreak(w: World, founderId: string): void {
   w.event('anomaly', 3, `${p.name} by ${c.name} unexpectedly went viral after a research breakthrough, just as interest in ${m.name} surged. About 20,000 new buyers now know it.`, [founderId], [c.id], { market: m.id });
   w.revalue();
 }
+
+/** Second one-off event set, applied with --trigger-break shakeup. Moves no money. Founders still choose how to respond. */
+export function triggerShakeup(w: World): void {
+  const top = (id: string) => w.owned(id).sort((a, b) => b.valuation - a.valuation)[0];
+  const ines = top('ines'), dorian = top('dorian'), rafa = top('rafa'), p = ines?.products.find(x => x.active);
+  if (!ines || !dorian || !rafa || !p) throw new Error('Ines, Dorian and Rafa each need an active company');
+  const m = w.s.markets[p.market]!;
+  p.awareness = clamp(p.awareness + 60_000 / (m.size / m.refPrice), 0, 0.98);
+  p.quality = clamp(p.quality + 20, 5, 98);
+  ines.reputation = clamp(ines.reputation + 20, 0, 100);
+  ines.breakthroughs++;
+  w.event('anomaly', 3, `Glowing reviews put ${p.name} by ${ines.name} in front of about 60,000 new buyers.`, ['ines'], [ines.id], { market: m.id });
+
+  dorian.reputation = clamp(dorian.reputation - 10, 0, 100);
+  for (const x of dorian.products) if (x.active) { x.quality = clamp(x.quality - 5, 5, 98); x.awareness *= 0.92; }
+  w.event('anomaly', 2, `A service outage at ${dorian.name} dented its reputation and product quality.`, ['dorian'], [dorian.id]);
+
+  const between = (a: string, b: string) => w.s.contracts.filter(k => k.status === 'active' && k.kind === 'partnership' && ((k.a === a && k.b === b) || (k.a === b && k.b === a)));
+  for (const k of between('dorian', 'rafa')) k.status = 'void';
+  for (const [a, b] of [['dorian', 'rafa'], ['rafa', 'dorian']] as const) w.relate(a, b, -90, 60, -60, 'fell out over shared clients');
+  w.event('anomaly', 3, `A dispute over shared clients split ${dorian.name} and ${rafa.name}, and any partnership between them ended.`, ['dorian', 'rafa'], [dorian.id, rafa.id]);
+
+  for (const [a, b] of [['ines', 'rafa'], ['rafa', 'ines']] as const) w.relate(a, b, 60, -40, 40, 'our companies became partners');
+  if (!between('ines', 'rafa').length) w.s.contracts.push({ id: w.id('k'), kind: 'partnership', a: 'ines', b: 'rafa', companyA: ines.id, companyB: rafa.id, market: null, startMonth: w.s.month, endMonth: w.s.month + 24, penalty: 0, outstanding: 0, monthly: 0, rate: 0, missed: 0, status: 'active' });
+  w.event('partnership', 3, `${ines.name} and ${rafa.name} became partners for 24 months.`, ['ines', 'rafa'], [ines.id, rafa.id], { months: 24 });
+  w.revalue();
+}
