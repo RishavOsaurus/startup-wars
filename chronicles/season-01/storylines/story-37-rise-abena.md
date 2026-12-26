@@ -1,6 +1,6 @@
 # Abena Solheim Climbs Past $1.00B Net Worth
 
-**Type:** ascent. **Status:** active. **Began:** April, Year 11.
+**Type:** ascent. **Status:** dormant. **Began:** April, Year 11.
 
 Abena Solheim's net worth passed $1.00B in September to reach $1.24B, after earlier passing $10.00M and $100.00M.
 

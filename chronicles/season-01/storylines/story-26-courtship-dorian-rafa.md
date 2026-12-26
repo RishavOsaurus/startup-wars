@@ -24,11 +24,13 @@ Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00392`
 - **September, Year 12**: Dorian Stroud rejected Rafa Quillon's noncompete offer. `EVT-00897`
 - **December, Year 12**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00939`
 - **February, Year 13**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00976`
+- **August, Year 13**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-01053`
+- **September, Year 13**: Rafa Quillon rejected Dorian Stroud's noncompete offer. `EVT-01074`
 
 ## Money
 
-- Rafa Quillon: $23.69M when it began, $232.52M at the latest development.
-- Dorian Stroud: $209.54M when it began, $4.97B at the latest development.
+- Rafa Quillon: $23.69M when it began, $1.61B at the latest development.
+- Dorian Stroud: $209.54M when it began, $5.13B at the latest development.
 
 ## Public statements at the time
 

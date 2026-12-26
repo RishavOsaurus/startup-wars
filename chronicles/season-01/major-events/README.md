@@ -94,3 +94,16 @@
 - **April, Year 13**: Stroud Ledger Works now takes 28% of all spending in Professional Services. `EVT-00996`
 - **May, Year 13**: Quietline Media passed $100.00M in monthly revenue. `EVT-01011`
 - **June, Year 13**: Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. `EVT-01012`
+- **June, Year 13**: Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018. `EVT-01015`
+- **June, Year 13**: Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838. `EVT-01016`
+- **June, Year 13**: Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it. `EVT-01017`
+- **June, Year 13**: Ines Kaldor put $131,967,356 more into Lumen AI, taking the stake to 81.0%. `EVT-01018`
+- **June, Year 13**: A wave of new customers lifted Lumen AI, Quietline Media, Stroud Ledger Works and Quillon Advisory at once. `EVT-01019`
+- **July, Year 13**: Lumen AI now takes 30% of all spending in Technology. `EVT-01029`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Ledger Oracle, an offshoot of Technology. `EVT-01032`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Autonomous Grid Ledgers, an offshoot of Energy. `EVT-01035`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Deal Ledger Engines, an offshoot of Professional Services. `EVT-01037`
+- **July, Year 13**: Rafa Quillon's net worth passed $1.00B, reaching $1.21B. `EVT-01048`
+- **September, Year 13**: Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger. `EVT-01061`
+- **September, Year 13**: Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents. `EVT-01062`
+- **November, Year 13**: Stroud Ledger Works now takes 44% of all spending in Ledger Oracle. `EVT-01086`

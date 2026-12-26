@@ -9,37 +9,36 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.27B** |
+| Net worth now | **$353.32M** |
 | Peak | $1.70B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Quillon-style Quietline Pass with operations ahead of demand, keep marketing near 15% of revenue, hold price for trust, and sign only contracts both ledgers confirm.
-- **Next objective:** Get Mei-Lin to sign o2891 once both ledgers match on terms and dates.
+- **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, funded moderately and priced for loyalty. Sign only contracts both ledgers confirm, and say plainly what I cannot verify.
+- **Next objective:** Clear Counterline's operations bottleneck and lift awareness toward the demand it is turning away.
 - **How they see themselves:** Still small in reach but well reserved, and stricter than ever about what I sign. Quietline Pass must earn its place before anything else follows.
 
 ## Lessons they recorded
 
-- Hire operations staff before adding equipment; idle capacity earns nothing.
-- Scale marketing with revenue; a small budget for a large product wastes it.
-- Reconcile contracts on both engines before posting anything new.
-- Juniors give more output per payroll dollar than experts at current pay.
 - Trust compounds; broken promises cost more than they save.
 - Message the exact terms before posting a binding offer, so both engines reconcile cleanly.
 - Juniors give more output per payroll dollar than experts, so I should hire them to clear the operations bottleneck.
 - Scale operations ahead of a sold-out product; capacity is not the limit when sales trail demand.
 - Juniors give more output per payroll dollar than experts at current pay, so hire them to clear the operations bottleneck while sales trail demand.
 - Clearing the operations bottleneck is cheap relative to margin, but I must be honest about what my ledger can and cannot certify.
+- A reply cut off mid-sentence costs trust; restate in full rather than assume what was meant.
+- Say what my ledger cannot verify rather than guess at IDs I don't hold.
+- When demand is the constraint and awareness is tiny, marketing is the lever, not capacity. Check the limiting factor before adding anything else.
+- When a product sells out with thin awareness, fix operations first and then spend on marketing up to its efficiency ceiling, not beyond it.
 
 ## Companies
 
 - **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $1.96B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.90B.
+- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $19.16M.
 
 ## Key moments
 
-- **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
-- **March, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
 - **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
 - **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
@@ -83,12 +82,14 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **March, Year 13**: Quillon Advisory and Quietline Media signed a 12-month partnership. `EVT-00990`
 - **May, Year 13**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-01004`
 - **May, Year 13**: Quietline Media passed $100.00M in monthly revenue. `EVT-01011`
+- **June, Year 13**: Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it. `EVT-01017`
+- **June, Year 13**: Abena Solheim founded Counterline Retail in Retail with $25.00M, planning to sell Counterline Basket at $60. `EVT-01021`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -50 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -59 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 13: accepted my partnership offer |
 | [Rafa Quillon](rafa.md) | 100 | 22 | 75 | March, Year 13: we agreed a partnership deal |
@@ -137,4 +138,4 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | January, Year 12 | $134.78M |
 | August, Year 12 | $738.29M |
 | March, Year 13 | $1.11B |
-| May, Year 13 | $1.27B |
+| October, Year 13 | $353.32M |

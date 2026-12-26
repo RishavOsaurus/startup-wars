@@ -5,7 +5,7 @@
 Quillon Advisory and Kestrel Analog signed a 12-month partnership, and the Kaldor and Quillon agreement ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
-**Companies:** Kestrel Analog, Quillon Advisory, Plainwork Learning
+**Companies:** Kestrel Analog, Quillon Advisory, Plainwork Learning, Lumen AI
 
 ## How it began
 
@@ -28,11 +28,13 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **March, Year 12**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00803`
 - **March, Year 12**: The partnership agreement between Rafa Quillon and Ines Kaldor ran its full term. `EVT-00811`
 - **March, Year 13**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00994`
+- **June, Year 13**: Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018. `EVT-01015`
+- **July, Year 13**: Lumen AI and Quillon Advisory signed a 12-month partnership. `EVT-01030`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $17.21B at the latest development.
-- Rafa Quillon: $5,476 when it began, $232.59M at the latest development.
+- Ines Kaldor: $3,088 when it began, $23.34B at the latest development.
+- Rafa Quillon: $5,476 when it began, $1.21B at the latest development.
 
 ## Public statements at the time
 

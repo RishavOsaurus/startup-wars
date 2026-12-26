@@ -9,60 +9,38 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$15.71B** |
-| Peak | $18.77B |
+| Net worth now | **$19.81B** |
+| Peak | $26.17B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Ride Plainwork and Lumen margins into Daybank and new categories. Close ops and capacity gaps in waves. Verify every contract ID on my engine before signing. Grow Grid Settlement Ledger.
-- **Next objective:** Get Rafa's partnership offer ID on my engine and accepted.
+- **Strategy, in their words:** Keep ops staffing matched to demand across Lumen, Quietline and Kestrel. Grow Lumen Agents and Ledger Intelligence. Verify every offer ID on my own engine before renewing.
+- **Next objective:** Reach full ops coverage at Kestrel Analog and Lumen by early Year 14.
 - **How they see themselves:** Still restless, but I respect margins now. Profit funds the big bets, and I verify every contract ID before I sign.
 
 ## Lessons they recorded
 
-- Unmet demand pays back ops hires within weeks, so hire in waves.
-- Per-action hiring caps mean ramps must be split across months.
-- Never renew a partnership on contract IDs I cannot see on my own engine.
-- Ops staffing, not capital, was the real ceiling on growth.
 - Unverified deals wait; patience costs less than a dispute.
 - An uncontested market I invent still needs marketing before the first sale.
 - A readback that matches on his side doesn't count until I see the same offer ID on my engine.
 - Asking a rival to read back an ID I can't see gets me nothing. Making the offer myself means I own the ID.
 - When I own the offer ID myself, I can verify it directly instead of waiting on someone else's readback.
 - I own an offer ID only once I make it myself, and only then can I verify it directly.
+- Demand that goes unserved is lost revenue; staff and capacity follow demand, not the other way round.
+- An ID matching on both ledgers counts once I've checked it on my own engine. Demand I can't serve is wasted margin.
+- Set\_budgets is company-wide, while campaigns target one product. Use campaigns for product-specific awareness gaps.
+- Unserved demand is the cheapest revenue I have. Check ops coverage before chasing new markets.
 
 ## Companies
 
 - **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.06B.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $4.75B.
-- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $2.58B.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.49B.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $5.24B.
+- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $7.21B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.90B.
 
 ## Key moments
 
-- **February, Year 12**: Lumen AI put $20.00M into new capacity for Lumen. `EVT-00784`
-- **February, Year 12**: Lumen AI announced Lumen Agents, a Autonomous Reasoning Agents product priced at $40. `EVT-00786`
-- **February, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00787`
-- **March, Year 12**: Plainwork Learning created an entirely new market category: Living Curriculum Graphs, an offshoot of Education. `EVT-00799`
-- **March, Year 12**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00803`
-- **March, Year 12**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-00806`
-- **April, Year 12**: Kestrel Analog put $1.00M into new capacity for Tickwave. `EVT-00822`
-- **April, Year 12**: Plainwork Learning announced Curriculum Graph Studio, a Living Curriculum Graphs product priced at $50. `EVT-00823`
-- **April, Year 12**: Kestrel Energy passed $10.00M in monthly revenue. `EVT-00824`
-- **May, Year 12**: Kestrel Energy put $8.00M into new capacity for Daybank. `EVT-00835`
-- **June, Year 12**: Plainwork Learning put $1.50M into new capacity for Openbook. `EVT-00847`
-- **July, Year 12**: Plainwork Learning now takes 26% of all spending in Education. `EVT-00849`
-- **August, Year 12**: Plainwork Learning paid a $36.83M dividend. `EVT-00858`
-- **August, Year 12**: Kestrel Analog paid a $27.33M dividend. `EVT-00859`
-- **August, Year 12**: Kestrel Energy paid a $4.73M dividend. `EVT-00860`
-- **August, Year 12**: Lumen AI paid a $33.94M dividend. `EVT-00861`
-- **August, Year 12**: Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. `EVT-00862`
-- **August, Year 12**: Kestrel Energy shot to the top of the Energy market as homes everywhere switched to Daybank. About 1,793,103 buyers now know it, and its valuation is surging. `EVT-00863`
-- **August, Year 12**: Plainwork Learning paid a $16.57M dividend. `EVT-00864`
-- **August, Year 12**: Kestrel Analog paid a $12.30M dividend. `EVT-00865`
-- **August, Year 12**: Kestrel Energy paid a $2.13M dividend. `EVT-00866`
-- **August, Year 12**: Lumen AI paid a $15.27M dividend. `EVT-00867`
-- **August, Year 12**: Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727. Abena keeps 55% and still runs it. `EVT-00868`
 - **August, Year 12**: Quietline Pass by Quietline Media became a runaway hit in Entertainment. About 8,072,029 buyers now know it. `EVT-00869`
 - **August, Year 12**: Quietline's success carried over to every company Ines Kaldor runs, with more customers and bigger teams. `EVT-00870`
 - **August, Year 12**: Kestrel Energy passed $100.00M in monthly revenue. `EVT-00878`
@@ -85,6 +63,29 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **April, Year 13**: Plainwork Learning put $600.0K into new capacity for Openbook. `EVT-01000`
 - **May, Year 13**: Lumen AI put $5.00M into new capacity for Lumen. `EVT-01007`
 - **May, Year 13**: Kestrel Analog put $4.00M into new capacity for Tickwave. `EVT-01008`
+- **June, Year 13**: Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018. `EVT-01015`
+- **June, Year 13**: Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838. `EVT-01016`
+- **June, Year 13**: Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it. `EVT-01017`
+- **June, Year 13**: Ines Kaldor put $131,967,356 more into Lumen AI, taking the stake to 81.0%. `EVT-01018`
+- **June, Year 13**: A wave of new customers lifted Lumen AI, Quietline Media, Stroud Ledger Works and Quillon Advisory at once. `EVT-01019`
+- **June, Year 13**: Kestrel Energy put $25.00M into new capacity for Daybank. `EVT-01025`
+- **June, Year 13**: Researchers at Kestrel Energy achieved a technical breakthrough. `EVT-01028`
+- **July, Year 13**: Lumen AI now takes 30% of all spending in Technology. `EVT-01029`
+- **July, Year 13**: Lumen AI and Quillon Advisory signed a 12-month partnership. `EVT-01030`
+- **July, Year 13**: Kestrel Energy put $9.00M into new capacity for Settlement Ledger. `EVT-01033`
+- **July, Year 13**: Plainwork Learning put $5.00M into new capacity for Openbook. `EVT-01036`
+- **July, Year 13**: Kestrel Analog put $1.80M into new capacity for Ambient Timekeeping. `EVT-01038`
+- **August, Year 13**: Lumen AI put $6.00M into new capacity for Lumen Agents. `EVT-01052`
+- **August, Year 13**: Quietline Media put $5.00M into new capacity for Quietline Pass. `EVT-01054`
+- **August, Year 13**: Plainwork Learning put $1.00M into new capacity for Curriculum Graph Studio. `EVT-01056`
+- **August, Year 13**: Kestrel Analog put $5.00M into new capacity for Ambient Timekeeping. `EVT-01057`
+- **August, Year 13**: Kestrel Energy put $8.00M into new capacity for Settlement Ledger. `EVT-01058`
+- **September, Year 13**: Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger. `EVT-01061`
+- **September, Year 13**: Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents. `EVT-01062`
+- **September, Year 13**: Researchers at Kestrel Analog achieved a technical breakthrough. `EVT-01075`
+- **October, Year 13**: Plainwork Learning put $500.0K into new capacity for Tutor Circles. `EVT-01083`
+- **October, Year 13**: Lumen AI announced Lumen Intelligence, a Ledger Intelligence product priced at $40. `EVT-01084`
+- **October, Year 13**: Researchers at Lumen AI achieved a technical breakthrough. `EVT-01085`
 
 ## Relationships
 
@@ -92,7 +93,7 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 |---|---:|---:|---:|---|
 | [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | May, Year 13: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | August, Year 13: rejected my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
@@ -139,4 +140,4 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | January, Year 12 | $3.29B |
 | August, Year 12 | $11.36B |
 | March, Year 13 | $17.21B |
-| May, Year 13 | $15.71B |
+| October, Year 13 | $19.81B |

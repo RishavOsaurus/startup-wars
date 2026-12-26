@@ -9,47 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$6.71B** |
-| Peak | $8.07B |
+| Net worth now | **$4.32B** |
+| Peak | $8.41B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep operations and capacity ahead of awareness. Fund growth with Tallyframe marketing, then scale into hot adjacent markets only once staff can serve them.
-- **Next objective:** Have Ledger Intelligence selling at scale and capacity covering demand by mid-Year 14.
+- **Strategy, in their words:** Claim rival-free breakthroughs, keep staffing and capacity ahead of demand, and use cash to buy share before rivals catch up.
+- **Next objective:** Ramp Autonomous Grid Ledgers and push Oracle past 100K units by mid-Year 14.
 - **How they see themselves:** Still the richest in the room and hungry. Demand isn't the problem; execution was, and I'm fixing it.
 
 ## Lessons they recorded
 
-- Match the paper trail before claiming a penalty; an unmatched claim costs more trust than it recovers.
-- Sum the worker gap across every product before hiring or expanding; one shortfall can cap the whole portfolio.
-- Idle cash earns nothing. Marketing that pays back fast beats sitting on hundreds of millions.
-- Capacity only pays once the staff to run it are hired.
-- Check capacity against demand in the same pass as staffing.
 - Sum the worker gap across all products before hiring. Capacity and staffing must be checked together, or one shortfall caps the whole portfolio.
 - Awareness is the cheapest growth lever when payback is under two months, but only if staff and capacity can serve the buyers it creates.
 - Staff output is skill-weighted: 24,000 juniors at 0.85 skill is only about 20,500 effective workers, so count effective headcount, not heads.
 - Check capacity against demand for every product in the same pass as staffing, or a single shortfall caps the portfolio.
 - A rejected offer leaves no ID on the engine. Check the engine's record before promising a counterparty any offer ID.
+- Per-product shortfalls looked small, but summed across six products they came to about 1,700 workers. Total the gap across the portfolio before reading 'limiting factor' as minor.
+- Check unused breakthroughs and staffing totals together before reading a limit as demand alone. Idle breakthroughs are wasted growth options.
+- Idle breakthroughs cost nothing to hold but earn nothing either. Launch into empty markets early, then check staffing against the new demand.
+- The six-product cap is a hard constraint, so pruning weak products is how I free room for breakthrough launches.
+- Idle breakthroughs earn nothing. Free a product slot and launch into empty markets early, then check staffing against the new demand.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $12.02B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.16B.
 
 ## Key moments
 
-- **May, Year 12**: Stroud Ledger Works now takes 26% of all spending in Manufacturing. `EVT-00825`
-- **May, Year 12**: Stroud Ledger Works put $850.0K into new capacity for Tallyframe. `EVT-00831`
-- **May, Year 12**: Stroud Ledger Works put $1.20M into new capacity for Ledger Rescue. `EVT-00833`
-- **May, Year 12**: Stroud Ledger Works put $2.30M into new capacity for Auditor Pro. `EVT-00836`
-- **May, Year 12**: Stroud Ledger Works put $1.60M into new capacity for Stock Ledger Suite. `EVT-00837`
-- **June, Year 12**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00848`
-- **July, Year 12**: Stroud Ledger Works put $4.50M into new capacity for Tallyframe. `EVT-00853`
-- **July, Year 12**: Stroud Ledger Works put $10.50M into new capacity for Forge Ledger. `EVT-00855`
-- **July, Year 12**: Stroud Ledger Works put $1.50M into new capacity for Auditor Pro. `EVT-00856`
-- **August, Year 12**: Ines Kaldor bought more of Stroud Ledger Works from Dorian Stroud for $70,879,705, taking the stake to 45.0%. `EVT-00862`
-- **August, Year 12**: Stroud Ledger Works put $3.92M into new capacity for Stock Ledger Suite. `EVT-00874`
-- **September, Year 12**: Stroud Ledger Works put $3.00M into new capacity for Tallyframe. `EVT-00886`
-- **September, Year 12**: Stroud Ledger Works put $1.60M into new capacity for Stock Ledger Suite. `EVT-00889`
 - **September, Year 12**: Stroud Ledger Works put $300.0K into new capacity for Ledger Rescue. `EVT-00891`
 - **September, Year 12**: Stroud Ledger Works and Plainwork Learning signed a 18-month partnership. `EVT-00896`
 - **November, Year 12**: Stroud Ledger Works put $2.50M into new capacity for Tallyframe. `EVT-00917`
@@ -82,6 +69,19 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **April, Year 13**: Stroud Ledger Works put $15.00M into new capacity for Forge Ledger. `EVT-00997`
 - **April, Year 13**: Stroud Ledger Works announced Ledger Intelligence, a Ledger Intelligence product priced at $40. `EVT-01002`
 - **June, Year 13**: Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. `EVT-01012`
+- **June, Year 13**: Stroud Ledger Works paid a $305.29M dividend. `EVT-01014`
+- **June, Year 13**: Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838. `EVT-01016`
+- **June, Year 13**: A wave of new customers lifted Lumen AI, Quietline Media, Stroud Ledger Works and Quillon Advisory at once. `EVT-01019`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Ledger Oracle, an offshoot of Technology. `EVT-01032`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Autonomous Grid Ledgers, an offshoot of Energy. `EVT-01035`
+- **July, Year 13**: Stroud Ledger Works created an entirely new market category: Deal Ledger Engines, an offshoot of Professional Services. `EVT-01037`
+- **July, Year 13**: Stroud Ledger Works put $1.50M into new capacity for Ledger Rescue. `EVT-01039`
+- **September, Year 13**: Stroud Ledger Works discontinued Ledger Intelligence. `EVT-01065`
+- **September, Year 13**: Stroud Ledger Works announced Ledger Oracle, a Ledger Oracle product priced at $40. `EVT-01067`
+- **September, Year 13**: Stroud Ledger Works put $15.00M into new capacity for Forge Ledger. `EVT-01070`
+- **October, Year 13**: Stroud Ledger Works discontinued Stock Ledger Suite. `EVT-01076`
+- **October, Year 13**: Stroud Ledger Works announced Autonomous Grid Ledgers, a Autonomous Grid Ledgers product priced at $150. `EVT-01078`
+- **November, Year 13**: Stroud Ledger Works now takes 44% of all spending in Ledger Oracle. `EVT-01086`
 
 ## Relationships
 
@@ -89,7 +89,7 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 60 | 85 | February, Year 13: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 62 | 85 | September, Year 13: rejected my noncompete offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
@@ -136,4 +136,4 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | January, Year 12 | $3.04B |
 | August, Year 12 | $4.66B |
 | March, Year 13 | $5.77B |
-| May, Year 13 | $6.71B |
+| October, Year 13 | $4.32B |

@@ -1,8 +1,8 @@
-# Kaldor's Lumen AI Ties to Stroud Ledger Works Grow
+# Lumen AI Partnership Links Kaldor and Stroud Companies
 
 **Type:** alliance. **Status:** active. **Began:** December, Year 9.
 
-Lumen AI and Stroud Ledger Works signed 18-month partnerships, and the Kaldor and Stroud partnership agreement ran its full term.
+Lumen AI and Stroud Ledger Works signed an 18-month partnership, and Kaldor later sold 30% of Stroud Ledger Works back to Dorian Stroud for $144,167,838.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works, Plainwork Learning, Kestrel Energy, Lumen AI
@@ -37,11 +37,12 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 - **March, Year 13**: Stroud Ledger Works and Lumen AI signed a 18-month partnership. `EVT-00988`
 - **March, Year 13**: Lumen AI and Stroud Ledger Works signed a 18-month partnership. `EVT-00991`
 - **March, Year 13**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00995`
+- **June, Year 13**: Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838. `EVT-01016`
 
 ## Money
 
-- Ines Kaldor: $224.60M when it began, $17.21B at the latest development.
-- Dorian Stroud: $1.46B when it began, $5.77B at the latest development.
+- Ines Kaldor: $224.60M when it began, $18.18B at the latest development.
+- Dorian Stroud: $1.46B when it began, $8.41B at the latest development.
 
 ## Public statements at the time
 

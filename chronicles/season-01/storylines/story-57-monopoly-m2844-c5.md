@@ -1,4 +1,4 @@
-# Stroud Ledger Works takes over Ledger Intelligence
+# Stroud Ledger Works Takes Over Ledger Intelligence Spending
 
 **Type:** monopoly. **Status:** active. **Began:** June, Year 13.
 
@@ -17,7 +17,7 @@ Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence. `EVT-0
 
 ## Money
 
-- Dorian Stroud: $6.71B when it began, $6.71B at the latest development.
+- Dorian Stroud: $6.71B when it began, $8.41B at the latest development.
 
 ## Public statements at the time
 

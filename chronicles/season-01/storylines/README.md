@@ -2,24 +2,29 @@
 
 ## Active
 
-- [Kestrel and Quillon Sign Twelve-Month Partnership](story-5-ties-ines-rafa.md) (alliance): The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term.
+- [Kestrel and Quillon Sign Twelve-Month Partnership](story-5-ties-ines-rafa.md) (alliance): Lumen AI and Quillon Advisory signed a 12-month partnership.
+- [Quillon Climbs From $1.00M to $100.00M](story-17-rise-rafa.md) (ascent): Rafa Quillon's net worth passed $1.00B, reaching $1.21B.
 - [Achterberg and Plainwork's Partnership Follows Solheim Pact](story-18-ties-abena-meilin.md) (alliance): Quietline Media and Achterberg Learning signed a 12-month partnership.
 - [Achterberg Repeatedly Turns Down Quillon's Partnership Offers](story-20-courtship-meilin-rafa.md) (courtship): Mei-Lin Achterberg rejected Rafa Quillon's partnership offer.
-- [Stroud's Pursuit of Quillon Meets Repeated Rejection](story-26-courtship-dorian-rafa.md) (courtship): Rafa Quillon rejected Dorian Stroud's partnership offer.
-- [Kaldor's Lumen AI Ties to Stroud Ledger Works Grow](story-31-ties-dorian-ines.md) (alliance): The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term.
+- [Stroud's Pursuit of Quillon Meets Repeated Rejection](story-26-courtship-dorian-rafa.md) (courtship): Rafa Quillon rejected Dorian Stroud's noncompete offer.
+- [Lumen AI Partnership Links Kaldor and Stroud Companies](story-31-ties-dorian-ines.md) (alliance): Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838.
 - [Achterberg and Quillon Chain Back-to-Back Partnerships](story-32-ties-meilin-rafa.md) (alliance): The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term.
 - [Quillon Works With Solheim and Quietline Media](story-33-ties-abena-rafa.md) (alliance): Quillon Advisory and Quietline Media signed a 12-month partnership.
-- [Abena Solheim Climbs Past $1.00B Net Worth](story-37-rise-abena.md) (ascent): Abena Solheim's net worth passed $1.00B, reaching $1.24B.
-- [Kaldor Consolidates Solheim's Companies Piece by Piece](story-41-ties-abena-ines.md) (alliance): Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727. Abena keeps 55% and still runs it.
-- [Lumen AI Invents Sealed Reasoning Ledgers](story-49-industry-m2773.md) (new industry): Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology.
-- [Kestrel Energy Takes Over Energy](story-50-monopoly-energy-c2140.md) (monopoly): Kestrel Energy now takes 27% of all spending in Energy.
-- [Quillon Advisory Invents Deal Clearing Services](story-51-industry-m2780.md) (new industry): Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300.
+- [Kaldor Consolidates Solheim's Companies Piece by Piece](story-41-ties-abena-ines.md) (alliance): Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it.
 - [Kestrel Energy Invents Grid Settlement Ledger Category](story-52-industry-m2792.md) (new industry): Kestrel Energy announced Settlement Ledger, a Grid Settlement Ledger product priced at $150.
-- [Stroud Ledger Works Invents Ledger Intelligence Category](story-53-industry-m2844.md) (new industry): Stroud Ledger Works announced Ledger Intelligence, a Ledger Intelligence product priced at $40.
+- [Stroud Ledger Works Invents Ledger Intelligence Category](story-53-industry-m2844.md) (new industry): Lumen AI announced Lumen Intelligence, a Ledger Intelligence product priced at $40.
 - [Stroud Ledger Works Claims 26% of Technology Spending](story-54-monopoly-technology-c5.md) (monopoly): Stroud Ledger Works now takes 26% of all spending in Technology.
 - [Quietline Media Claims 27% of Entertainment Spending](story-55-monopoly-entertainment-c2540.md) (monopoly): Quietline Media now takes 27% of all spending in Entertainment.
 - [Stroud Ledger Works Claims 28% of Professional Services](story-56-monopoly-services-c5.md) (monopoly): Stroud Ledger Works now takes 28% of all spending in Professional Services.
-- [Stroud Ledger Works takes over Ledger Intelligence](story-57-monopoly-m2844-c5.md) (monopoly): Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence.
+- [Stroud Ledger Works Takes Over Ledger Intelligence Spending](story-57-monopoly-m2844-c5.md) (monopoly): Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence.
+- [Lumen AI Takes Over Technology Spending](story-58-monopoly-technology-c2537.md) (monopoly): Lumen AI now takes 30% of all spending in Technology.
+- [Stroud Ledger Works Invents Ledger Oracle](story-59-industry-m2956.md) (new industry): Stroud Ledger Works announced Ledger Oracle, a Ledger Oracle product priced at $40.
+- [Stroud Ledger Works Invents Autonomous Grid Ledgers](story-60-industry-m2958.md) (new industry): Stroud Ledger Works announced Autonomous Grid Ledgers, a Autonomous Grid Ledgers product priced at $150.
+- [Stroud Ledger Works Invents Deal Ledger Engines](story-61-industry-m2961.md) (new industry): Stroud Ledger Works created an entirely new market category: Deal Ledger Engines, an offshoot of Professional Services.
+- [Kaldor Keeps Pursuing Quillon and Gets Rejected](story-62-courtship-ines-rafa.md) (courtship): Rafa Quillon rejected Ines Kaldor's partnership offer.
+- [Kestrel Energy Takes Over Grid Settlement Ledger](story-63-monopoly-m2792-c2140.md) (monopoly): Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger.
+- [Lumen AI Takes Over Autonomous Reasoning Agents](story-64-monopoly-m2598-c2537.md) (monopoly): Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents.
+- [Stroud Ledger Works takes over Ledger Oracle](story-65-monopoly-m2956-c5.md) (monopoly): Stroud Ledger Works now takes 44% of all spending in Ledger Oracle.
 
 ## Quiet
 
@@ -32,6 +37,7 @@
 - [Kaldor Keeps Refusing Stroud's Offers](story-34-courtship-dorian-ines.md) (courtship): Ines Kaldor rejected Dorian Stroud's noncompete offer.
 - [Stroud Ledger Works Invents Ledger Audit Automation](story-35-industry-m2199.md) (new industry): Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40.
 - [Ines Kaldor Takes Control of Plainwork Learning](story-36-takeover-abena-ines.md) (takeover): Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%.
+- [Abena Solheim Climbs Past $1.00B Net Worth](story-37-rise-abena.md) (ascent): Abena Solheim's net worth passed $1.00B, reaching $1.24B.
 - [Stroud Ledger Works Invents Inventory Ledger Automation](story-38-industry-m2446.md) (new industry): Stroud Ledger Works announced Stock Ledger Suite, a Inventory Ledger Automation product priced at $200.
 - [Quillon Advisory Takes 26% of Professional Services](story-39-monopoly-services-c3.md) (monopoly): Quillon Advisory now takes 26% of all spending in Professional Services.
 - [Lumen AI Creates Autonomous Reasoning Agents Category](story-42-industry-m2598.md) (new industry): Lumen AI announced Lumen Agents, a Autonomous Reasoning Agents product priced at $40.
@@ -41,6 +47,9 @@
 - [Stroud Takes 35% of Inventory Automation Spending](story-46-monopoly-m2446-c5.md) (monopoly): Stroud Ledger Works now takes 35% of all spending in Inventory Ledger Automation.
 - [Stroud Ledger Works Takes 26% of Manufacturing](story-47-monopoly-manufacturing-c5.md) (monopoly): Stroud Ledger Works now takes 26% of all spending in Manufacturing.
 - [Plainwork Learning takes over Education](story-48-monopoly-education-c1.md) (monopoly): Plainwork Learning now takes 26% of all spending in Education.
+- [Lumen AI Invents Sealed Reasoning Ledgers](story-49-industry-m2773.md) (new industry): Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology.
+- [Kestrel Energy Takes Over Energy](story-50-monopoly-energy-c2140.md) (monopoly): Kestrel Energy now takes 27% of all spending in Energy.
+- [Quillon Advisory Invents Deal Clearing Services](story-51-industry-m2780.md) (new industry): Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300.
 
 ## Resolved
 
@@ -64,7 +73,6 @@
 - [Achterberg's Breach Tests Solheim's Partnership Ties](story-11-feud-abena-meilin.md) (betrayal): Mei-Lin Achterberg broke a partnership contract with Abena Solheim.
 - [Kaldor Breaks Contract With Solheim, Pays $100 Penalty](story-12-feud-abena-ines.md) (betrayal): Ines Kaldor broke a partnership contract with Abena Solheim.
 - [The Rise of Mei-Lin Achterberg](story-13-rise-meilin.md) (ascent): Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K.
-- [Quillon Climbs From $1.00M to $100.00M](story-17-rise-rafa.md) (ascent): Rafa Quillon's net worth passed $100.00M, reaching $107.11M.
 - [Dorian Stroud Breaks Faith With Rafa Quillon](story-22-feud-dorian-rafa.md) (betrayal): Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty.
 - [Dorian Stroud Breaks Faith With Ines Kaldor](story-28-feud-dorian-ines.md) (betrayal): Dorian Stroud broke a partnership contract with Ines Kaldor.
 - [Rafa Quillon breaks faith with Abena Solheim](story-29-feud-abena-rafa.md) (betrayal): Rafa Quillon broke a partnership contract with Abena Solheim.
