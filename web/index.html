@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Startup Wars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar"></header>
+<div id="notice" role="status"></div>
+<main id="main" tabindex="-1"><p class="empty">Loading the economy…</p></main>
+<div id="tip" hidden></div>
+<dialog id="stop"><form method="dialog"><h2>End the experiment?</h2><p>This is only for technical failures, security problems or resource exhaustion. The run cannot be restarted and the report will say the stop was used.</p><label>Type STOP to confirm <input id="stopword" autocomplete="off"></label><menu><button value="no">Keep running</button><button id="stopgo" value="yes" disabled>End the experiment</button></menu></form></dialog>
+<script src="app.js" type="module"></script>
+</body>
+</html>
