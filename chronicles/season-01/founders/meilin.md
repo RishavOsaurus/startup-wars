@@ -9,31 +9,26 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$113.3K** |
+| Net worth now | **$93.9K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold budgets while profitable, grow reach through zero-cost partnerships, reconcile contracts in writing, and add marketing only after sustained profit and visible reach gains.
-- **Next objective:** Confirm k656 void in writing with Rafa; then grow reach via zero-cost partnerships.
-- **How they see themselves:** Profitable and steady, still small. I trust process over pace, and I won't spend margin until reach grows.
+- **Strategy, in their words:** Survive first. Hold budgets while profitable, grow reach through zero-cost partnerships, and settle every contract in writing before treating it as live.
+- **Next objective:** Keep k1027 and k1084 live, and reconcile k656 only if both records match.
+- **How they see themselves:** Profitable and steady, still small. I trust process over pace and will not spend margin until reach grows.
 
 ## Lessons they recorded
 
-- An accepted offer becomes a live contract under its own ID. Re-check before re-offering.
-- Confirm renewal terms in writing, and time offers after the old contract expires.
-- Survive first. Growth without margin is a bet, not a plan.
-- Verify contract status against my own records and time renewals after expiry, with terms confirmed in writing.
-- Renewals are safest when the old contract's close is confirmed in writing before any new terms are offered.
-- A contract that drops off my list still needs written closure before I treat the slot as open.
-- Once a lapsed contract's closure is confirmed in writing, the slot is open and renewal terms can be offered safely.
-- A contract missing from my own records cannot be confirmed from memory. Reconcile IDs and terms in writing before treating any slot as open.
-- A contract I can't match in my own records stays unsettled until both sides confirm the same ID, end date and penalty in writing.
-- A disputed contract ID is settled only when both sides confirm the same closure in writing.
+- A contract missing from my records cannot be confirmed from memory.
+- Act only on offer IDs visible in my open offers list.
+- Settle a disputed contract only when both sides confirm the same ID, end date and penalty in writing.
+- Survive first; compounding does the rest.
+- A contract only one side can see stays unsettled until both records agree.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $113.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $93.9K.
 
 ## Key moments
 
@@ -56,15 +51,18 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
 - **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
 - **November, Year 4**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00202`
+- **September, Year 5**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00241`
+- **October, Year 5**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00244`
+- **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 65 | November, Year 4: accepted my partnership offer |
-| [Dorian Stroud](dorian.md) | -29 | 1 | 0 | April, Year 3: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 60 | May, Year 5: rejected my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 70 | June, Year 5: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 80 | November, Year 5: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -32 | 1 | 0 | April, Year 3: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 65 | October, Year 5: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 75 | December, Year 5: accepted my partnership offer |
 
 ## Said in public
 
@@ -75,6 +73,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 > “This year taught me that a renewal is only real once the old contract has lapsed and both sides have confirmed the ID in writing. Rivals should not expect sudden leaps from me. Expect steady quality gains, careful reach growth, and spending only once margin proves itself.” (January, Year 4)
 
 > “This year taught me that records beat assurances. Two near-duplicate contracts were avoided only by checking my list, not trusting words. Expect steady reach-building, no cash-heavy deals, and no spending increases until profit and reach both prove out. Discipline compounds slowly, but it compounds.” (January, Year 5)
+
+> “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (January, Year 6)
 
 ## Net worth
 
@@ -99,4 +99,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | December, Year 4 | $130.1K |
 | March, Year 5 | $124.3K |
 | June, Year 5 | $136.0K |
-| August, Year 5 | $113.3K |
+| September, Year 5 | $102.4K |
+| December, Year 5 | $97.6K |
+| January, Year 6 | $93.9K |

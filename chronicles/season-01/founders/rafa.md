@@ -9,31 +9,26 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$523.4K** |
-| Peak | $523.4K |
+| Net worth now | **$1.44M** |
+| Peak | $1.44M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Deal Desk on written partner terms with explicit company IDs. Keep quality above 50 and capacity ahead of demand. Renew only with confirmed IDs and dates.
-- **Next objective:** Get Abena's and Mei-Lin's written partnership acceptances.
-- **How they see themselves:** Still behind Dorian, but cleaner. I'm done waiting: quality and capacity move together, and every deal gets confirmed in writing before I sign.
+- **Strategy, in their words:** Scale Deal Desk with operations staffing ahead of demand and quality above 50. Grow on ID-named partner terms, confirm in writing, and close contracts only after the engine confirms replacements.
+- **Next objective:** Confirm o1019 active on the engine, then break k1028 in writing.
+- **How they see themselves:** Still behind Dorian, but cleaner. Quality and capacity move together now, and every deal gets confirmed in writing before I sign.
 
 ## Lessons they recorded
 
-- Decline duplicate offers and state the reason in writing.
-- Being underestimated only pays if you keep your written promises.
-- Declining a duplicate offer in writing, with the contract IDs that prove it, keeps partners aligned and costs nothing.
-- Renewals that run out on the calendar need an offer sent before expiry, not after.
-- Renewal terms I haven't recorded need written confirmation of contract ID and end date before I make an offer.
-- Clean written terms from a partner let me renew without a dispute, even when the old contract ID is gone.
-- Overlapping partnerships need written clarification before they cause a dispute.
-- A duplicate offer is cheap to decline in writing, and it keeps partners aligned.
-- Carrying unverified contract IDs forward creates risk; close them out in writing once both records fail to match.
-- Offers without explicit company IDs are rejected. Name both company IDs in every offer and confirm terms in writing before sending.
+- Name both company IDs in every offer and confirm terms in writing.
+- Withdraw duplicate partnerships in writing instead of stacking them.
+- Close a contract only after the engine confirms its replacement is active.
+- Reconcile unverified contract IDs early, before they become risk.
+- Hold a contract open until its replacement shows active on the engine, and ask for that status before breaking anything.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $768.9K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.11M.
 
 ## Key moments
 
@@ -67,15 +62,19 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
 - **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
 - **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
+- **October, Year 5**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00244`
+- **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
+- **December, Year 5**: Rafa Quillon's net worth passed $1.00M, reaching $1.07M. `EVT-00257`
+- **January, Year 6**: Quillon Advisory passed $100.0K in monthly revenue. `EVT-00265`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 74 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 77 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | 100 | 0 | 100 | April, Year 5: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 60 | March, Year 5: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 65 | October, Year 5: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -86,6 +85,8 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 > “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.” (January, Year 4)
 
 > “This year taught me that being underestimated is a head start, but only if you deliver on written promises. Quillon's profits are real now. Dorian's ahead, sure. Expect me to move faster, hire sooner, and stop waiting on perfect terms. Watch quality hit 50 by March.” (January, Year 5)
+
+> “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.” (January, Year 6)
 
 ## Net worth
 
@@ -110,4 +111,6 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | December, Year 4 | $234.5K |
 | March, Year 5 | $354.9K |
 | June, Year 5 | $522.1K |
-| August, Year 5 | $523.4K |
+| September, Year 5 | $499.1K |
+| December, Year 5 | $1.07M |
+| January, Year 6 | $1.44M |

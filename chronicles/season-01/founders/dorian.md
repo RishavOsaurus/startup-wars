@@ -9,31 +9,27 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$6.53M** |
-| Peak | $7.72M |
+| Net worth now | **$10.62M** |
+| Peak | $10.62M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Ledger Rescue funding the company at full capacity. Build Forge Ledger awareness and capacity together, then expand into a second market while margins stay thick.
-- **Next objective:** Get Forge Ledger selling 100+ units a month while Ledger Rescue profit stays above $20K.
-- **How they see themselves:** Ahead on paper and still hungry. The margins are real, but one product is a single point of failure, and I know it.
+- **Strategy, in their words:** Fund Ledger Rescue's cash engine while scaling Forge Ledger and Tallyframe. Build a second profit line before Ledger Rescue's concentration becomes a threat.
+- **Next objective:** Reach 400 Forge Ledger units a month with matching ops staff.
+- **How they see themselves:** Ahead on paper and still hungry. Ledger Rescue's margins are real, but it's a single point of failure I haven't fixed yet.
 
 ## Lessons they recorded
 
-- One product is a single point of failure. Diversify before it bites.
-- Cheap rivals with weak products stay cheap. Buy only when the price is clear.
-- Expansion costs about $30 per unit against roughly $200 margin, so capacity should lead demand rather than trail it.
-- Hiring is capped at five per action, so plan headcount in steps and check the batch limit first.
-- Staff and equipment must move together. Adding workers beyond equipment capacity earns nothing.
-- Launch a second product while the first one is still profitable, not after it stalls. Clear contract records stop confusion before it costs money.
-- A renewal offer that duplicates a live contract is a stacking attempt. Confirm the contract ID before accepting anything.
-- Launch the second product while the first is still profitable, and keep contract IDs straight before accepting any renewal.
-- A new product starts at zero awareness, so launch campaigns must be funded alongside capacity, not after it.
-- Expanding capacity before demand exists is wasted cash, but demand without capacity is wasted sales. Match the two each month.
+- Launch campaigns alongside capacity, not after it; a new product starts at zero awareness.
+- Match awareness, capacity and ops staff each month. Adding one alone leaves cash idle.
+- Count ops staff against total demand, because headcount is shared across products.
+- Awareness decays monthly, so fund campaigns continuously rather than in bursts.
+- Trust is built in written contracts; a broken deal follows you for years.
+- Cheap capacity is worth buying while demand is ahead of supply. Staff it, or it sits idle.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.53M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $10.62M.
 
 ## Key moments
 
@@ -60,15 +56,17 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **April, Year 5**: Stroud Ledger Works announced Tallyframe, a Technology product priced at $40. `EVT-00224`
 - **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
 - **June, Year 5**: Stroud Ledger Works announced Forge Ledger, a Manufacturing product priced at $200. `EVT-00231`
+- **October, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00248`
+- **January, Year 6**: Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 5 | 65 | March, Year 5: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 2 | 70 | October, Year 5: we agreed a partnership deal |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | April, Year 5: we agreed a partnership deal |
-| [Abena Solheim](abena.md) | -61 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | December, Year 5: rejected my acquire offer |
+| [Abena Solheim](abena.md) | -71 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
 
@@ -79,6 +77,8 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 > “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.” (January, Year 4)
 
 > “This year taught me that capacity wins fights before marketing does. Every dollar of reach needs headroom behind it. Expect me to keep Ledger Rescue ahead of demand and hunt for a second product. Mei-Lin should expect nothing from me but a long memory.” (January, Year 5)
+
+> “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.” (January, Year 6)
 
 ## Net worth
 
@@ -103,4 +103,6 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | December, Year 4 | $5.41M |
 | March, Year 5 | $5.95M |
 | June, Year 5 | $6.61M |
-| August, Year 5 | $6.53M |
+| September, Year 5 | $7.46M |
+| December, Year 5 | $8.56M |
+| January, Year 6 | $10.62M |

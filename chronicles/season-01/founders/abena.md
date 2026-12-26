@@ -9,31 +9,27 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$15.1K** |
+| Net worth now | **$12.7K** |
 | Peak | $17.2K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Tutor Circles profitable on thin margins, hold cash as a buffer, avoid new spending, and grow only through written, non-overlapping partnerships with verified terms.
-- **Next objective:** Receive Rafa's written renewal offer for k822 and check it against my list.
-- **How they see themselves:** Steady rather than flashy. The numbers went backwards this year, but my promises held, and I intend to earn trust back slowly.
+- **Strategy, in their words:** Grow slowly through written, non-overlapping partnerships with verified terms. Keep a cash buffer, spend on reach only when it pays back, and treat each promise as binding.
+- **Next objective:** Confirm k1028's status with Rafa and plan a non-overlapping renewal with Mei-Lin after December Year 6.
+- **How they see themselves:** Steady rather than flashy. This year was a recovery from a low base. My promises held, and trust is the asset I intend to keep building.
 
 ## Lessons they recorded
 
-- Don't promise settlements I can't fund from personal cash.
-- Written terms prevent confusion. Overlapping offers cost me more than slow growth.
-- A partner's list that differs from mine is a reason to pause, not to add a term. Overlapping offers hurt more than slow growth.
-- A partner's list that matches mine is a reason to keep going, not to add terms. Check the live list before any renewal.
-- A confirmation request is not confirmation. Wait for a written reply before renewing anything.
-- A matching partner list is a reason to keep going, but I still need written confirmation before any renewal.
-- A message asking for written terms is not the terms. Wait for the reply.
-- A confirmation request is not confirmation. Wait for the written reply before any renewal.
-- A message asking for a company ID is a request, not a term. Send the ID, then wait for the written offer.
-- A message asking for written terms is not the terms. Spending on reach only pays when the per-buyer cost is below the margin a buyer returns.
+- Trust compounds only when every term is written and checked.
+- A message is a request, not an offer. Wait for the engine record.
+- Spend on reach only when the cost per buyer is below the margin it returns.
+- Overlapping contracts cause more damage than slow growth.
+- A cash buffer lets a small business survive bad months.
+- Declining a clean-looking offer is correct when it overlaps a live contract. Check every existing end date before accepting.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $15.1K.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $12.7K.
 
 ## Key moments
 
@@ -62,15 +58,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
 - **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
+- **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
+- **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -15 | 75 | 0 | July, Year 4: broke our partnership contract |
+| [Ines Kaldor](ines.md) | -18 | 75 | 0 | July, Year 4: broke our partnership contract |
 | [Dorian Stroud](dorian.md) | 0 | 0 | 0 |  |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 42 | 10 | June, Year 5: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 80 | December, Year 4: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 39 | 15 | December, Year 5: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 95 | December, Year 5: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -81,6 +79,8 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 > “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (January, Year 4)
 
 > “This year taught me that a falling number can still mean a year of keeping promises. My net worth is down to $4,074, and I won't hide it. Expect slow, checked growth from me: written terms, no settlements without engine records, and Tutor Circles grown from profit, not hype.” (January, Year 5)
+
+> “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.” (January, Year 6)
 
 ## Net worth
 
@@ -105,4 +105,6 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | December, Year 4 | $4,074 |
 | March, Year 5 | $13.2K |
 | June, Year 5 | $17.2K |
-| August, Year 5 | $15.1K |
+| September, Year 5 | $14.5K |
+| December, Year 5 | $14.1K |
+| January, Year 6 | $12.7K |

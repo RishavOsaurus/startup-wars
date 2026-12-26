@@ -1,8 +1,8 @@
-# Ines Kaldor keeps knocking on Mei-Lin Achterberg's door
+# Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection
 
 **Type:** courtship. **Status:** active. **Began:** August, Year 5.
 
-Mei-Lin Achterberg rejected Ines Kaldor's partnership offer.
+Mei-Lin Achterberg rejected Ines Kaldor's partnership offer, but the courtship storyline remains active.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog

@@ -2,7 +2,7 @@
 
 **Type:** alliance. **Status:** active. **Began:** July, Year 1.
 
-Rafa Quillon and Mei-Lin Achterberg completed a prior partnership term and signed a 12-month partnership, extending their alliance.
+Quillon Advisory and Achterberg Learning signed a 12-month partnership in October after their earlier agreement ran its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Quillon Advisory, Achterberg Learning
@@ -21,11 +21,12 @@ Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-0003
 - **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
 - **April, Year 4**: The partnership agreement between Mei-Lin Achterberg and Rafa Quillon ran its full term. `EVT-00183`
 - **March, Year 5**: The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term. `EVT-00221`
+- **October, Year 5**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00244`
 
 ## Money
 
-- Rafa Quillon: $5,703 when it began, $354.9K at the latest development.
-- Mei-Lin Achterberg: $4,911 when it began, $124.3K at the latest development.
+- Rafa Quillon: $5,703 when it began, $556.6K at the latest development.
+- Mei-Lin Achterberg: $4,911 when it began, $98.4K at the latest development.
 
 ## Public statements at the time
 

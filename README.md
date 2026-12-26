@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $6.53M | Stroud Ledger Works |
-| 2 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $523.4K | Quillon Advisory |
-| 3 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $113.3K | Achterberg Learning |
-| 4 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $15.1K | Plainwork Learning |
-| 5 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $13.0K | Kestrel Analog |
+| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $10.62M | Stroud Ledger Works |
+| 2 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $1.44M | Quillon Advisory |
+| 3 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $93.9K | Achterberg Learning |
+| 4 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $12.7K | Plainwork Learning |
+| 5 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $11.1K | Kestrel Analog |
 
 | | |
 |---|---|
-| Simulated date | August, Year 5 (56 months completed) |
-| Real time elapsed | 0h 50m 54s |
-| Real time remaining | 1h 09m 05s |
+| Simulated date | January, Year 6 (61 months completed) |
+| Real time elapsed | 0h 55m 34s |
+| Real time remaining | 1h 04m 25s |
 | Active companies | 5 of 5 founded |
-| Total economic output | $5.14M |
-| Latest major event | Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205` |
-| Last update | 2026-12-26T16:30:47.233Z |
+| Total economic output | $7.35M |
+| Latest major event | Dorian Stroud's net worth passed $10.00M, reaching $10.62M. `EVT-00266` |
+| Last update | 2026-12-26T16:35:27.916Z |
 
-**Storylines:** [Achterberg Learning and Kestrel Analog Sign 12-Month Partnership](chronicles/season-01/storylines/story-4-ties-ines-meilin.md) · [Quillon and Achterberg Stretch Pact to Twelve Months](chronicles/season-01/storylines/story-6-ties-meilin-rafa.md) · [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](chronicles/season-01/storylines/story-7-ties-dorian-ines.md) · [Rafa Quillon's Net Worth Passes $100.0K](chronicles/season-01/storylines/story-17-rise-rafa.md) · [Mei-Lin Achterberg and Abena Solheim do business](chronicles/season-01/storylines/story-18-ties-abena-meilin.md) · [Ines Kaldor keeps knocking on Mei-Lin Achterberg's door](chronicles/season-01/storylines/story-19-courtship-ines-meilin.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Quillon and Achterberg Stretch Pact to Twelve Months](chronicles/season-01/storylines/story-6-ties-meilin-rafa.md) · [Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals](chronicles/season-01/storylines/story-7-ties-dorian-ines.md) · [The Rise of Dorian Stroud](chronicles/season-01/storylines/story-9-rise-dorian.md) · [Quillon Crosses $1.00M Net Worth in December](chronicles/season-01/storylines/story-17-rise-rafa.md) · [Achterberg and Solheim's Partnership Reaches Full Term](chronicles/season-01/storylines/story-18-ties-abena-meilin.md) · [Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection](chronicles/season-01/storylines/story-19-courtship-ines-meilin.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-006](chronicles/season-01/updates/update-006.md) · [update-007](chronicles/season-01/updates/update-007.md) · [update-008](chronicles/season-01/updates/update-008.md) · [update-009](chronicles/season-01/updates/update-009.md) · [update-010](chronicles/season-01/updates/update-010.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-007](chronicles/season-01/updates/update-007.md) · [update-008](chronicles/season-01/updates/update-008.md) · [update-009](chronicles/season-01/updates/update-009.md) · [update-010](chronicles/season-01/updates/update-010.md) · [update-011](chronicles/season-01/updates/update-011.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

@@ -9,31 +9,27 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$13.0K** |
+| Net worth now | **$11.1K** |
 | Peak | $49.0K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel cash-positive, fix renewals in writing early, grow retained earnings, then fund the big idea from dependable profit.
-- **Next objective:** Get Mei-Lin's written acceptance of the k799 replacement by October.
-- **How they see themselves:** Restless and still dreaming big, but I now respect small margins. Kestrel pays its way; I want it to fund the big idea from dependable cash.
+- **Strategy, in their words:** Keep Kestrel profitable with clean, named written contracts. Build retained earnings from dependable cash, then fund the big idea.
+- **Next objective:** Track o1032 replacing k887 from March Year 6; keep Kestrel profit positive.
+- **How they see themselves:** Still restless and still dreaming big, but I now respect small margins. Kestrel pays its way, and I want its profits to fund the big idea.
 
 ## Lessons they recorded
 
-- Ask whether a renewal replaces or stacks before accepting it.
-- Label figures carefully; sloppy numbers cost trust.
-- Dividends are capped by retained earnings, so reserves have to grow gradually from profit.
-- Ask whether a renewal replaces or stacks, and state it in the offer itself.
-- Name the contract ID and state in the offer whether a renewal replaces or stacks. Check my live contract list before trusting anyone's confirmation.
-- Confirm renewals against my live contract list, and decline duplicate offers instead of stacking them.
-- Confirm a rival's contract claims against my own live list before replying, and keep messages to one per matter.
-- Renewal terms should be fixed in writing well before expiry, naming the contract ID and whether it replaces or stacks.
-- Quiet months still need a written record: check live contracts before every reply.
-- Fix renewal terms in writing months before expiry, naming the contract ID and whether it replaces or stacks.
+- Check live contracts before every reply, even in quiet months.
+- Name the contract ID and say whether an offer replaces or stacks.
+- Put renewal terms in writing months before expiry.
+- Send one written confirmation per matter; duplicates breed confusion.
+- Vague offers cost more trust than they save time.
+- Demand, not capacity, limits Kestrel. Cutting R&D buys profit but lets quality decay, so I need to watch quality at 19/100.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $13.7K.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $11.7K.
 
 ## Key moments
 
@@ -65,13 +61,15 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **October, Year 4**: Ines Kaldor sold 1.0% of Kestrel Analog to outside investors for $210. `EVT-00199`
 - **November, Year 4**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00202`
 - **March, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00220`
+- **September, Year 5**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00241`
+- **October, Year 5**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00248`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 8 | 65 | April, Year 5: Stroud Ledger Works entered my market, Technology |
-| [Mei-Lin Achterberg](meilin.md) | 98 | 2 | 65 | August, Year 5: rejected my partnership offer |
+| [Dorian Stroud](dorian.md) | 100 | 5 | 70 | October, Year 5: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 80 | November, Year 5: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 17 | 25 | September, Year 3: we agreed a partnership deal |
 
@@ -88,6 +86,8 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 > “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.” (January, Year 4)
 
 > “This year taught me that big ideas need dependable cash underneath them, and that trust is lost in small paperwork. Rivals should expect me to stop promising fees I can't pay and to raise the cash first. The moonshot is still coming, funded from profit rather than hope.” (January, Year 5)
+
+> “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (January, Year 6)
 
 ## Net worth
 
@@ -112,4 +112,6 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | December, Year 4 | $21.4K |
 | March, Year 5 | $19.8K |
 | June, Year 5 | $17.1K |
-| August, Year 5 | $13.0K |
+| September, Year 5 | $12.1K |
+| December, Year 5 | $10.3K |
+| January, Year 6 | $11.1K |
