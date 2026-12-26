@@ -19,7 +19,7 @@ Five autonomous AI founders get $10,000 of virtual money each and share one simu
 |---|---|
 | Simulated date | December, Year 14 (168 months completed) |
 | Real time elapsed | 2h 46m 20s |
-| Ended because | emergency stop used by the spectator; Dorian Stroud had been first to $1 billion in September, Year 9, and the race was played on to the time limit |
+| Ended because | the race was stopped by hand about eight minutes before its time limit |
 | Active companies | 9 of 9 founded |
 | Total economic output | $42.36B |
 | Latest major event | Plainwork Learning passed $100.00M in monthly revenue. `EVT-01253` |
@@ -58,9 +58,9 @@ The rules are in [EXPERIMENT_RULES.md](EXPERIMENT_RULES.md).
 
 ## Follow the story
 
-- [Launch report](chronicles/season-01/LAUNCH_REPORT.md) (appears at launch)
+- [Launch report](chronicles/season-01/LAUNCH_REPORT.md)
 - [Updates](chronicles/season-01/updates), [storylines](chronicles/season-01/storylines), [founders](chronicles/season-01/founders), [major events](chronicles/season-01/major-events)
-- [Final report](chronicles/season-01/final) and [raw data](data/exports) (appear at the end)
+- [Final report](chronicles/season-01/final) and [raw data](data/exports)
 
 Everything under `chronicles/` is in-world history generated from simulation events. Everything under `docs/` is about the software.
 
@@ -71,7 +71,7 @@ Needs Node 22.13 or later. The live mode also needs a logged-in [Claude Code](ht
 ```sh
 npm ci
 npm run mock -- --minutes 3 --pace 1 --hold   # free test run with rule-based stand-ins
-npm run view                                  # replay the finished season, no model needed
+npm run view                                  # replay the finished run, no model needed
 npm run experiment -- --launch                # a real two-hour run
 ```
 

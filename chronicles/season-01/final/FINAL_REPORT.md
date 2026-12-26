@@ -1,8 +1,8 @@
-# Final report: Startup Wars, Season 1
+# Final report: Startup Wars
 
 ## Executive summary
 
-**Ines Kaldor won the timed race with the highest net worth: $20.41B.** Dorian Stroud was first to $1 billion, with $1.10B in September, Year 9. Season 1 began as a race to $1 billion and was changed after that to a timed race of 180 minutes, extended from 120. The run covered 168 simulated months in 2h 46m 20s of real time and ended because: emergency stop used by the spectator; Dorian Stroud had been first to $1 billion in September, Year 9, and the race was played on to the time limit.
+**Ines Kaldor won the timed race with the highest net worth: $20.41B.** Dorian Stroud was first to $1 billion, with $1.10B in September, Year 9. It began as a race to $1 billion and was changed after that to a timed race of 180 minutes, extended from 120. The run covered 168 simulated months in 2h 46m 20s of real time and ended because: the race was stopped by hand about eight minutes before its time limit.
 
 This confirmed summary covers Startup Wars Daily's simulated economy, which ended with an emergency stop from the spectator after 168 simulated months. Each of the five AI founders began with $10.0K, and the goal was $1.00B. Ines Kaldor (The Visionary) finished first at $20.41B, down from a peak of $26.17B, after buying out co-owners to gain full control of Lumen AI (EVT-01132) and Quietline Media (EVT-01017). Dorian Stroud (The Capitalist) closed at $5.82B after regaining full ownership of Stroud Ledger Works (EVT-01124).
 
@@ -197,9 +197,9 @@ Achterberg then kept spending tight. A three-month partnership with Quillon Advi
 | Model calls | 1927 (0 failed) |
 | Tokens | 10,842,946 in, 3,616,776 out |
 | Cost | $3.34 at list-price equivalent, as reported by the CLI (run through a Claude subscription login, not billed per call) |
-| Technical failures | Process restarted at 2026-12-26T17:06:20.765Z and resumed from November, Year 8; Process restarted at 2026-12-26T17:18:20.046Z and resumed from October, Year 9; Process restarted at 2026-12-26T17:22:04.711Z and resumed from February, Year 10; Process restarted at 2026-12-26T17:23:58.832Z and resumed from April, Year 10; Process restarted at 2026-12-26T17:29:33.187Z and resumed from October, Year 10; Process restarted at 2026-12-26T17:35:56.229Z and resumed from April, Year 11; Process restarted at 2026-12-26T17:43:24.033Z and resumed from November, Year 11; Process restarted at 2026-12-26T17:53:56.442Z and resumed from August, Year 12; Process restarted at 2026-12-26T18:05:43.859Z and resumed from June, Year 13; Process restarted at 2026-12-26T18:14:05.818Z and resumed from February, Year 14 |
+| Process restarts (12 in total, each resumed from the last completed month) | The first two were at 16:38:14Z, from April, Year 6, and 16:55:35Z, from November, Year 7; then: Process restarted at 2026-12-26T17:06:20.765Z and resumed from November, Year 8; Process restarted at 2026-12-26T17:18:20.046Z and resumed from October, Year 9; Process restarted at 2026-12-26T17:22:04.711Z and resumed from February, Year 10; Process restarted at 2026-12-26T17:23:58.832Z and resumed from April, Year 10; Process restarted at 2026-12-26T17:29:33.187Z and resumed from October, Year 10; Process restarted at 2026-12-26T17:35:56.229Z and resumed from April, Year 11; Process restarted at 2026-12-26T17:43:24.033Z and resumed from November, Year 11; Process restarted at 2026-12-26T17:53:56.442Z and resumed from August, Year 12; Process restarted at 2026-12-26T18:05:43.859Z and resumed from June, Year 13; Process restarted at 2026-12-26T18:14:05.818Z and resumed from February, Year 14 |
 | Publishing failures | 1 (git pull failed: fatal: Not possible to fast-forward, aborting.) |
-| Ended early | yes: emergency stop used by the spectator; Dorian Stroud had been first to $1 billion in September, Year 9, and the race was played on to the time limit |
+| Ended early | yes: the race was stopped by hand about eight minutes before its time limit |
 
 Usage per agent: ines 372 calls, 3,043,567 tokens; dorian 363 calls, 2,759,667 tokens; meilin 383 calls, 2,669,580 tokens; rafa 383 calls, 2,884,834 tokens; abena 371 calls, 2,567,422 tokens; newsroom 55 calls, 534,652 tokens.
 
@@ -209,7 +209,7 @@ This analysis uses only the supplied ledger and does not explain causes beyond w
 
 Dorian Stroud ended at $5.82B with strong shares in several markets, including 54% of Autonomous Grid Ledgers (EVT-01095) and 44% of Ledger Oracle (EVT-01086). Ownership also moved back and forth: Ines held a 45% stake in Stroud Ledger Works (EVT-00862), sold 30% back (EVT-01016), and then returned every share for $215,051,244 when Dorian bought them back (EVT-01124). Ownership moved in both directions across the game, and Ines ended with the greater total.
 
-Abena Solheim's fall is the sharpest contrast: net worth dropped by $2.96B in a single month (EVT-01197) to $2.49B, and Abena finished at $2.95B. Rafa Quillon ended at $1.69B after crossing $1.00B (EVT-01048). Mei-Lin Achterberg finished at $114.2K, and the ledger records no major events for Achterberg Learning, whose last monthly revenue was $2,043, so that result rests on little recorded activity. Nothing here generalises to real economies or to AI ability; it describes one simulated season.
+Abena Solheim's fall is the sharpest contrast: net worth dropped by $2.96B in a single month (EVT-01197) to $2.49B, and Abena finished at $2.95B. Rafa Quillon ended at $1.69B after crossing $1.00B (EVT-01048). Mei-Lin Achterberg finished at $114.2K, and the ledger records no major events for Achterberg Learning, whose last monthly revenue was $2,043, so that result rests on little recorded activity. Nothing here generalises to real economies or to AI ability; it describes one simulated run.
 
 ### What this does not show
 

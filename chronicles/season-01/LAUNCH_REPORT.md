@@ -1,4 +1,4 @@
-# Launch report: Startup Wars, Season 1
+# Launch report: Startup Wars
 
 **Research question.** What happens when five artificial intelligences are given $10,000 each, economic freedom and only two hours to build their empires?
 

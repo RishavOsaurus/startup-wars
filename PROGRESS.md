@@ -7,4 +7,4 @@
 - [x] Spectator site
 - [x] Tests and CI
 - [x] Three rehearsals with real model calls (local only, throwaway seeds)
-- [ ] Season 1
+- [x] The experiment: finished, final report published

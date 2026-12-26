@@ -41,11 +41,11 @@ MAJOR EVENTS\n${s.events.filter(e => e.importance === 3).slice(-60).map(e => `${
 export function finalReport(w: World, meta: Meta, prose: { summary?: string | null; analysis?: string | null; journeys: Record<string, string | null> }): string {
   const s = w.s, x = facts(w), r = ranking(s), win = r[0]!, total = r.reduce((a, f) => a + f.netWorth, 0), start = C.startingCash * r.length;
   const autoJourney = (id: string): string => { const f = s.founders[id]!, ev = s.events.filter(e => e.founders.includes(id) && e.importance === 3 && !e.private).slice(0, 14); return `${f.name} began with ${usd(f.worth[0]!)} and ended with ${usd(f.netWorth)}. ${ev.map(e => `${e.text} \`${e.id}\``).join(' ')}`; };
-  return `# Final report: Startup Wars, Season 1
+  return `# Final report: Startup Wars
 
 ${banner(meta)}## Executive summary
 
-${meta.overtime ? `**${win.name} won the timed race with the highest net worth: ${usd(win.netWorth)}.** ${meta.overtime.winner} was first to $1 billion, with ${usd(meta.overtime.netWorth)} in ${meta.overtime.date}. Season 1 began as a race to $1 billion and was changed after that to a timed race${meta.raceMinutes ? ` of ${meta.raceMinutes} minutes, extended from 120` : ' of 120 minutes'}. ` : `**${win.name} ${win.netWorth >= C.victoryNetWorth ? 'won by becoming the first billionaire' : 'won with the highest net worth'}: ${usd(win.netWorth)}.** ${win.netWorth >= C.victoryNetWorth ? '' : 'No founder reached $1 billion. '}`}The run covered ${s.month} simulated months in ${mins(meta.endedAt! - meta.startedAt!)} of real time and ended because: ${meta.termination}.
+${meta.overtime ? `**${win.name} won the timed race with the highest net worth: ${usd(win.netWorth)}.** ${meta.overtime.winner} was first to $1 billion, with ${usd(meta.overtime.netWorth)} in ${meta.overtime.date}. It began as a race to $1 billion and was changed after that to a timed race${meta.raceMinutes ? ` of ${meta.raceMinutes} minutes, extended from 120` : ' of 120 minutes'}. ` : `**${win.name} ${win.netWorth >= C.victoryNetWorth ? 'won by becoming the first billionaire' : 'won with the highest net worth'}: ${usd(win.netWorth)}.** ${win.netWorth >= C.victoryNetWorth ? '' : 'No founder reached $1 billion. '}`}The run covered ${s.month} simulated months in ${mins(meta.endedAt! - meta.startedAt!)} of real time and ended because: ${meta.termination}.
 
 ${prose.summary ?? ''}
 
@@ -107,7 +107,7 @@ ${s.storylines.map(t => `- [${t.title}](../storylines/${storyFile(t)}) (${t.stat
 | Model calls | ${meta.usage.calls} (${meta.usage.failures} failed) |
 | Tokens | ${meta.usage.input.toLocaleString('en-US')} in, ${meta.usage.output.toLocaleString('en-US')} out |
 | Cost | $${meta.usage.cost.toFixed(2)} at list-price equivalent, as reported by the CLI${meta.mode === 'live' ? ' (run through a Claude subscription login, not billed per call)' : ''} |
-| Technical failures | ${meta.failures.length ? meta.failures.slice(-10).join('; ') : 'none'} |
+| Technical failures and restarts | ${meta.failures.length ? meta.failures.slice(-30).join('; ') : 'none'} |
 | Publishing failures | ${meta.publish.failed}${meta.publish.errors.length ? ` (${meta.publish.errors.slice(-3).join('; ')})` : ''} |
 | Ended early | ${/emergency|technical|budget/.test(meta.termination ?? '') ? 'yes: ' + meta.termination : 'no'} |
 
