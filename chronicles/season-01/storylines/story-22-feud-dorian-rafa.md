@@ -1,6 +1,6 @@
 # Dorian Stroud Breaks Faith With Rafa Quillon
 
-**Type:** betrayal. **Status:** dormant. **Began:** June, Year 7.
+**Type:** betrayal. **Status:** unresolved. **Began:** June, Year 7.
 
 Dorian Stroud has broken a partnership contract with Rafa Quillon twice, paying penalties of $500 and then $1,000.
 
@@ -29,4 +29,4 @@ Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 pena
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

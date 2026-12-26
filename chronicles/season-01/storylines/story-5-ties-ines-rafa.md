@@ -1,6 +1,6 @@
 # Kestrel and Quillon Ink 24-Month Partnership
 
-**Type:** alliance. **Status:** active. **Began:** June, Year 1.
+**Type:** alliance. **Status:** unresolved. **Began:** June, Year 1.
 
 The earlier Kaldor and Quillon partnership ran its full term, and in November Kestrel Analog and Quillon Advisory became partners for 24 months.
 
@@ -40,4 +40,4 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

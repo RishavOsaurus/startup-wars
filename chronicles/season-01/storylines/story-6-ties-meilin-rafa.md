@@ -1,8 +1,8 @@
-# Quillon and Achterberg Trade Back-to-Back 12-Month Pacts
+# Quillon and Achterberg Trade Back-to-Back Twelve-Month Pacts
 
-**Type:** alliance. **Status:** active. **Began:** July, Year 1.
+**Type:** alliance. **Status:** unresolved. **Began:** July, Year 1.
 
-Achterberg Learning and Quillon Advisory signed a 12-month partnership, following a prior Quillon-Achterberg partnership that ran its full term.
+Quillon Advisory and Achterberg Learning have signed back-to-back 12-month partnerships, and an earlier Quillon–Achterberg term ran its full course.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Quillon Advisory, Achterberg Learning
@@ -48,4 +48,4 @@ Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-0003
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

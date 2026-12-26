@@ -1,6 +1,6 @@
 # Stroud and Quillon Split, Then Re-sign Twelve-Month Deal
 
-**Type:** alliance. **Status:** active. **Began:** January, Year 8.
+**Type:** alliance. **Status:** unresolved. **Began:** January, Year 8.
 
 Their partnership ran its full term, a November client dispute ended it, and in December Stroud Ledger Works and Quillon Advisory signed a 12-month partnership.
 
@@ -34,4 +34,4 @@ The partnership agreement between Dorian Stroud and Rafa Quillon ran its full te
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

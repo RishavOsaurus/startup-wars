@@ -31,3 +31,9 @@
 - **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
 - **December, Year 8**: Kestrel Analog created an entirely new market category: Ambient Timekeeping Networks, an offshoot of Technology. `EVT-00415`
 - **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`
+- **May, Year 9**: Kestrel Analog passed $1.00M in monthly revenue. `EVT-00451`
+- **June, Year 9**: Stroud Ledger Works passed $10.00M in monthly revenue. `EVT-00456`
+- **June, Year 9**: Rafa Quillon's net worth passed $100.00M, reaching $107.11M. `EVT-00457`
+- **July, Year 9**: Ines Kaldor's net worth passed $100.00M, reaching $115.23M. `EVT-00462`
+- **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
+- **September, Year 9**: Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479`

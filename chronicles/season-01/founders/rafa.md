@@ -9,36 +9,34 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$75.53M** |
-| Peak | $75.53M |
+| Net worth now | **$116.10M** |
+| Peak | $116.10M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale the Deal Desk with matched staffing and capacity. Keep partnerships written, ID-matched and non-overlapping, and hold cash for real opportunities.
-- **Next objective:** Reach 13,400 monthly units sold and push Quillon past a $100M valuation.
+- **Strategy, in their words:** Scale Deal Desk with operators sized to next month's demand, keep every partnership written with one live ID, and hold cash for real opportunities.
+- **Next objective:** Reach about 22,000 monthly Deal Desk capacity with matched staffing by January.
 - **How they see themselves:** Sharper than last year: contracts are in writing, operations are under control, and Dorian is still in my sights.
 
 ## Lessons they recorded
 
-- Confirm an offer appears on your open-offer list before counting it as live.
-- Populate both company fields, or the engine rejects the offer silently.
-- Check new partnerships against live contracts so overlapping deals don't stack.
-- Capacity without workers sits unused, so hire to match demand.
 - Written terms and explicit IDs beat verbal assurances.
 - Name the offer ID in every message, and send a fresh offer rather than chasing a stale one.
 - Count a partnership as live only after both engines show it accepted, not when it's merely sent.
 - Duplicate offers under different IDs create confusion. Confirm live contract IDs explicitly before sending anything new.
 - Demand that exceeds capacity is wasted; hire operators in step with capacity, not behind it.
+- Demand above capacity is wasted. Staff and equipment should move together with demand.
+- Demand above capacity is wasted; staffing must lead demand, not trail it.
+- Staffing must lead demand, not trail it. Size each hire to next month's demand, not last month's.
+- Staffing must lead demand by a month, sized to the next month's demand and not last month's.
+- Staffing must lead demand by a month. Hire to next month's demand, and resolve overlapping contract IDs before a new offer is accepted.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $110.96M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $170.56M.
 
 ## Key moments
 
-- **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
-- **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
-- **November, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00050`
 - **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
 - **March, Year 2**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00076`
 - **April, Year 2**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00084`
@@ -81,15 +79,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **December, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00419`
 - **January, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00427`
 - **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
+- **June, Year 9**: Rafa Quillon's net worth passed $100.00M, reaching $107.11M. `EVT-00457`
+- **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
+- **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 85 | November, Year 8: our companies became partners |
-| [Dorian Stroud](dorian.md) | -49 | 97 | 5 | April, Year 9: broke a contract with Ines Kaldor |
+| [Dorian Stroud](dorian.md) | -72 | 97 | 5 | April, Year 9: broke a contract with Ines Kaldor |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 9: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | January, Year 9: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | August, Year 9: accepted my partnership offer |
 
 ## Said in public
 
@@ -134,3 +135,4 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | June, Year 8 | $24.47M |
 | November, Year 8 | $62.79M |
 | April, Year 9 | $75.53M |
+| September, Year 9 | $116.10M |

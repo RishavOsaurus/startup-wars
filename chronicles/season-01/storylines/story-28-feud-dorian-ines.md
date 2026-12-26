@@ -1,8 +1,8 @@
-# Dorian Stroud breaks faith with Ines Kaldor
+# Dorian Stroud Breaks Faith With Ines Kaldor
 
-**Type:** betrayal. **Status:** active. **Began:** April, Year 9.
+**Type:** betrayal. **Status:** unresolved. **Began:** April, Year 9.
 
-Dorian Stroud broke a partnership contract with Ines Kaldor.
+Dorian Stroud broke a partnership contract with Ines Kaldor in April, after the Stroud–Kestrel alliance signed in March.
 
 **Founders:** [Dorian Stroud](../founders/dorian.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Stroud Ledger Works, Kestrel Analog
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

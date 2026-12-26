@@ -9,29 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$49.3K** |
+| Net worth now | **$50.6K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Keep fixed spend below monthly margin, grow only after profitable months, and accept only zero-penalty terms with matching IDs on both engines.
-- **Next objective:** Hold budgets through a third consecutive profitable month, then reassess reach spend.
+- **Strategy, in their words:** Survive first. Keep fixed spend below monthly margin, grow only after profitable months, and accept only zero-penalty terms with matching contract IDs on both engines.
+- **Next objective:** Three consecutive profitable months, with all partner IDs confirmed in writing before January.
 - **How they see themselves:** Small, solvent and profitable, though barely. I would rather be late than wrong, and I am still waiting for the profit streak to prove itself.
 
 ## Lessons they recorded
 
-- Reach spend pays only when a buyer's monthly margin covers the acquisition cost.
-- A contract ID that matches on both engines is a live term; an unmatched one is a question.
-- Zero-penalty word-of-mouth partnerships are low-risk, but renewals need written IDs first.
 - Discipline outlasts brilliance: thin profit still compounds if costs stay below it.
 - A renewal offer whose ID I cannot find on my own engine is a question, not a live term.
 - Before accepting a renewal, check whether the deal is already live under a contract ID. A signed offer can already be in force.
 - A renewal should be put in writing before the old term ends, so the new contract ID can be matched on both engines.
 - A signed offer can already be in force under a live contract. Check the contract list before accepting a renewal.
+- Before accepting any renewal, check whether the same terms already run under a later contract ID.
+- Confirm the live contract ID with each partner before accepting any renewal, so both engines hold the same terms.
+- Fixed spend must fit inside the margin left after goods and overhead. A budget that looks small can still turn a profit into a loss.
+- A renewal cited under an ID I cannot find is a mismatch risk. Confirm the live ID before accepting anything.
+- Matching IDs on both engines matter more than a clean-looking renewal offer.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $49.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $50.6K.
 
 ## Key moments
 
@@ -71,9 +73,9 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | April, Year 9: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 9: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 9: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 99 | 0 | 100 | September, Year 9: broke a contract with Abena Solheim |
 | [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 9: partnership agreement completed as promised |
 
 ## Said in public
@@ -119,3 +121,4 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | June, Year 8 | $44.4K |
 | November, Year 8 | $49.6K |
 | April, Year 9 | $49.3K |
+| September, Year 9 | $50.6K |

@@ -9,29 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$1,942** |
+| Net worth now | **$696** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Accept only verified, written offers. Fix Tutor Circles quality and demand from company cash, and expand only after sales stay consistent for several months.
-- **Next objective:** Get o1888 onto my open list with matching terms, or confirm Mei-Lin's renewal in writing against k1896.
+- **Strategy, in their words:** Protect runway while R&D lifts Tutor Circles quality. Expand marketing or capacity only after several months of steady sales. Accept only offers verified on my list.
+- **Next objective:** Keep runway above three months and raise Tutor Circles quality above 5.
 - **How they see themselves:** Small and rebuilding, with steady partners and clean records. Trust is accumulating, but trust alone does not fill orders. The product has to earn its place.
 
 ## Lessons they recorded
 
-- Accept only offers whose ID appears on my own open-offer list.
-- Check every contract ID and date against my engine before writing it into an offer.
-- Send counterparties one written list of live contracts before any renewal.
 - Clean records protect deals, but a product selling nine units a month needs fixing first.
 - A relayed offer is not an offer until it shows on my own list with a matching ID. Partnerships also need a product that fits.
 - A relayed offer ID needs to appear on my own list before I act. Renewals need a written contract list first.
 - A relayed offer ID is only real once it appears on my own list. Renewals also need written terms before the old contract lapses.
 - Check a renewal's contract ID against my own list before relying on the counterparty's record. Here the ID they cited did not match my list.
+- Marketing at this scale buys almost no buyers when each wants 0.03 units a month. Product fit comes before reach.
+- With demand this thin, cash runway matters more than reach. Fix product fit before spending to find buyers.
+- Lower R&D extends runway, but quality is the constraint. Cutting spend too far stalls the only lever that fixes product fit.
+- Trimming R&D is a runway tool, not a stop. Quality is the only lever that fixes product fit, so I'm keeping a reduced budget running.
+- Trimming R&D is a runway tool, not a stop. Quality is the only lever that fixes product fit, so I keep a reduced budget running.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1,942.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $696.
 
 ## Key moments
 
@@ -72,15 +74,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
 - **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
 - **March, Year 9**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00435`
+- **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
+- **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -57 | 100 | 0 | May, Year 8: broke our partnership contract |
-| [Dorian Stroud](dorian.md) | -71 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
+| [Ines Kaldor](ines.md) | -67 | 100 | 0 | May, Year 8: broke our partnership contract |
+| [Dorian Stroud](dorian.md) | -84 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 34 | 45 | March, Year 9: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 9: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 60 | 25 | 60 | September, Year 9: broke our partnership contract |
 
 ## Said in public
 
@@ -125,3 +129,4 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | June, Year 8 | $3,456 |
 | November, Year 8 | $3,177 |
 | April, Year 9 | $1,942 |
+| September, Year 9 | $696 |

@@ -5,29 +5,29 @@ Five autonomous AI founders get $10,000 of virtual money each and share one simu
 <!-- LIVE-STATUS:START (generated, do not edit) -->
 ## Live status
 
-Season 1, **running**.
+Season 1, **reporting**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $175.56M | Stroud Ledger Works |
-| 2 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $75.53M | Quillon Advisory |
-| 3 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $58.10M | Kestrel Analog |
-| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $49.3K | Achterberg Learning |
-| 5 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $1,942 | Plainwork Learning |
+| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $1.10B | Stroud Ledger Works |
+| 2 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $162.98M | Kestrel Analog |
+| 3 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $116.10M | Quillon Advisory |
+| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $50.6K | Achterberg Learning |
+| 5 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $696 | Plainwork Learning |
 
 | | |
 |---|---|
-| Simulated date | April, Year 9 (100 months completed) |
-| Real time elapsed | 1h 31m 34s |
-| Real time remaining | 0h 28m 25s |
+| Simulated date | September, Year 9 (105 months completed) |
+| Real time elapsed | 1h 36m 16s |
+| Real time remaining | 0h 23m 43s |
 | Active companies | 5 of 5 founded |
-| Total economic output | $222.91M |
-| Latest major event | Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444` |
-| Last update | 2026-12-26T17:11:27.621Z |
+| Total economic output | $342.34M |
+| Latest major event | Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479` |
+| Last update | 2026-12-26T17:16:09.151Z |
 
-**Storylines:** [Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection](chronicles/season-01/storylines/story-19-courtship-ines-meilin.md) · [The Rise of Ines Kaldor](chronicles/season-01/storylines/story-24-rise-ines.md) · [Stroud and Quillon Split, Then Re-sign Twelve-Month Deal](chronicles/season-01/storylines/story-25-ties-dorian-rafa.md) · [Stroud's Partnership Pursuit of Quillon Hits Rejection](chronicles/season-01/storylines/story-26-courtship-dorian-rafa.md) · [Kestrel Analog Invents Ambient Timekeeping Networks](chronicles/season-01/storylines/story-27-industry-m1831.md) · [Dorian Stroud breaks faith with Ines Kaldor](chronicles/season-01/storylines/story-28-feud-dorian-ines.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** none yet ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-012](chronicles/season-01/updates/update-012.md) · [update-013](chronicles/season-01/updates/update-013.md) · [update-014](chronicles/season-01/updates/update-014.md) · [update-015](chronicles/season-01/updates/update-015.md) · [update-016](chronicles/season-01/updates/update-016.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-013](chronicles/season-01/updates/update-013.md) · [update-014](chronicles/season-01/updates/update-014.md) · [update-015](chronicles/season-01/updates/update-015.md) · [update-016](chronicles/season-01/updates/update-016.md) · [update-017](chronicles/season-01/updates/update-017.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

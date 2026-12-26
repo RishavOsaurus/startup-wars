@@ -1,8 +1,8 @@
-# Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals
+# Kestrel and Stroud Deals End in Contract Breach
 
 **Type:** alliance. **Status:** resolved. **Began:** September, Year 1.
 
-Dorian Stroud and Ines Kaldor's partnership ran its full term, and Stroud Ledger Works then signed a new 12-month partnership with Kestrel Analog in June.
+Stroud Ledger Works and Kestrel Analog signed back-to-back 12-month partnerships, but Dorian Stroud broke a partnership contract with Ines Kaldor in April.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works

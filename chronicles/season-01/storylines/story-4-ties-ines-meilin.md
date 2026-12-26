@@ -1,8 +1,8 @@
-# Kestrel and Achterberg Sign Six-Month Partnership
+# Kestrel and Achterberg Move to Twelve-Month Partnership
 
-**Type:** alliance. **Status:** active. **Began:** May, Year 1.
+**Type:** alliance. **Status:** unresolved. **Began:** May, Year 1.
 
-Earlier Kestrel Analog and Achterberg Learning partnership agreements ran their full terms, and in November the two signed a new six-month partnership.
+Kestrel Analog and Achterberg Learning moved from a 6-month partnership to a 12-month one, after the Kaldor and Achterberg agreement ran its full term.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog
@@ -31,11 +31,12 @@ Achterberg Learning and Kestrel Analog signed a 6-month partnership. `EVT-00019`
 - **June, Year 8**: The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term. `EVT-00394`
 - **November, Year 8**: Kestrel Analog and Achterberg Learning signed a 6-month partnership. `EVT-00412`
 - **April, Year 9**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00439`
+- **May, Year 9**: The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term. `EVT-00450`
 
 ## Money
 
-- Mei-Lin Achterberg: $5,961 when it began, $49.3K at the latest development.
-- Ines Kaldor: $2,957 when it began, $58.10M at the latest development.
+- Mei-Lin Achterberg: $5,961 when it began, $48.4K at the latest development.
+- Ines Kaldor: $2,957 when it began, $74.65M at the latest development.
 
 ## Public statements at the time
 
@@ -51,4 +52,4 @@ Achterberg Learning and Kestrel Analog signed a 6-month partnership. `EVT-00019`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

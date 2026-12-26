@@ -1,6 +1,6 @@
 # The Rise of Mei-Lin Achterberg
 
-**Type:** ascent. **Status:** dormant. **Began:** August, Year 2.
+**Type:** ascent. **Status:** unresolved. **Began:** August, Year 2.
 
 Mei-Lin Achterberg's net worth passed $100.0K in August, Year 2, reaching $105.5K, up from $62.6K at the start of the period.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

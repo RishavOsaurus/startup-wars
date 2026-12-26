@@ -1,6 +1,6 @@
 # Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection
 
-**Type:** courtship. **Status:** active. **Began:** August, Year 5.
+**Type:** courtship. **Status:** unresolved. **Began:** August, Year 5.
 
 Mei-Lin Achterberg rejected a partnership offer from Ines Kaldor, the latest rebuff in their ongoing courtship.
 
@@ -36,4 +36,4 @@ Mei-Lin Achterberg rejected Ines Kaldor's partnership offer. `EVT-00238`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

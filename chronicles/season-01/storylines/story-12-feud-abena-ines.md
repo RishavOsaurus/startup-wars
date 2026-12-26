@@ -1,6 +1,6 @@
 # Kaldor Breaks Contract With Solheim, Pays $100 Penalty
 
-**Type:** betrayal. **Status:** dormant. **Began:** July, Year 2.
+**Type:** betrayal. **Status:** unresolved. **Began:** July, Year 2.
 
 Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty, and broke the same contract again in May.
 
@@ -39,4 +39,4 @@ Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

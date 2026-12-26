@@ -9,35 +9,34 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$58.10M** |
-| Peak | $58.10M |
+| Net worth now | **$162.98M** |
+| Peak | $162.98M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Tickwave operators and capacity together toward its 118K-unit demand, funded by Kestrel profits. Keep Kestrel cash above $170K, then fund Ambient Timekeeping from dividends.
-- **Next objective:** Reach about 52 operators and 24K capacity by mid-Year 9, then staff up toward demand.
+- **Strategy, in their words:** Close the large Tickwave demand gap by adding operators and capacity in step, funded by Kestrel profits. Hold the cash floor, then fund Ambient Timekeeping from dividends.
+- **Next objective:** Reach about 178 operators and 68K Tickwave capacity by October, Year 9.
 - **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I dreamed too fast and dated things too carelessly.
 
 ## Lessons they recorded
 
-- Output is capped by staff and equipment together; grow both in the same month.
-- Verify live engine figures and contract IDs before every decision.
-- Reconcile records with rivals before offering or renewing anything.
-- Hiring is capped per action, so close staffing gaps over several months.
 - Pay dividends deliberately to fund new companies.
 - Demand was far above supply, so undersized staffing leaves margin on the table. Match hiring to demand.
 - Operator margin is so large that understaffing is the costliest mistake; match hiring to demand before cash becomes a constraint.
 - Capacity without operators earns nothing, so add both in step and keep hiring pace within the per-action cap.
 - Understaffing costs more than overspending on payroll. Add operators and capacity in step, and protect the cash floor before paying dividends.
+- Undersized staffing leaves the most money on the table. Match operators to demand before cash becomes the constraint, and keep contract IDs clean.
+- Operator margin dwarfs payroll cost, so hiring lags are the costliest error. Keep staff and capacity moving together.
+- Operator capacity is the binding constraint. Hire in step with capacity, and verify every contract ID line by line.
+- Each operator adds about $12K a month in margin, so hiring lags cost far more than payroll. Add capacity in the same step as staff.
+- Demand far exceeds supply, so the constraint is operators. Size hiring to the gap, not to a small step.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $60.73M.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $171.13M.
 
 ## Key moments
 
-- **September, Year 2**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00097`
-- **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
 - **June, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00140`
 - **August, Year 3**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00144`
@@ -81,14 +80,16 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **April, Year 9**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00439`
 - **April, Year 9**: Kestrel Analog paid a $200.0K dividend. `EVT-00443`
 - **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`
+- **May, Year 9**: Kestrel Analog passed $1.00M in monthly revenue. `EVT-00451`
+- **July, Year 9**: Ines Kaldor's net worth passed $100.00M, reaching $115.23M. `EVT-00462`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 61 | 25 | 60 | April, Year 9: broke our partnership contract |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | April, Year 9: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 85 | November, Year 8: our companies became partners |
+| [Dorian Stroud](dorian.md) | 56 | 25 | 60 | April, Year 9: broke our partnership contract |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | May, Year 9: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 95 | 0 | 85 | September, Year 9: broke a contract with Abena Solheim |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
@@ -134,3 +135,4 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | June, Year 8 | $9.40M |
 | November, Year 8 | $22.37M |
 | April, Year 9 | $58.10M |
+| September, Year 9 | $162.98M |

@@ -1,6 +1,6 @@
 # Achterberg's Breach Tests Solheim's Partnership Ties
 
-**Type:** betrayal. **Status:** dormant. **Began:** June, Year 2.
+**Type:** betrayal. **Status:** unresolved. **Began:** June, Year 2.
 
 Mei-Lin Achterberg broke a partnership contract with Abena Solheim in July, Year 4, adding to the breaches Solheim faced that month.
 
@@ -33,4 +33,4 @@ Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00087`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,8 +1,8 @@
-# Quillon and Plainwork Start New 12-Month Partnership
+# Quillon and Plainwork Start Fresh Twelve-Month Pact
 
-**Type:** alliance. **Status:** active. **Began:** March, Year 1.
+**Type:** alliance. **Status:** resolved. **Began:** March, Year 1.
 
-After their earlier agreement ran its full term, Quillon Advisory and Plainwork Learning signed a new 12-month partnership in October, Year 6.
+Quillon Advisory and Plainwork Learning signed a new 12-month partnership in August after a previous agreement between their founders ran its full term.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Quillon Advisory, Plainwork Learning
@@ -32,11 +32,13 @@ Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015
 - **October, Year 7**: The partnership agreement between Rafa Quillon and Abena Solheim ran its full term. `EVT-00349`
 - **September, Year 8**: The partnership agreement between Rafa Quillon and Abena Solheim ran its full term. `EVT-00405`
 - **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
+- **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
+- **September, Year 9** (turning point): Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 
 ## Money
 
-- Rafa Quillon: $6,509 when it began, $65.90M at the latest development.
-- Abena Solheim: $6,301 when it began, $2,915 at the latest development.
+- Rafa Quillon: $6,509 when it began, $116.10M at the latest development.
+- Abena Solheim: $6,301 when it began, $696 at the latest development.
 
 ## Public statements at the time
 
@@ -52,4 +54,4 @@ Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015
 
 ## Outcome
 
-Still unfolding.
+The relationship ruptured. Rafa Quillon broke a partnership contract with Abena Solheim.

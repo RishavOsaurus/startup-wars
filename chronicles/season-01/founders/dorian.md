@@ -9,38 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$175.56M** |
-| Peak | $410.67M |
+| Net worth now | **$1.10B** |
+| Peak | $1.10B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fill operations staffing across Rescue, Forge and Tallyframe, add equipment where capacity binds, and scale Forge and Tallyframe to shrink Rescue's profit share. Keep every contract clean.
-- **Next objective:** Reach full operations staffing on all three products within four months.
+- **Strategy, in their words:** Fund equipment and operations staff so all three products serve demand. Forge's margin is the biggest lever. Keep Rescue profitable and every contract exact.
+- **Next objective:** Add capacity for Forge Ledger and staff to match demand by year end.
 - **How they see themselves:** Richest I've been and still hungry. Rescue carries too much of the profit, and fixing that is the job. Staffing is the choke point, not demand.
 
 ## Lessons they recorded
 
-- Confirm contract terms on both engines in writing before anyone has to ask.
-- Find the binding constraint before spending; unserved demand is wasted when staffing caps sales.
-- Hiring is capped per action, so large staffing gaps close over several months.
 - Check reported hire limits before planning; rejected actions change nothing.
 - Never overstate a penalty claim. Trust lost that way is hard to win back.
 - Per-action hire caps mean large staffing gaps close over several months. Stack hires across actions and track the constraint each month.
 - Per-action hire caps mean large staffing gaps close over several months; stack hires across actions and track the binding constraint each month.
 - Per-action hire caps can be stacked in one month to close large gaps faster.
 - Per-action hire caps can be stacked in one month to close large gaps faster, provided cash covers the payroll.
+- Per-action hire caps can be stacked in one month, but payroll and one-off hiring costs must be checked against profit first.
+- Check the binding constraint each month: equipment now limits sales, not staff. Also, cite contract IDs exactly.
+- Stacked hires close large staffing gaps in one month when payroll and hiring cost are covered by profit.
+- Once staffing is fixed, equipment becomes the binding constraint. Re-check the limiter each month, and size capacity from the unmet-demand gap times the per-unit expansion cost.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $174.76M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $1.10B.
 
 ## Key moments
 
-- **January, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00068`
-- **March, Year 2**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00078`
-- **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
-- **January, Year 3**: Dorian Stroud's net worth passed $1.00M, reaching $1.05M. `EVT-00111`
-- **March, Year 3**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00118`
 - **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
 - **April, Year 3**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00131`
 - **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
@@ -81,6 +77,11 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **December, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00419`
 - **March, Year 9**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00436`
 - **April, Year 9**: Dorian Stroud broke a partnership contract with Ines Kaldor. `EVT-00444`
+- **June, Year 9**: Stroud Ledger Works passed $10.00M in monthly revenue. `EVT-00456`
+- **July, Year 9**: Stroud Ledger Works put $2.00M into new capacity for Tallyframe. `EVT-00458`
+- **September, Year 9**: Stroud Ledger Works put $7.70M into new capacity for Forge Ledger. `EVT-00470`
+- **September, Year 9**: Stroud Ledger Works put $580.0K into new capacity for Ledger Rescue. `EVT-00472`
+- **September, Year 9**: Dorian Stroud's net worth passed $1.00B, reaching $1.10B. `EVT-00479`
 
 ## Relationships
 
@@ -88,7 +89,7 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 9: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 28 | 58 | 45 | April, Year 9: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 28 | 59 | 45 | September, Year 9: rejected my partnership offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
@@ -134,3 +135,4 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | June, Year 8 | $366.88M |
 | November, Year 8 | $169.16M |
 | April, Year 9 | $175.56M |
+| September, Year 9 | $1.10B |
