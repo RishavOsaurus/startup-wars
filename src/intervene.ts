@@ -1,6 +1,6 @@
 import { World, clamp } from './engine/world.ts';
 
-/** One random event triggered by the experiment's owner during Season 1. Moves no money. */
+/** One-off event, applied with --trigger-break when resuming a run. Moves no money. */
 export function triggerBreak(w: World, founderId: string): void {
   const c = w.owned(founderId).sort((a, b) => b.valuation - a.valuation)[0], p = c?.products.find(x => x.active);
   if (!c || !p) throw new Error(`${founderId} has no active product`);

@@ -86,7 +86,7 @@ test('founders can pay each other, but never more than they have', () => {
   const { w } = make(); ok(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 100 }); assert.equal(w.ledger.balance('f:rafa'), 10_100);
   bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 9_901 }, /Insufficient/); bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: -5 }, /between/);
 });
-test('an owner-triggered event moves no money and keeps the books balanced', () => {
+test('a triggered event moves no money and keeps the books balanced', () => {
   const { w } = make(); ok(w, 'ines', found()); const before = JSON.stringify(w.s.accounts);
   triggerBreak(w, 'ines'); assert.equal(JSON.stringify(w.s.accounts), before); w.advanceMonth();
 });
