@@ -5,3 +5,4 @@
 - **June, Year 2**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00087`
 - **July, Year 2**: Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 - **August, Year 2**: Mei-Lin Achterberg's net worth passed $100.0K, reaching $105.5K. `EVT-00093`
+- **January, Year 3**: Dorian Stroud's net worth passed $1.00M, reaching $1.05M. `EVT-00111`

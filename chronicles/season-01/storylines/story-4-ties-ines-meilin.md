@@ -1,8 +1,8 @@
-# Achterberg and Kaldor Sign Partnership Deals
+# Achterberg and Kaldor's Partnership Ran Its Full Term
 
 **Type:** alliance. **Status:** active. **Began:** May, Year 1.
 
-Achterberg Learning and Kestrel Analog signed a six-month partnership and then a twelve-month partnership, and the agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.
+The Achterberg and Kaldor partnership ran its full term, and Achterberg Learning also signed a 12-month deal with Kestrel Analog (EVT-00052, EVT-00097, EVT-00102).
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog

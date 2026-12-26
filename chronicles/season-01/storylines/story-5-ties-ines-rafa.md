@@ -1,8 +1,8 @@
-# Kaldor and Quillon Sign Six-Month Partnership
+# Kaldor and Quillon's Six-Month Deal Ran Its Term
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Kestrel Analog and Quillon Advisory signed a six-month partnership, which ran its full term between Ines Kaldor and Rafa Quillon.
+Kestrel Analog and Quillon Advisory signed a six-month partnership that ran its full term, followed by a 12-month partnership in October (EVT-00026, EVT-00059, EVT-00100).
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory

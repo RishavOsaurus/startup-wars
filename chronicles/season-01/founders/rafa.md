@@ -9,31 +9,30 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$18.8K** |
+| Net worth now | **$27.5K** |
 | Peak | $63.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund Deal Desk reach with cheap outside equity and steady R&D, grow demand past capacity, and keep partnerships clean and sequential.
-- **Next objective:** Lift Deal Desk monthly sales past 20 units by Q1 Year 3.
-- **How they see themselves:** Still quick and charming, but I've been too patient. Steady profit is safe, and it won't catch Dorian. I'm ready to move faster.
+- **Strategy, in their words:** Fund R&D to lift Deal Desk quality past 50, grow reach steadily, and keep partnerships clean. Raise outside equity once profit and quality justify a realistic valuation.
+- **Next objective:** Reach Deal Desk quality 50 and sell 31+ units a month before the May raise.
+- **How they see themselves:** Still quick and charming, but I waited too long. Steady profit won't catch Dorian, so I need to move faster.
 
 ## Lessons they recorded
 
-- Dorian responds to written terms with both company IDs. Partnerships work best when terms are simple and renewed early.
-- Restate terms in writing with both company IDs in every message and offer, so there is no ambiguity about which deal is meant.
-- Dorian needs every deliverable in one complete message. A cut-off restatement costs time, so I should send full terms at once.
-- Low quality caps demand, so a small steady R&D budget matters even when cash is tight.
-- Demand is the binding limit, not capacity. Borrowing for reach pays back faster than waiting on profit.
-- Overlapping partnership contracts with the same partner create confusion. State which contract governs and what happens at each expiry, in one written message.
-- Borrowing for reach pays back faster than waiting on profit, and a steady R&D budget matters even when cash is tight.
-- Overlapping contracts with the same partner need one written message naming company IDs and which contract governs at each expiry.
-- Cheap outside equity at fair value funds reach better than my thin profit does, and a funded R&D line matters even when cash looks fine.
-- Price outside equity at what investors will actually pay. Overpricing cost me the round.
+- For overlapping contracts, send one written message naming the governing deal and what happens at each expiry.
+- Price outside equity at what investors will pay, not what I hope for.
+- Test reach with a small campaign before committing bigger spend.
+- Keep R&D funded even when cash looks fine; quality caps demand.
+- Borrow for reach only when it pays back faster than waiting on profit.
+- Contracts that expire naturally carry no penalty, so confirm that in writing before a renewal conversation.
+- Quality is the ceiling on demand. Fund R&D before spending more on reach.
+- Quality caps demand, so R&D has to come before extra marketing spend.
+- Verbal renewal promises can be confused with live contracts. Always check contract IDs and terms against my own records before acting.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $20.6K.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $30.2K.
 
 ## Key moments
 
@@ -53,45 +52,42 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **June, Year 2**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00090`
 - **October, Year 2**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00100`
 - **November, Year 2**: Quillon Advisory raised $10.0K from outside investors for 9.0% of the company. `EVT-00101`
+- **March, Year 3**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00118`
+- **March, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00120`
+- **March, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00121`
+- **April, Year 3**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00133`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 26 | 0 | 20 | October, Year 2: we agreed a partnership deal |
-| [Dorian Stroud](dorian.md) | 100 | 0 | 85 | June, Year 2: accepted my partnership offer |
-| [Mei-Lin Achterberg](meilin.md) | 26 | 0 | 20 | June, Year 2: broke a contract with Abena Solheim |
-| [Abena Solheim](abena.md) | 100 | 0 | 35 | July, Year 2: broke a contract with Ines Kaldor |
+| [Ines Kaldor](ines.md) | 32 | 0 | 20 | October, Year 2: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 3: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 32 | 0 | 35 | April, Year 3: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 99 | 0 | 50 | March, Year 3: partnership agreement completed as promised |
 
 ## Said in public
 
 > “This year taught me that partnerships beat paid ads when everyone keeps their word, and that's how we stayed profitable. Next year, expect me to move faster. Deal Desk is heading for five clients a month, and I'll be watching for the next deal worth grabbing. Dorian's ahead for now, but not for long.” (January, Year 2)
+
+> “This year taught me that being underestimated only helps if I act on it. I waited too long and let cheap reach sit idle. Clear contracts are cheap insurance. Expect me to raise money in May and spend it quickly. Dorian's lead is real, but I intend to close the gap.” (January, Year 3)
 
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| January, Year 1 | $7,164 |
 | February, Year 1 | $6,509 |
-| March, Year 1 | $6,062 |
 | April, Year 1 | $5,709 |
-| May, Year 1 | $5,476 |
 | June, Year 1 | $5,703 |
-| July, Year 1 | $12.8K |
 | August, Year 1 | $20.3K |
-| September, Year 1 | $25.2K |
 | October, Year 1 | $34.9K |
-| November, Year 1 | $42.6K |
 | December, Year 1 | $48.0K |
-| January, Year 2 | $54.9K |
 | February, Year 2 | $53.6K |
-| March, Year 2 | $61.0K |
 | April, Year 2 | $51.5K |
-| May, Year 2 | $63.8K |
 | June, Year 2 | $41.5K |
-| July, Year 2 | $35.8K |
 | August, Year 2 | $11.1K |
-| September, Year 2 | $9,857 |
 | October, Year 2 | $8,557 |
-| November, Year 2 | $18.8K |
+| December, Year 2 | $18.3K |
+| February, Year 3 | $28.1K |
+| April, Year 3 | $27.5K |

@@ -1,6 +1,6 @@
 # Mei-Lin Achterberg Breaks Faith With Abena Solheim
 
-**Type:** betrayal. **Status:** active. **Began:** June, Year 2.
+**Type:** betrayal. **Status:** dormant. **Began:** June, Year 2.
 
 Mei-Lin Achterberg broke a partnership contract with Abena Solheim in June, Year 2.
 

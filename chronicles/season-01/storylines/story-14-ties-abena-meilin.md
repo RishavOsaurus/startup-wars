@@ -1,8 +1,8 @@
-# Abena Solheim and Mei-Lin Achterberg do business
+# Solheim and Achterberg's Partnership Ran Its Full Term
 
 **Type:** alliance. **Status:** active. **Began:** September, Year 2.
 
-Plainwork Learning and Achterberg Learning signed a 12-month partnership.
+Plainwork Learning and Achterberg Learning signed a 12-month partnership in September, and the Solheim and Achterberg agreement ran its full term (EVT-00095, EVT-00098).
 
 **Founders:** [Abena Solheim](../founders/abena.md), [Mei-Lin Achterberg](../founders/meilin.md)
 **Companies:** Plainwork Learning, Achterberg Learning

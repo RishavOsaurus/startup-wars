@@ -1,6 +1,6 @@
 # Economy Shifts From Expansion Into Boom
 
-**Type:** economy. **Status:** active. **Began:** May, Year 2.
+**Type:** economy. **Status:** dormant. **Began:** May, Year 2.
 
 The economy moved from expansion into boom in May, Year 2.
 
