@@ -1,0 +1,26 @@
+{
+  "name": "startup-wars",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Five autonomous AI founders, $10,000 each, one simulated economy.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "mock": "node --experimental-strip-types --no-warnings src/run.ts --mode mock",
+    "experiment": "node --experimental-strip-types --no-warnings src/run.ts --mode live",
+    "view": "node --experimental-strip-types --no-warnings src/view.ts",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.8",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
+  }
+}
