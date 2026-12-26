@@ -1,6 +1,6 @@
 # Ines Kaldor Takes Control of Plainwork Learning
 
-**Type:** takeover. **Status:** dormant. **Began:** April, Year 11.
+**Type:** takeover. **Status:** unresolved. **Began:** April, Year 11.
 
 Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it, leaving Abena with 30%.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Achterberg and Quillon Chain Back-to-Back Partnerships
 
-**Type:** alliance. **Status:** active. **Began:** January, Year 10.
+**Type:** alliance. **Status:** unresolved. **Began:** January, Year 10.
 
 Achterberg Learning and Quillon Advisory completed a 12-month partnership, then signed a 3-month partnership in June, Year 14.
 
@@ -40,4 +40,4 @@ The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its fu
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

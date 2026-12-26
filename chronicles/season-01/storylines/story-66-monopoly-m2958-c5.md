@@ -1,6 +1,6 @@
 # Stroud Ledger Works takes over Autonomous Grid Ledgers
 
-**Type:** monopoly. **Status:** dormant. **Began:** December, Year 13.
+**Type:** monopoly. **Status:** unresolved. **Began:** December, Year 13.
 
 Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers.
 
@@ -25,4 +25,4 @@ Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers. `E
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

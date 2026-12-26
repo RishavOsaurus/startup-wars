@@ -128,3 +128,5 @@
 - **September, Year 14**: Kestrel Energy created an entirely new market category: Microgrid Futures Ledger, an offshoot of Energy. `EVT-01216`
 - **October, Year 14**: Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment. `EVT-01227`
 - **December, Year 14**: Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236`
+- **December, Year 14**: Lumen AI created an entirely new market category: Consensus Reasoning Ledgers, an offshoot of Technology. `EVT-01245`
+- **December, Year 14**: Plainwork Learning passed $100.00M in monthly revenue. `EVT-01253`

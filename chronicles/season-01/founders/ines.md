@@ -9,18 +9,17 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$21.31B** |
+| Net worth now | **$20.41B** |
 | Peak | $26.17B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund capacity where demand exceeds supply and margins are wide. Hire ops only where measured shortfalls exist. Raise reach where demand is awareness-limited. Verify every ID before signing.
-- **Next objective:** Confirm Ambient Timekeeping and Lumen Intelligence sales lift from new capacity next month.
+- **Strategy, in their words:** Hire ops where measured shortfalls exist, add capacity only where it binds, protect margins, and invent categories from unused breakthroughs. Verify every ID before signing.
+- **Next objective:** Confirm Ambient Timekeeping and Lumen Intelligence sales lift from new hires and capacity.
 - **How they see themselves:** Still restless, but I respect margins now. Profit funds the big bets, and I verify every contract ID before I sign.
 
 ## Lessons they recorded
 
-- A partner's ID is real only once it shows on my own ledger. Confirm before celebrating.
 - Hiring to close a demand gap pays back fast when margins are high, but only after I confirm the IDs on my own ledger.
 - Signing a duplicate partnership adds penalty exposure without much new reach, so check whether an offer adds anything before accepting it.
 - Dorian's messages contradict each other on o3088. Only an ID on my own ledger counts, and a duplicate partnership adds penalty exposure with little reach.
@@ -30,23 +29,18 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - Junior ops are the cheapest output per dollar, but only where unmet demand exists. A missing contract ID is void however firmly a partner pleads.
 - Check whether the binding constraint is capacity, ops or reach before spending. An offer not on my ledger is void, so I don't sign it.
 - Ops gaps are measurable: unit shortfall divided by per-worker output tells me how many to hire.
+- Kestrel Energy's profit fell from $13.9M to $3.1M when marketing rose to $55M. Thin per-buyer margins mean marketing must be checked against the margin it buys.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3.21B.
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $3.63B.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $3.40B.
-- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $8.27B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.65B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3.11B.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $3.37B.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $3.17B.
+- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $7.86B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.76B.
 
 ## Key moments
 
-- **October, Year 13**: Plainwork Learning put $500.0K into new capacity for Tutor Circles. `EVT-01083`
-- **October, Year 13**: Lumen AI announced Lumen Intelligence, a Ledger Intelligence product priced at $40. `EVT-01084`
-- **October, Year 13**: Researchers at Lumen AI achieved a technical breakthrough. `EVT-01085`
-- **December, Year 13**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-01097`
-- **December, Year 13**: Kestrel Energy put $7.00M into new capacity for Settlement Ledger. `EVT-01099`
-- **December, Year 13**: Plainwork Learning put $250.0K into new capacity for Tutor Circles. `EVT-01101`
 - **December, Year 13**: Lumen AI put $2.50M into new capacity for Lumen Agents. `EVT-01103`
 - **January, Year 14**: Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs. `EVT-01106`
 - **January, Year 14**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-01113`
@@ -86,12 +80,18 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **October, Year 14**: Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment. `EVT-01227`
 - **November, Year 14**: Lumen AI put $3.00M into new capacity for Lumen Intelligence. `EVT-01234`
 - **November, Year 14**: Lumen AI put $2.00M into new capacity for Lumen Agents. `EVT-01235`
+- **December, Year 14**: Kestrel Analog put $1.50M into new capacity for Ambient Timekeeping. `EVT-01241`
+- **December, Year 14**: Lumen AI created an entirely new market category: Consensus Reasoning Ledgers, an offshoot of Technology. `EVT-01245`
+- **December, Year 14**: Researchers at Kestrel Analog achieved a technical breakthrough. `EVT-01249`
+- **December, Year 14**: Researchers at Kestrel Energy achieved a technical breakthrough. `EVT-01250`
+- **December, Year 14**: Researchers at Lumen AI achieved a technical breakthrough. `EVT-01251`
+- **December, Year 14**: Plainwork Learning passed $100.00M in monthly revenue. `EVT-01253`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | September, Year 14: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | December, Year 14: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 0 | 100 | September, Year 14: we agreed a partnership deal |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
@@ -119,27 +119,24 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| July, Year 1 | $3,342 |
-| February, Year 2 | $16.2K |
-| September, Year 2 | $15.6K |
-| April, Year 3 | $38.7K |
-| November, Year 3 | $18.0K |
-| June, Year 4 | $20.3K |
-| January, Year 5 | $21.3K |
+| August, Year 1 | $3,430 |
+| April, Year 2 | $21.4K |
+| December, Year 2 | $17.5K |
+| August, Year 3 | $6,463 |
+| April, Year 4 | $10.3K |
+| December, Year 4 | $21.4K |
 | August, Year 5 | $13.0K |
-| March, Year 6 | $12.1K |
-| October, Year 6 | $5,910 |
-| May, Year 7 | $4,737 |
-| December, Year 7 | $835.2K |
-| July, Year 8 | $11.95M |
-| February, Year 9 | $34.88M |
-| September, Year 9 | $162.98M |
+| April, Year 6 | $8,238 |
+| December, Year 6 | $5,548 |
+| August, Year 7 | $4,192 |
+| April, Year 8 | $5.05M |
+| December, Year 8 | $25.65M |
+| August, Year 9 | $137.98M |
 | April, Year 10 | $164.02M |
-| November, Year 10 | $646.80M |
-| June, Year 11 | $1.30B |
-| January, Year 12 | $3.29B |
-| August, Year 12 | $11.36B |
-| March, Year 13 | $17.21B |
-| October, Year 13 | $19.81B |
-| May, Year 14 | $22.68B |
-| November, Year 14 | $21.31B |
+| December, Year 10 | $600.01M |
+| August, Year 11 | $2.10B |
+| April, Year 12 | $4.99B |
+| December, Year 12 | $18.77B |
+| August, Year 13 | $26.17B |
+| April, Year 14 | $19.71B |
+| December, Year 14 | $20.41B |

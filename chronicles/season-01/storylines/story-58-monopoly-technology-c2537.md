@@ -1,6 +1,6 @@
 # Lumen AI Takes Over Technology Spending
 
-**Type:** monopoly. **Status:** dormant. **Began:** July, Year 13.
+**Type:** monopoly. **Status:** unresolved. **Began:** July, Year 13.
 
 Lumen AI now takes 30% of all spending in Technology.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

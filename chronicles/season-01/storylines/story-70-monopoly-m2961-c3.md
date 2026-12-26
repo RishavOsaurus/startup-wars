@@ -1,6 +1,6 @@
 # Quillon Advisory Takes 25% of Deal Ledger Engines
 
-**Type:** monopoly. **Status:** active. **Began:** March, Year 14.
+**Type:** monopoly. **Status:** unresolved. **Began:** March, Year 14.
 
 Quillon Advisory now takes 25% of all spending in Deal Ledger Engines, a new category created by Stroud Ledger Works.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

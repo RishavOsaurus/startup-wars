@@ -1,6 +1,6 @@
 # Kaldor-Quillon Partnership Runs Full Term After Buyback
 
-**Type:** alliance. **Status:** active. **Began:** June, Year 1.
+**Type:** alliance. **Status:** unresolved. **Began:** June, Year 1.
 
 Quillon Advisory bought back all of Ines Kaldor's shares for $27,258,018, Lumen AI signed a 12-month partnership with Quillon, and the Kaldor-Quillon partnership ran its full term.
 

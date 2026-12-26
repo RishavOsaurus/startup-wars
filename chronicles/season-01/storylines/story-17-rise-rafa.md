@@ -1,6 +1,6 @@
 # Quillon Climbs From $1.00M to $100.00M
 
-**Type:** ascent. **Status:** dormant. **Began:** November, Year 4.
+**Type:** ascent. **Status:** unresolved. **Began:** November, Year 4.
 
 Rafa Quillon's net worth passed $1.00M, then $10.00M, and in June passed $100.00M to reach $107.11M.
 

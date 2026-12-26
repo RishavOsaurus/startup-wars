@@ -1,6 +1,6 @@
 # Abena Solheim's Fortune Unravels in July
 
-**Type:** fall. **Status:** active. **Began:** July, Year 14.
+**Type:** fall. **Status:** unresolved. **Began:** July, Year 14.
 
 Abena Solheim lost $2.96B of net worth in a single month, falling to $2.49B.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

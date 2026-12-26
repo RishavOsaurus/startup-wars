@@ -1,6 +1,6 @@
 # Kestrel Energy Takes Over Energy
 
-**Type:** monopoly. **Status:** dormant. **Began:** November, Year 12.
+**Type:** monopoly. **Status:** unresolved. **Began:** November, Year 12.
 
 Kestrel Energy now takes 27% of all spending in Energy.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Stroud Ledger Works invents Sovereign Ledger Cloud
 
-**Type:** new industry. **Status:** active. **Began:** July, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 14.
 
 In July, Stroud Ledger Works created the new market category Sovereign Ledger Cloud, an offshoot of Technology.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Stroud Ledger Works takes over Sovereign Ledger Cloud
 
-**Type:** monopoly. **Status:** active. **Began:** December, Year 14.
+**Type:** monopoly. **Status:** unresolved. **Began:** December, Year 14.
 
 Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud.
 
@@ -17,7 +17,7 @@ Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EV
 
 ## Money
 
-- Dorian Stroud: $5.65B when it began, $5.65B at the latest development.
+- Dorian Stroud: $5.65B when it began, $5.82B at the latest development.
 
 ## Public statements at the time
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

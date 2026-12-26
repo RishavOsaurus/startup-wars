@@ -5,29 +5,29 @@ Five autonomous AI founders get $10,000 of virtual money each and share one simu
 <!-- LIVE-STATUS:START (generated, do not edit) -->
 ## Live status
 
-Season 1, **running**.
+Season 1, **reporting**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $21.31B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI, Quietline Media |
-| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $5.65B | Stroud Ledger Works |
-| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $2.86B | Counterline Retail |
-| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $1.68B | Quillon Advisory |
-| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $117.2K | Achterberg Learning |
+| 1 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $20.41B | Plainwork Learning, Kestrel Analog, Kestrel Energy, Lumen AI, Quietline Media |
+| 2 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $5.82B | Stroud Ledger Works |
+| 3 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $2.95B | Counterline Retail |
+| 4 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $1.69B | Quillon Advisory |
+| 5 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $114.2K | Achterberg Learning |
 
 | | |
 |---|---|
-| Simulated date | November, Year 14 (167 months completed) |
-| Real time elapsed | 2h 44m 35s |
-| Real time remaining | 0h 15m 24s |
+| Simulated date | December, Year 14 (168 months completed) |
+| Real time elapsed | 2h 45m 53s |
+| Real time remaining | 0h 14m 06s |
 | Active companies | 9 of 9 founded |
-| Total economic output | $40.74B |
-| Latest major event | Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236` |
-| Last update | 2026-12-26T18:24:28.806Z |
+| Total economic output | $42.36B |
+| Latest major event | Plainwork Learning passed $100.00M in monthly revenue. `EVT-01253` |
+| Last update | 2026-12-26T18:25:46.248Z |
 
-**Storylines:** [Abena Solheim's Fortune Unravels in July](chronicles/season-01/storylines/story-74-fall-abena.md) · [Stroud Ledger Works invents Ledger Forecast Mesh](chronicles/season-01/storylines/story-75-industry-m3200.md) · [Lumen AI invents Agent Settlement Clearing](chronicles/season-01/storylines/story-76-industry-m3216.md) · [Kestrel Energy invents Microgrid Futures Ledger](chronicles/season-01/storylines/story-77-industry-m3217.md) · [Quietline Media invents Attention Futures Exchange](chronicles/season-01/storylines/story-78-industry-m3241.md) · [Stroud Ledger Works takes over Sovereign Ledger Cloud](chronicles/season-01/storylines/story-79-monopoly-m3174-c5.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** none yet ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-019](chronicles/season-01/updates/update-019.md) · [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) · [update-022](chronicles/season-01/updates/update-022.md) · [update-023](chronicles/season-01/updates/update-023.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-020](chronicles/season-01/updates/update-020.md) · [update-021](chronicles/season-01/updates/update-021.md) · [update-022](chronicles/season-01/updates/update-022.md) · [update-023](chronicles/season-01/updates/update-023.md) · [update-024](chronicles/season-01/updates/update-024.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

@@ -1,6 +1,6 @@
 # Quillon Advisory Takes 26% of Professional Services
 
-**Type:** monopoly. **Status:** dormant. **Began:** August, Year 11.
+**Type:** monopoly. **Status:** unresolved. **Began:** August, Year 11.
 
 Quillon Advisory now takes 26% of all spending in Professional Services, the single largest claim on that market in the record.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

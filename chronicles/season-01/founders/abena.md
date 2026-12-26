@@ -9,18 +9,17 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$2.86B** |
+| Net worth now | **$2.95B** |
 | Peak | $6.10B |
 
 ## Where they stand
 
 - **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, priced for loyalty. Verify headcount, payroll and capacity before spending. Sign only contracts both ledgers confirm.
-- **Next objective:** Reconcile Counterline's headcount, payroll and throughput before any hiring.
+- **Next objective:** Reconcile Counterline's headcount, payroll and per-worker throughput before any hiring.
 - **How they see themselves:** I am smaller than a year ago and more careful about what I sign. Counterline is my focus, and Quietline Pass must earn its place before anything else follows.
 
 ## Lessons they recorded
 
-- Check that staff listings match payroll before trusting a capacity figure, and say what the ledger cannot verify.
 - Staff listings, payroll and capacity figures can disagree; reconcile them before trusting any bottleneck.
 - Staff count, payroll and per-worker throughput disagree by several-fold; reconcile before trusting any capacity number.
 - Restate every term in full, and never accept a second contract that overlaps an existing one.
@@ -30,12 +29,13 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - Headcount, payroll and per-worker throughput can disagree by a wide margin. Check headcount times base pay against stated payroll before trusting any staffing or bottleneck figure.
 - Headcount times base pay barely matches stated payroll, and throughput per worker doesn't match capacity. Any bottleneck figure built on those numbers is unreliable.
 - Per-worker throughput times total headcount can fall far short of units actually sold. A bottleneck diagnosis built on those figures is unreliable until the ledgers agree.
+- Idle capacity can hide a staffing problem. Sales far above workers times throughput means one of my figures is wrong, so verify before acting.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3.21B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.65B.
-- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $2.59B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3.11B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $2.76B.
+- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $2.68B.
 
 ## Key moments
 
@@ -89,7 +89,7 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -78 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -82 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 14: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 19 | 90 | March, Year 14: partnership agreement completed as promised |
@@ -117,27 +117,24 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| July, Year 1 | $3,701 |
-| February, Year 2 | $2,378 |
-| September, Year 2 | $1,420 |
-| April, Year 3 | $3,275 |
-| November, Year 3 | $11.4K |
-| June, Year 4 | $4,871 |
-| January, Year 5 | $5,049 |
+| August, Year 1 | $3,319 |
+| April, Year 2 | $2,030 |
+| December, Year 2 | $1,678 |
+| August, Year 3 | $11.4K |
+| April, Year 4 | $8,146 |
+| December, Year 4 | $4,074 |
 | August, Year 5 | $15.1K |
-| March, Year 6 | $14.3K |
-| October, Year 6 | $8,763 |
-| May, Year 7 | $7,100 |
-| December, Year 7 | $4,110 |
-| July, Year 8 | $3,409 |
-| February, Year 9 | $2,591 |
-| September, Year 9 | $696 |
+| April, Year 6 | $17.9K |
+| December, Year 6 | $3,862 |
+| August, Year 7 | $4,391 |
+| April, Year 8 | $3,542 |
+| December, Year 8 | $3,106 |
+| August, Year 9 | $838 |
 | April, Year 10 | $0 |
-| November, Year 10 | $0 |
-| June, Year 11 | $210.03M |
-| January, Year 12 | $134.78M |
-| August, Year 12 | $738.29M |
-| March, Year 13 | $1.11B |
-| October, Year 13 | $353.32M |
-| May, Year 14 | $6.10B |
-| November, Year 14 | $2.86B |
+| December, Year 10 | $0 |
+| August, Year 11 | $296.31M |
+| April, Year 12 | $154.61M |
+| December, Year 12 | $1.53B |
+| August, Year 13 | $354.46M |
+| April, Year 14 | $5.33B |
+| December, Year 14 | $2.95B |

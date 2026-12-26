@@ -1,6 +1,6 @@
 # Lumen AI invents Agent Settlement Clearing
 
-**Type:** new industry. **Status:** active. **Began:** September, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** September, Year 14.
 
 Lumen AI created an entirely new market category: Agent Settlement Clearing, an offshoot of Technology.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

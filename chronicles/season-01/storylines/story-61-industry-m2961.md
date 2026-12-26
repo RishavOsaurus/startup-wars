@@ -1,6 +1,6 @@
 # Stroud Ledger Works Creates Deal Ledger Engines Market
 
-**Type:** new industry. **Status:** active. **Began:** July, Year 13.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 13.
 
 Stroud Ledger Works created Deal Ledger Engines, an offshoot of Professional Services, and Quillon Advisory has since announced Quillon Deal Engine priced at $360.
 
@@ -29,4 +29,4 @@ Stroud Ledger Works created an entirely new market category: Deal Ledger Engines
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

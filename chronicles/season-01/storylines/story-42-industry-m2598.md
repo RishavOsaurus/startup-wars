@@ -1,6 +1,6 @@
 # Lumen AI Creates Autonomous Reasoning Agents Category
 
-**Type:** new industry. **Status:** dormant. **Began:** January, Year 12.
+**Type:** new industry. **Status:** unresolved. **Began:** January, Year 12.
 
 Lumen AI created the Autonomous Reasoning Agents category, a Technology offshoot, and announced Lumen Agents priced at $40.
 
@@ -26,4 +26,4 @@ Lumen AI created an entirely new market category: Autonomous Reasoning Agents, a
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Lumen AI Invents Sealed Reasoning Ledgers
 
-**Type:** new industry. **Status:** dormant. **Began:** October, Year 12.
+**Type:** new industry. **Status:** unresolved. **Began:** October, Year 12.
 
 In October Lumen AI created the new market category Sealed Reasoning Ledgers, an offshoot of Technology.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

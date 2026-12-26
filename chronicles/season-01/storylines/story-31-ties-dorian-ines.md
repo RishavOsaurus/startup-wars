@@ -1,6 +1,6 @@
 # Stroud-Kaldor Partnership Completes Full Term
 
-**Type:** alliance. **Status:** active. **Began:** December, Year 9.
+**Type:** alliance. **Status:** unresolved. **Began:** December, Year 9.
 
 The Stroud and Kaldor partnership ran its full term, and Stroud Ledger Works signed a 12-month partnership with Plainwork Learning.
 
@@ -47,11 +47,12 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 - **July, Year 14**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-01195`
 - **September, Year 14**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-01219`
 - **September, Year 14**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-01220`
+- **December, Year 14**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-01252`
 
 ## Money
 
-- Ines Kaldor: $224.60M when it began, $23.04B at the latest development.
-- Dorian Stroud: $1.46B when it began, $6.55B at the latest development.
+- Ines Kaldor: $224.60M when it began, $20.41B at the latest development.
+- Dorian Stroud: $1.46B when it began, $5.82B at the latest development.
 
 ## Public statements at the time
 
@@ -67,4 +68,4 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

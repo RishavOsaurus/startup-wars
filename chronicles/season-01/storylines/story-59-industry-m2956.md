@@ -1,6 +1,6 @@
 # Stroud Ledger Works Invents Ledger Oracle
 
-**Type:** new industry. **Status:** dormant. **Began:** July, Year 13.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 13.
 
 Stroud Ledger Works created Ledger Oracle, a new market category and offshoot of Technology.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Stroud's Pursuit of Quillon Meets Repeated Rejection
 
-**Type:** courtship. **Status:** dormant. **Began:** June, Year 8.
+**Type:** courtship. **Status:** unresolved. **Began:** June, Year 8.
 
 Dorian Stroud's partnership overtures to Rafa Quillon were turned down, and Stroud also rejected a Quillon noncompete offer.
 

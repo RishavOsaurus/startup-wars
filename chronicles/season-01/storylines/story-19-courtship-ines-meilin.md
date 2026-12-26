@@ -1,6 +1,6 @@
 # Kaldor and Achterberg Trade Partnership Rejections
 
-**Type:** courtship. **Status:** dormant. **Began:** August, Year 5.
+**Type:** courtship. **Status:** unresolved. **Began:** August, Year 5.
 
 Mei-Lin Achterberg rejected Ines Kaldor's partnership offers twice, and Ines Kaldor later rejected Mei-Lin Achterberg's partnership offer.
 

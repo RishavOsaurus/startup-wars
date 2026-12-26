@@ -1,6 +1,6 @@
 # Quillon Advisory Takes 51% of Retainer Clearing Networks
 
-**Type:** monopoly. **Status:** active. **Began:** February, Year 14.
+**Type:** monopoly. **Status:** unresolved. **Began:** February, Year 14.
 
 Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks, the largest single monopoly share among the listed storylines.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

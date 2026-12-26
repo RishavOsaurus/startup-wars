@@ -1,6 +1,6 @@
 # Stroud Ledger Works invents Ledger Forecast Mesh
 
-**Type:** new industry. **Status:** active. **Began:** August, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** August, Year 14.
 
 In August, Stroud Ledger Works created the new market category Ledger Forecast Mesh, an offshoot of Technology.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

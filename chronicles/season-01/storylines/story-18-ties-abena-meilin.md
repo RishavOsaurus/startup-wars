@@ -1,6 +1,6 @@
 # Solheim-Achterberg Pact Ends as Quietline Partners Achterberg
 
-**Type:** alliance. **Status:** active. **Began:** June, Year 5.
+**Type:** alliance. **Status:** unresolved. **Began:** June, Year 5.
 
 The Solheim-Achterberg partnership ran its full term, and Quietline Media also signed a 12-month partnership with Achterberg Learning.
 

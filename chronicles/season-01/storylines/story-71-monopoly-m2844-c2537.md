@@ -1,6 +1,6 @@
 # Lumen AI Takes 31% of Ledger Intelligence
 
-**Type:** monopoly. **Status:** active. **Began:** April, Year 14.
+**Type:** monopoly. **Status:** unresolved. **Began:** April, Year 14.
 
 Lumen AI now takes 31% of all spending in Ledger Intelligence in April, Year 14, as consumer demand in that category slumped about -20% in February.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

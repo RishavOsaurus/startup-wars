@@ -1,6 +1,6 @@
 # Achterberg Repeatedly Turns Down Quillon's Partnership Offers
 
-**Type:** courtship. **Status:** dormant. **Began:** September, Year 6.
+**Type:** courtship. **Status:** unresolved. **Began:** September, Year 6.
 
 Mei-Lin Achterberg rejected Rafa Quillon's partnership offer in three separate recorded events.
 

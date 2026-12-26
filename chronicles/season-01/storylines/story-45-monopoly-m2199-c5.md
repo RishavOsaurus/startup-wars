@@ -1,6 +1,6 @@
 # Stroud Ledger Works Takes 27% of Audit Automation
 
-**Type:** monopoly. **Status:** dormant. **Began:** April, Year 12.
+**Type:** monopoly. **Status:** unresolved. **Began:** April, Year 12.
 
 Stroud Ledger Works now takes 27% of all spending in Ledger Audit Automation, a category where consumer demand surged about 25% in March.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

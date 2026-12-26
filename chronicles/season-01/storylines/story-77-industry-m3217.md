@@ -1,6 +1,6 @@
 # Kestrel Energy invents Microgrid Futures Ledger
 
-**Type:** new industry. **Status:** active. **Began:** September, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** September, Year 14.
 
 Kestrel Energy created an entirely new market category: Microgrid Futures Ledger, an offshoot of Energy.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Solheim Passed $1.00B, Then Fell to $2.49B
 
-**Type:** ascent. **Status:** active. **Began:** April, Year 11.
+**Type:** ascent. **Status:** unresolved. **Began:** April, Year 11.
 
 Abena Solheim's net worth passed $1.00B to reach $1.24B before losing $2.96B in July and falling to $2.49B.
 
@@ -34,4 +34,4 @@ Abena Solheim's net worth passed $100.0K, reaching $58.22M. `EVT-00653`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

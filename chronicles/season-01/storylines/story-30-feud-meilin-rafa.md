@@ -1,6 +1,6 @@
 # Rafa Quillon breaks faith with Mei-Lin Achterberg
 
-**Type:** betrayal. **Status:** dormant. **Began:** December, Year 9.
+**Type:** betrayal. **Status:** unresolved. **Began:** December, Year 9.
 
 Rafa Quillon broke a partnership contract with Mei-Lin Achterberg in December, after the two had signed a 12-month partnership in November.
 
@@ -28,4 +28,4 @@ Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

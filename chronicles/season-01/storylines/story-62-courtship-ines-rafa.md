@@ -1,6 +1,6 @@
 # Kaldor Keeps Pursuing Quillon and Gets Rejected
 
-**Type:** courtship. **Status:** dormant. **Began:** August, Year 13.
+**Type:** courtship. **Status:** unresolved. **Began:** August, Year 13.
 
 Rafa Quillon rejected Ines Kaldor's partnership offer, so the courtship has not yet produced a deal.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

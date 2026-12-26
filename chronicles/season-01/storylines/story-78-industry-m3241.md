@@ -1,6 +1,6 @@
 # Quietline Media invents Attention Futures Exchange
 
-**Type:** new industry. **Status:** active. **Began:** October, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** October, Year 14.
 
 Quietline Media created an entirely new market category: Attention Futures Exchange, an offshoot of Entertainment.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

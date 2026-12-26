@@ -1,6 +1,6 @@
 # Plainwork Learning takes over Education
 
-**Type:** monopoly. **Status:** dormant. **Began:** July, Year 12.
+**Type:** monopoly. **Status:** unresolved. **Began:** July, Year 12.
 
 Plainwork Learning now takes 26% of all spending in Education.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

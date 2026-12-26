@@ -9,18 +9,17 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.68B** |
+| Net worth now | **$1.69B** |
 | Peak | $1.85B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Reconcile payroll to headcount and list pay first. Then measure Deal Desk units per ops worker over two months before hiring, expanding or launching.
-- **Next objective:** Explain the payroll gap line by line and confirm the true ops headcount before any new hire.
+- **Strategy, in their words:** Reconcile payroll to headcount and list pay first. Then measure Deal Desk units per ops worker over two months before any hire, expansion or launch.
+- **Next objective:** Explain the $4.09M payroll gap line by line and confirm true ops headcount.
 - **How they see themselves:** Chastened but steadier. I trust ledgers over momentum and treat every hire as a decision to justify.
 
 ## Lessons they recorded
 
-- Marketing beyond what operations can serve is wasted cash. Cut it before it becomes a habit.
 - Marketing that outruns operations just buys awareness we cannot serve. Match spend to what the staff can deliver.
 - Check existing contracts before sending a new offer. A duplicate partnership creates confusion and wastes trust.
 - Marketing that outruns operations only buys awareness we cannot serve. Match spend to what staff can deliver.
@@ -30,10 +29,11 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - Payroll must match list pay times headcount, with multipliers shown, before measuring output or hiring. Unexplained gaps mean the staffing model is wrong.
 - Unexplained payroll gaps mean the staffing model is wrong. Reconcile costs before measuring output or sending partner offers.
 - A payroll gap means the staffing model is wrong, so no hire or offer should go out until it reconciles.
+- A payroll gap means the staffing model is wrong. Reconcile before offers, output measures or hires.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.44B.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.45B.
 
 ## Key moments
 
@@ -115,27 +115,24 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| July, Year 1 | $12.8K |
-| February, Year 2 | $53.6K |
-| September, Year 2 | $9,857 |
-| April, Year 3 | $27.5K |
-| November, Year 3 | $32.7K |
-| June, Year 4 | $31.6K |
-| January, Year 5 | $339.4K |
+| August, Year 1 | $20.3K |
+| April, Year 2 | $51.5K |
+| December, Year 2 | $18.3K |
+| August, Year 3 | $30.6K |
+| April, Year 4 | $21.1K |
+| December, Year 4 | $234.5K |
 | August, Year 5 | $523.4K |
-| March, Year 6 | $1.88M |
-| October, Year 6 | $3.40M |
-| May, Year 7 | $9.97M |
-| December, Year 7 | $21.44M |
-| July, Year 8 | $25.86M |
-| February, Year 9 | $60.04M |
-| September, Year 9 | $116.10M |
+| April, Year 6 | $2.17M |
+| December, Year 6 | $3.58M |
+| August, Year 7 | $16.65M |
+| April, Year 8 | $25.74M |
+| December, Year 8 | $70.74M |
+| August, Year 9 | $113.33M |
 | April, Year 10 | $230.99M |
-| November, Year 10 | $317.38M |
-| June, Year 11 | $480.66M |
-| January, Year 12 | $563.33M |
-| August, Year 12 | $590.15M |
-| March, Year 13 | $232.59M |
-| October, Year 13 | $1.45B |
-| May, Year 14 | $1.56B |
-| November, Year 14 | $1.68B |
+| December, Year 10 | $315.45M |
+| August, Year 11 | $546.42M |
+| April, Year 12 | $691.56M |
+| December, Year 12 | $268.33M |
+| August, Year 13 | $1.85B |
+| April, Year 14 | $1.42B |
+| December, Year 14 | $1.69B |

@@ -1,6 +1,6 @@
 # Kestrel Energy Takes Over Grid Settlement Ledger
 
-**Type:** monopoly. **Status:** dormant. **Began:** September, Year 13.
+**Type:** monopoly. **Status:** unresolved. **Began:** September, Year 13.
 
 Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

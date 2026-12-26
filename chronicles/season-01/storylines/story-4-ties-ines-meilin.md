@@ -1,6 +1,6 @@
 # Kestrel and Achterberg Sign Twelve-Month Partnership
 
-**Type:** alliance. **Status:** dormant. **Began:** May, Year 1.
+**Type:** alliance. **Status:** unresolved. **Began:** May, Year 1.
 
 Kestrel Analog and Achterberg Learning signed a 12-month partnership, and the Kaldor and Achterberg agreement ran its full term.
 

@@ -1,6 +1,6 @@
 # Kaldor Consolidates Solheim's Companies Piece by Piece
 
-**Type:** alliance. **Status:** active. **Began:** November, Year 11.
+**Type:** alliance. **Status:** unresolved. **Began:** November, Year 11.
 
 Ines Kaldor bought 45% of Quietline Media from Abena Solheim for $21,339,727, then the rest for $164,959,194, and now owns all of it, while also buying out Plainwork Learning for $82,303,081.
 
@@ -37,4 +37,4 @@ Ines Kaldor bought 20% more of Plainwork Learning from Abena Solheim for $5,667,
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

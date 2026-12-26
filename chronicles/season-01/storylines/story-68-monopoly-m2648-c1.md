@@ -1,6 +1,6 @@
 # Plainwork Learning takes over Living Curriculum Graphs
 
-**Type:** monopoly. **Status:** dormant. **Began:** January, Year 14.
+**Type:** monopoly. **Status:** unresolved. **Began:** January, Year 14.
 
 Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs.
 
@@ -25,4 +25,4 @@ Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs. `E
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -9,18 +9,17 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$5.65B** |
+| Net worth now | **$5.82B** |
 | Peak | $8.41B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fill cheap unmet demand, lift weak products with R&D, and convert saturated products into new categories. Verify every figure on both ledgers before signing. Keep the Ines partnership clean.
-- **Next objective:** Get Sovereign Ledger Cloud above 15% share within six months.
+- **Strategy, in their words:** Fill cheap unmet demand with staff and capacity, lift weak Sovereign quality with R&D, and convert saturated products into breakthroughs. Verify both ledgers before signing. Keep the Ines partnership clean.
+- **Next objective:** Grow Sovereign Ledger Cloud share while closing the staff gap across products.
 - **How they see themselves:** Still the richest in the room, but I've learned execution beats demand. Hungrier than ever, and better at verifiable deals.
 
 ## Lessons they recorded
 
-- Capacity was never the bottleneck; the worker math was. Run the staff-per-product check before buying equipment.
 - Check capacity per product before blaming demand. Unmet demand on Oracle and Auditor is cheap to fill.
 - Unmet demand with healthy capacity means the worker math is short. Run the staff-per-product check before buying equipment or marketing.
 - Sum the worker shortfall across every product before hiring; one batch closes the gap.
@@ -30,14 +29,14 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - A six-product cap turns a demand slump into a pivot decision. Free a slot before planning the launch.
 - Free a product slot before planning a launch. A six-product cap turns a demand slump into a pivot decision.
 - Check each product's capacity gap against demand before spending on marketing. Near-saturated products need cheaper reach, not more budget.
+- Run the per-product worker shortfall before touching marketing. Hiring is cheap compared with the margin left unfilled.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $5.63B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $5.80B.
 
 ## Key moments
 
-- **March, Year 13**: Stroud Ledger Works put $1.00M into new capacity for Ledger Rescue. `EVT-00986`
 - **March, Year 13**: Stroud Ledger Works and Lumen AI signed a 18-month partnership. `EVT-00988`
 - **March, Year 13**: Lumen AI and Stroud Ledger Works signed a 18-month partnership. `EVT-00991`
 - **March, Year 13**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00993`
@@ -82,12 +81,13 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **October, Year 14**: Stroud Ledger Works announced Sovereign Ledger Cloud, a Sovereign Ledger Cloud product priced at $40. `EVT-01226`
 - **November, Year 14**: Stroud Ledger Works put $14.00M into new capacity for Autonomous Grid Ledgers. `EVT-01230`
 - **December, Year 14**: Stroud Ledger Works now takes 35% of all spending in Sovereign Ledger Cloud. `EVT-01236`
+- **December, Year 14**: Stroud Ledger Works put $1.20M into new capacity for Ledger Rescue. `EVT-01240`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | September, Year 14: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | December, Year 14: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
 | [Rafa Quillon](rafa.md) | 100 | 62 | 85 | September, Year 13: rejected my noncompete offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
@@ -115,27 +115,24 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| July, Year 1 | $1,566 |
-| February, Year 2 | $317.5K |
-| September, Year 2 | $771.4K |
-| April, Year 3 | $842.6K |
-| November, Year 3 | $963.2K |
-| June, Year 4 | $1.89M |
-| January, Year 5 | $5.16M |
+| August, Year 1 | $2,724 |
+| April, Year 2 | $428.6K |
+| December, Year 2 | $823.5K |
+| August, Year 3 | $957.0K |
+| April, Year 4 | $1.11M |
+| December, Year 4 | $5.41M |
 | August, Year 5 | $6.53M |
-| March, Year 6 | $12.97M |
-| October, Year 6 | $23.74M |
-| May, Year 7 | $63.68M |
-| December, Year 7 | $141.31M |
-| July, Year 8 | $410.67M |
-| February, Year 9 | $175.51M |
-| September, Year 9 | $1.10B |
+| April, Year 6 | $14.23M |
+| December, Year 6 | $30.31M |
+| August, Year 7 | $159.64M |
+| April, Year 8 | $130.60M |
+| December, Year 8 | $171.62M |
+| August, Year 9 | $790.54M |
 | April, Year 10 | $620.99M |
-| November, Year 10 | $1.73B |
-| June, Year 11 | $1.94B |
-| January, Year 12 | $3.04B |
-| August, Year 12 | $4.66B |
-| March, Year 13 | $5.77B |
-| October, Year 13 | $4.32B |
-| May, Year 14 | $6.34B |
-| November, Year 14 | $5.65B |
+| December, Year 10 | $1.61B |
+| August, Year 11 | $3.70B |
+| April, Year 12 | $7.13B |
+| December, Year 12 | $4.39B |
+| August, Year 13 | $7.09B |
+| April, Year 14 | $6.01B |
+| December, Year 14 | $5.82B |

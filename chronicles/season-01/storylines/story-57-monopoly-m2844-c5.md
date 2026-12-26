@@ -1,6 +1,6 @@
 # Stroud Ledger Works Takes Over Ledger Intelligence Spending
 
-**Type:** monopoly. **Status:** dormant. **Began:** June, Year 13.
+**Type:** monopoly. **Status:** unresolved. **Began:** June, Year 13.
 
 Stroud Ledger Works now takes 33% of all spending in Ledger Intelligence.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

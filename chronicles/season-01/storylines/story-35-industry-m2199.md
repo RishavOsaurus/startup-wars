@@ -1,6 +1,6 @@
 # Stroud Ledger Works Invents Ledger Audit Automation
 
-**Type:** new industry. **Status:** dormant. **Began:** July, Year 10.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 10.
 
 Stroud Ledger Works created the new market category Ledger Audit Automation in July and announced Auditor Pro, priced at $40, in August.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

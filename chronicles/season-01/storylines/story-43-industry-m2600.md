@@ -1,6 +1,6 @@
 # Plainwork Invents Adaptive Learning Pathways
 
-**Type:** new industry. **Status:** dormant. **Began:** January, Year 12.
+**Type:** new industry. **Status:** unresolved. **Began:** January, Year 12.
 
 Plainwork Learning created the Adaptive Learning Pathways category, an Education offshoot, in January Year 12.
 
@@ -25,4 +25,4 @@ Plainwork Learning created an entirely new market category: Adaptive Learning Pa
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

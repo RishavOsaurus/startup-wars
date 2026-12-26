@@ -1,6 +1,6 @@
 # Stroud Ledger Works Invents Inventory Ledger Automation
 
-**Type:** new industry. **Status:** dormant. **Began:** July, Year 11.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 11.
 
 Stroud Ledger Works created the Inventory Ledger Automation category, an offshoot of Manufacturing, and then announced Stock Ledger Suite priced at $200.
 
@@ -26,4 +26,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

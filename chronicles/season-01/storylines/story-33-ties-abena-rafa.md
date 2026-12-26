@@ -1,6 +1,6 @@
 # Quillon Advisory Builds Partnerships With Solheim and Quietline
 
-**Type:** alliance. **Status:** active. **Began:** January, Year 10.
+**Type:** alliance. **Status:** unresolved. **Began:** January, Year 10.
 
 Quillon Advisory signed 12-month partnerships with Counterline Retail and Quietline Media, and its agreement with Rafa Quillon and Abena Solheim ran its full term.
 
@@ -37,4 +37,4 @@ The partnership agreement between Rafa Quillon and Abena Solheim ran its full te
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

@@ -1,6 +1,6 @@
 # Kestrel Analog Invents Ambient Timekeeping Networks
 
-**Type:** new industry. **Status:** dormant. **Began:** December, Year 8.
+**Type:** new industry. **Status:** unresolved. **Began:** December, Year 8.
 
 In December Kestrel Analog created an entirely new market category, Ambient Timekeeping Networks, as an offshoot of Technology.
 

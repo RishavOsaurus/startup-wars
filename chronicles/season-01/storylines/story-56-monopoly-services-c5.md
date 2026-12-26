@@ -1,6 +1,6 @@
 # Stroud Ledger Works Claims 28% of Professional Services
 
-**Type:** monopoly. **Status:** dormant. **Began:** April, Year 13.
+**Type:** monopoly. **Status:** unresolved. **Began:** April, Year 13.
 
 Stroud Ledger Works now takes 28% of all spending in Professional Services.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

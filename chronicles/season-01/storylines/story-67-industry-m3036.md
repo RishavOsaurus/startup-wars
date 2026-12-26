@@ -1,6 +1,6 @@
 # Quillon Advisory invents Retainer Clearing Networks
 
-**Type:** new industry. **Status:** dormant. **Began:** December, Year 13.
+**Type:** new industry. **Status:** unresolved. **Began:** December, Year 13.
 
 Quillon Advisory created an entirely new market category: Retainer Clearing Networks, an offshoot of Professional Services.
 
@@ -26,4 +26,4 @@ Quillon Advisory created an entirely new market category: Retainer Clearing Netw
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

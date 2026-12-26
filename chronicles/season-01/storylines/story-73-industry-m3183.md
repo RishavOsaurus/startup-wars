@@ -1,6 +1,6 @@
 # Kestrel Energy invents Demand Response Futures
 
-**Type:** new industry. **Status:** active. **Began:** July, Year 14.
+**Type:** new industry. **Status:** unresolved. **Began:** July, Year 14.
 
 In July, Kestrel Energy created the new market category Demand Response Futures, an offshoot of Energy.
 
@@ -25,4 +25,4 @@ _None recorded._
 
 ## Outcome
 
-Still unfolding.
+Still open when the experiment ended.

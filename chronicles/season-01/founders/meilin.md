@@ -9,7 +9,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$117.2K** |
+| Net worth now | **$114.2K** |
 | Peak | $174.8K |
 
 ## Where they stand
@@ -20,7 +20,6 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 ## Lessons they recorded
 
-- A single campaign month shows little; a term is only settled when both ledgers hold the same record.
 - A confident guess about a shared date is worse than an honest gap, and waiting for the record costs little.
 - A small, no-cash pilot with a fixed end date tests a partner without adding risk to either ledger.
 - Pilots must fit the engine's term rules, so set the legal minimum rather than a convenient guess.
@@ -30,10 +29,11 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - Reach spend pays only when lifetime margin per buyer clears its cost several times over.
 - Deal Desk reach pays about 2x lifetime margin per buyer, which is not yet the several-times bar. Keep reach spend at zero until the margin proves out.
 - Capacity that sits idle is not a reason to spend. Reach must earn several times its cost, not just break even.
+- Idle capacity and unused cash are not reasons to spend. Wait for the margin to prove itself.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $117.2K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $114.2K.
 
 ## Key moments
 
@@ -112,27 +112,24 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| July, Year 1 | $4,494 |
-| February, Year 2 | $30.2K |
-| September, Year 2 | $124.2K |
-| April, Year 3 | $169.0K |
-| November, Year 3 | $127.5K |
-| June, Year 4 | $104.5K |
-| January, Year 5 | $124.6K |
+| August, Year 1 | $4,162 |
+| April, Year 2 | $62.6K |
+| December, Year 2 | $124.9K |
+| August, Year 3 | $133.3K |
+| April, Year 4 | $117.8K |
+| December, Year 4 | $130.1K |
 | August, Year 5 | $113.3K |
-| March, Year 6 | $98.8K |
-| October, Year 6 | $73.4K |
-| May, Year 7 | $54.7K |
-| December, Year 7 | $44.3K |
-| July, Year 8 | $44.5K |
-| February, Year 9 | $49.2K |
-| September, Year 9 | $50.6K |
+| April, Year 6 | $93.4K |
+| December, Year 6 | $70.6K |
+| August, Year 7 | $46.3K |
+| April, Year 8 | $44.6K |
+| December, Year 8 | $50.9K |
+| August, Year 9 | $49.3K |
 | April, Year 10 | $48.0K |
-| November, Year 10 | $46.2K |
-| June, Year 11 | $42.1K |
-| January, Year 12 | $41.4K |
-| August, Year 12 | $40.8K |
-| March, Year 13 | $38.4K |
-| October, Year 13 | $38.5K |
-| May, Year 14 | $74.3K |
-| November, Year 14 | $117.2K |
+| December, Year 10 | $45.3K |
+| August, Year 11 | $41.7K |
+| April, Year 12 | $41.2K |
+| December, Year 12 | $38.8K |
+| August, Year 13 | $36.3K |
+| April, Year 14 | $68.9K |
+| December, Year 14 | $114.2K |

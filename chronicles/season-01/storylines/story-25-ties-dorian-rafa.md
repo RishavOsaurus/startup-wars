@@ -1,6 +1,6 @@
 # Stroud and Quillon Partnership Runs Full Term
 
-**Type:** alliance. **Status:** dormant. **Began:** January, Year 8.
+**Type:** alliance. **Status:** unresolved. **Began:** January, Year 8.
 
 Stroud Ledger Works and Quillon Advisory signed 11-month and 12-month partnerships, and the agreement between Dorian Stroud and Rafa Quillon has now run its full term.
 
