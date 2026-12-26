@@ -45,7 +45,7 @@ export function finalReport(w: World, meta: Meta, prose: { summary?: string | nu
 
 ${banner(meta)}## Executive summary
 
-${meta.overtime ? `**${meta.overtime.winner} won Season 1 by becoming the first billionaire, with ${usd(meta.overtime.netWorth)} in ${meta.overtime.date}.** Play then continued as overtime, and ${win.name} finished it with the highest net worth: ${usd(win.netWorth)}. ` : `**${win.name} ${win.netWorth >= C.victoryNetWorth ? 'won by becoming the first billionaire' : 'won with the highest net worth'}: ${usd(win.netWorth)}.** ${win.netWorth >= C.victoryNetWorth ? '' : 'No founder reached $1 billion. '}`}The run covered ${s.month} simulated months in ${mins(meta.endedAt! - meta.startedAt!)} of real time and ended because: ${meta.termination}.
+${meta.overtime ? `**${win.name} won the two-hour race with the highest net worth: ${usd(win.netWorth)}.** ${meta.overtime.winner} was first to $1 billion, with ${usd(meta.overtime.netWorth)} in ${meta.overtime.date}. Season 1 began as a race to $1 billion and was changed to a two-hour race after that. ` : `**${win.name} ${win.netWorth >= C.victoryNetWorth ? 'won by becoming the first billionaire' : 'won with the highest net worth'}: ${usd(win.netWorth)}.** ${win.netWorth >= C.victoryNetWorth ? '' : 'No founder reached $1 billion. '}`}The run covered ${s.month} simulated months in ${mins(meta.endedAt! - meta.startedAt!)} of real time and ended because: ${meta.termination}.
 
 ${prose.summary ?? ''}
 

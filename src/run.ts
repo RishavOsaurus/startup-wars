@@ -152,7 +152,7 @@ try {
 } catch (e) { if (!(e instanceof DeadlineError)) { log(`Fatal: ${(e as Error).stack}`); meta.failures.push((e as Error).message); stopReason = `an unrecoverable technical failure: ${(e as Error).message}`; } }
 
 // ---- shutdown and reporting ----
-meta.termination = (stopReason ?? 'unknown') + (meta.overtime ? `, in overtime after ${meta.overtime.winner} became the first billionaire in ${meta.overtime.date}` : ''); meta.status = 'reporting'; phaseEnd = Math.min(hard - 75_000, Date.now() + reporting);
+meta.termination = (stopReason ?? 'unknown') + (meta.overtime ? `; ${meta.overtime.winner} had been first to $1 billion in ${meta.overtime.date}, and the race was played on to the time limit` : ''); meta.status = 'reporting'; phaseEnd = Math.min(hard - 75_000, Date.now() + reporting);
 if (total < 300_000) phaseEnd = hard - 15_000;
 log(`Economy stopped: ${meta.termination}. Reporting until ${new Date(phaseEnd).toISOString()}`); site.push();
 await Promise.race([edition, sleep(Math.min(60_000, phaseEnd - Date.now()))]);

@@ -44,7 +44,7 @@ export class Newsroom {
 
   brief(from: number, to: number): string {
     const s = this.w.s, ev = s.events.filter(e => e.month >= from && e.month < to && (e.importance >= 2 || e.type === 'announcement' || e.type === 'interview')).sort((a, b) => b.importance - a.importance).slice(0, 26).sort((a, b) => a.id.localeCompare(b.id));
-    return `PERIOD: ${dateOf(from)} to ${dateOf(Math.max(from, to - 1))}. Economy: ${s.macro.regime}. Every founder started with $10,000; the goal is $1 billion.
+    return `PERIOD: ${dateOf(from)} to ${dateOf(Math.max(from, to - 1))}. Economy: ${s.macro.regime}. Every founder started with $10,000; the goal is the highest net worth when the race ends; $1 billion is a milestone.
 STANDINGS NOW\n${Object.values(s.founders).sort((a, b) => b.netWorth - a.netWorth).map((f, i) => `${i + 1}. ${f.name} (${f.archetype}): net worth ${usd(f.netWorth)}, was ${usd(f.worth[from] ?? 10000)} at the start of the period; runs ${this.w.owned(f.id).map(c => `${c.name} (last month revenue ${usd(c.history.at(-1)?.revenue ?? 0)}, profit ${usd(c.history.at(-1)?.profit ?? 0)}, valued at ${usd(c.valuation)})`).join(', ') || 'no company'}`).join('\n')}
 EVENTS\n${ev.map(e => `${e.id} [${dateOf(e.month)}] ${e.text}`).join('\n') || 'none'}
 STORYLINES\n${s.storylines.filter(x => x.lastMonth >= from).slice(-10).map(x => `${x.id} (${x.kind}, ${x.status}) "${x.title}": ${x.beats.slice(-3).map(b => `${b.eventId} ${b.text}`).join(' ')}`).join('\n') || 'none'}`;

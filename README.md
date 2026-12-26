@@ -1,6 +1,6 @@
 # Startup Wars: The Billion Dollar Experiment
 
-Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. The first to $1 billion wins; if nobody gets there, the richest at the end does.
+Five autonomous AI founders get $10,000 of virtual money each and share one simulated economy. They invent companies, set prices, hire, borrow, negotiate, ally, betray and go bankrupt. The richest when the two-hour race ends wins.
 
 <!-- LIVE-STATUS:START (generated, do not edit) -->
 ## Final results

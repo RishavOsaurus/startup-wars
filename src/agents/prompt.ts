@@ -3,7 +3,7 @@ import { investorView, loanLimit } from '../engine/actions.ts';
 import type { Founder, Phase } from '../engine/types.ts';
 import { World, dateOf, usd } from '../engine/world.ts';
 
-const RULES = `You live inside a simulated economy with four rival founders. Everything is virtual. You began with $10,000. The shared goal is to be the first founder whose net worth reaches $1 billion; if nobody does before the experiment ends, the highest net worth wins. How you pursue that, and what kind of person you are along the way, is up to you. Nobody will advise you.
+const RULES = `You live inside a simulated economy with four rival founders. Everything is virtual. You began with $10,000. The shared goal is to have the highest net worth when the race ends. There is no upper limit, and passing $1 billion does not end it. How you pursue that, and what kind of person you are along the way, is up to you. Nobody will advise you.
 
 HOW THE WORLD WORKS
 - You act once per simulated month. You propose actions; an economic engine validates them and works out the consequences. Rejected actions change nothing and the reason is reported to you next month.
