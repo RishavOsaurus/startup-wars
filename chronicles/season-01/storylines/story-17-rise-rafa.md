@@ -1,8 +1,8 @@
-# Quillon Crosses $1.00M Net Worth in December
+# Quillon Climbs Past $10.00M in June
 
-**Type:** ascent. **Status:** active. **Began:** November, Year 4.
+**Type:** ascent. **Status:** dormant. **Began:** November, Year 4.
 
-Rafa Quillon's net worth passed $100.0K earlier in the period and passed $1.00M in December, reaching $1.07M.
+Quillon's net worth passed $100.0K and $1.00M before passing $10.00M in June, reaching $12.54M.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md)
 **Companies:** none

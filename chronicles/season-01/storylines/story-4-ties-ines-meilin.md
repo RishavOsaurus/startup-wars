@@ -1,8 +1,8 @@
-# Achterberg and Kestrel Chain Another Twelve-Month Pact
+# Kestrel and Achterberg Chain Another Twelve-Month Pact
 
-**Type:** alliance. **Status:** active. **Began:** May, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** May, Year 1.
 
-Achterberg Learning and Kestrel Analog signed another 12-month partnership after an earlier agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term.
+Kaldor and Achterberg's partnership ran its full term, and Kestrel Analog and Achterberg Learning then signed a new 12-month partnership in June.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog

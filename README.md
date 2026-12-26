@@ -9,25 +9,25 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $159.64M | Stroud Ledger Works |
-| 2 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $16.65M | Quillon Advisory |
-| 3 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $46.3K | Achterberg Learning |
-| 4 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $4,391 | Plainwork Learning |
-| 5 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $4,192 | Kestrel Analog |
+| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $130.60M | Stroud Ledger Works |
+| 2 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $25.74M | Quillon Advisory |
+| 3 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $5.05M | Kestrel Analog |
+| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $44.6K | Achterberg Learning |
+| 5 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $3,542 | Plainwork Learning |
 
 | | |
 |---|---|
-| Simulated date | August, Year 7 (80 months completed) |
-| Real time elapsed | 1h 13m 28s |
-| Real time remaining | 0h 46m 31s |
+| Simulated date | April, Year 8 (88 months completed) |
+| Real time elapsed | 1h 20m 51s |
+| Real time remaining | 0h 39m 08s |
 | Active companies | 5 of 5 founded |
-| Total economic output | $43.26M |
-| Latest major event | Dorian Stroud's net worth passed $100.00M, reaching $128.77M. `EVT-00334` |
-| Last update | 2026-12-26T16:53:21.182Z |
+| Total economic output | $94.21M |
+| Latest major event | Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378` |
+| Last update | 2026-12-26T17:00:44.766Z |
 
-**Storylines:** [The Rise of Dorian Stroud](chronicles/season-01/storylines/story-9-rise-dorian.md) · [Quillon Crosses $1.00M Net Worth in December](chronicles/season-01/storylines/story-17-rise-rafa.md) · [Achterberg and Solheim's Partnership Reaches Full Term](chronicles/season-01/storylines/story-18-ties-abena-meilin.md) · [Ines Kaldor's Courtship of Mei-Lin Achterberg Hits a Rejection](chronicles/season-01/storylines/story-19-courtship-ines-meilin.md) · [Kestrel and Plainwork Sign Six-Month Partnership](chronicles/season-01/storylines/story-21-ties-abena-ines.md) · [Dorian Stroud breaks faith with Rafa Quillon](chronicles/season-01/storylines/story-22-feud-dorian-rafa.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [The Rise of Dorian Stroud](chronicles/season-01/storylines/story-9-rise-dorian.md) · [Solheim and Kaldor's Partnership Ends in Mutual Breach](chronicles/season-01/storylines/story-12-feud-abena-ines.md) · [Achterberg and Solheim's Partnership Reaches Full Term](chronicles/season-01/storylines/story-18-ties-abena-meilin.md) · [Dorian Stroud Breaks Faith With Rafa Quillon](chronicles/season-01/storylines/story-22-feud-dorian-rafa.md) · [The Rise of Ines Kaldor](chronicles/season-01/storylines/story-24-rise-ines.md) · [Dorian Stroud and Rafa Quillon do business](chronicles/season-01/storylines/story-25-ties-dorian-rafa.md) ([all](chronicles/season-01/storylines/README.md))
 
-**Reports:** [update-010](chronicles/season-01/updates/update-010.md) · [update-011](chronicles/season-01/updates/update-011.md) · [update-012](chronicles/season-01/updates/update-012.md) · [update-013](chronicles/season-01/updates/update-013.md) · [update-014](chronicles/season-01/updates/update-014.md) ([all](chronicles/season-01/updates))
+**Reports:** [update-011](chronicles/season-01/updates/update-011.md) · [update-012](chronicles/season-01/updates/update-012.md) · [update-013](chronicles/season-01/updates/update-013.md) · [update-014](chronicles/season-01/updates/update-014.md) · [update-015](chronicles/season-01/updates/update-015.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->
 
 ## Why

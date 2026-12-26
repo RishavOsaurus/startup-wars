@@ -9,35 +9,33 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$16.65M** |
-| Peak | $16.65M |
+| Net worth now | **$25.74M** |
+| Peak | $27.00M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Hire ops and add equipment ahead of demand, keep quality above 50, confirm contract IDs on both engines, and grow through verified partnerships and fairly priced capital.
-- **Next objective:** Get k1200 and k1237 renewals confirmed on both engines and keep ops ahead of demand.
-- **How they see themselves:** Cleaner and sharper than last year. Still behind Dorian, but the ops bottleneck is under control and my deals are confirmed in writing.
+- **Strategy, in their words:** Scale Quillon's deal-desk partnerships and keep operations ahead of demand. Verify every contract on both engines before relying on it, and renew only after IDs match.
+- **Next objective:** Reconcile k1486 and k1416 with Ines and Abena, then review Dorian's o1502 offer in writing.
+- **How they see themselves:** Cleaner and sharper than last year. The ops bottleneck is under control, contracts are in writing, and I'm still chasing Dorian.
 
 ## Lessons they recorded
 
-- Confirm which contract is live on both engines before any renewal.
-- Reject buyouts priced below value.
-- Capacity binds before marketing does. Check the bottleneck before spending on demand.
-- A signed partnership can still show an open offer on my side; confirm on both engines whether it's the same contract before accepting.
-- Contract records can diverge between engines. Confirm which contract is live on both before accepting or renewing anything.
-- Capacity binds before marketing does, and contract records diverge between engines, so check both before renewing.
-- Demand growth outpaces staffing, so I must hire ahead of demand, not after the bottleneck shows.
-- New hires are idle without matching capacity. Add ops headcount and equipment together, ahead of demand.
-- Capacity binds before marketing does. Ops headcount and equipment must move together, ahead of demand.
-- Dorian's two messages contradicted each other on k1307. Verify penalty records myself before trusting any founder's status update.
+- Capacity binds before marketing does; hire ops and equipment ahead of demand.
+- Verify penalties and contract IDs on both engines before trusting any status update.
+- Send renewals before expiry, naming the counterparty and ID.
+- Two live IDs with one counterparty is a warning sign; resolve the overlap before renewing.
+- Written, single offers beat verbal assurances.
+- Verify contract records on both sides before treating any status as closed.
+- A payment date that differs between the two engines is a verification item, not a closed matter.
+- A penalty confirmed on one engine still needs matching records on the other before a new offer is signed.
+- Two live IDs with one counterparty need reconciling before any renewal. Ask each side for its own ID list.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $24.47M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $37.81M.
 
 ## Key moments
 
-- **January, Year 1**: Rafa Quillon founded Quillon Advisory in Professional Services with $5,000, planning to sell Deal Desk Retainer at $280. `EVT-00002`
 - **March, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 3-month partnership. `EVT-00014`
 - **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
 - **May, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00021`
@@ -78,15 +76,20 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **February, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00307`
 - **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
 - **June, Year 7**: Rafa Quillon's net worth passed $10.00M, reaching $12.54M. `EVT-00330`
+- **September, Year 7**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00341`
+- **September, Year 7**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00342`
+- **October, Year 7**: Quillon Advisory passed $1.00M in monthly revenue. `EVT-00350`
+- **November, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00352`
+- **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 84 | 0 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | 50 | 25 | 60 | June, Year 7: broke our partnership contract |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 90 | August, Year 7: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 94 | 0 | 45 | April, Year 8: broke a contract with Abena Solheim |
+| [Dorian Stroud](dorian.md) | 41 | 47 | 38 | January, Year 8: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 95 | September, Year 7: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | October, Year 7: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -101,6 +104,8 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 > “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.” (January, Year 6)
 
 > “This year taught me a deal isn't real until it's in writing, and the cheapest growth is the kind you don't have to explain. Expect me to keep my partners close, staff ahead of demand, and make Dorian's lead a lot shorter. Every inefficiency is still an invitation.” (January, Year 7)
+
+> “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.” (January, Year 8)
 
 ## Net worth
 
@@ -127,3 +132,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | December, Year 6 | $3.58M |
 | April, Year 7 | $7.96M |
 | August, Year 7 | $16.65M |
+| December, Year 7 | $21.44M |
+| April, Year 8 | $25.74M |

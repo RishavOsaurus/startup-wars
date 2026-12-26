@@ -9,31 +9,30 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$4,391** |
+| Net worth now | **$3,542** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow profit first and keep a cash floor. Fund quality only from profit. Expand through written, verified, non-overlapping partnerships with matching counterparties.
-- **Next objective:** Get Rafa's September renewal as one written offer, verified on both engines, before October.
-- **How they see themselves:** Steady and still small. Net worth has fallen to $3,862, but every promise held and my records are clean. Trust is the asset I am building.
+- **Strategy, in their words:** Hold a cash floor, cut losses, and fund quality only from profit. Expand only through verified, non-overlapping partnerships with matching written records.
+- **Next objective:** Confirm live Ines contracts, then send a dated, non-overlapping renewal offer.
+- **How they see themselves:** Small, steady and still rebuilding. Trust is the asset I am accumulating, and I will not trade it for speed.
 
 ## Lessons they recorded
 
-- Keep written records of every contract, since they are the only protection when trust breaks.
-- Keep promises and a cash buffer. Trust is slow to build and quick to lose.
-- Name the company id explicitly in make\_offer. A blank company field was the reason the last offer was rejected.
-- Quality work has to be paid for from profit or a clear buffer. When R&D pushes cash toward the floor, cut it before the buffer is gone.
-- R&D funded from a thin cash buffer pushed the company toward its floor. Fund quality work from profit.
-- Matching contract IDs across engines before acting matters. A mismatch is a warning, not a formality.
-- A partnership ID can look like a mismatch across engines when the two contracts are with different counterparties. Check who each contract is with before treating it as a duplicate.
-- Matching IDs means matching counterparties too. Confirm who each contract is with before treating it as a mismatch.
-- Verify contract IDs and counterparties on both engines before any signing. Confirm which side holds each contract before treating an ID as a mismatch.
-- Matching IDs requires matching counterparties. Rafa and Mei-Lin list k1200 differently, so I verify who holds each contract before acting.
+- Verify contract IDs and counterparties on both engines before signing.
+- Check any renewal against every live contract, not just the one it names.
+- Marketing at $47.50 per buyer cannot pay back at this volume; demand needs partners and reputation first.
+- Matching IDs requires matching counterparties, so confirm who holds each contract before calling it a mismatch.
+- A promise is only as good as the written record behind it.
+- Two engines can disagree on contract IDs even when both sides are acting in good faith. Confirm the counterparty and the record before calling anything a mismatch.
+- Confirm the counterparty and the written record before calling anything a mismatch. Matching IDs require matching counterparties.
+- Clean records let renewal talks start early, but the offer itself must still be fresh, dated and checked against every live contract.
+- Check every live contract for overlap before issuing a renewal, even when the counterparty has already accepted.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $4,391.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,542.
 
 ## Key moments
 
@@ -67,15 +66,19 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 - **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
+- **September, Year 7**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00342`
+- **March, Year 8**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00374`
+- **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
+- **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 2 | 69 | 20 | June, Year 7: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -15 | 0 | 0 | June, Year 7: broke a contract with Rafa Quillon |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 40 | 25 | January, Year 7: rejected my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | October, Year 6: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | -6 | 91 | 0 | April, Year 8: broke our partnership contract |
+| [Dorian Stroud](dorian.md) | -41 | 0 | 0 | December, Year 7: broke a contract with Rafa Quillon |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 37 | 30 | March, Year 8: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | October, Year 7: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -90,6 +93,8 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 > “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.” (January, Year 6)
 
 > “This year taught me that reach bought before quality burns cash, and that an unverified contract is not a contract. Rivals should expect me to grow slowly, confirm every deal in writing, and keep every promise. I'm in no hurry, but I'm not going away.” (January, Year 7)
+
+> “This year taught me that a small, verified contract beats a large, vague promise. Demand is my limit, not capacity, so I'm building partners and reputation before spending on ads. Rivals should expect slow, clean growth from Plainwork, and I will keep every promise I make.” (January, Year 8)
 
 ## Net worth
 
@@ -116,3 +121,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | December, Year 6 | $3,862 |
 | April, Year 7 | $5,607 |
 | August, Year 7 | $4,391 |
+| December, Year 7 | $4,110 |
+| April, Year 8 | $3,542 |

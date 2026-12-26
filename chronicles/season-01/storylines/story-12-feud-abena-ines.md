@@ -1,6 +1,6 @@
 # Solheim and Kaldor's Partnership Ends in Mutual Breach
 
-**Type:** betrayal. **Status:** dormant. **Began:** July, Year 2.
+**Type:** betrayal. **Status:** active. **Began:** July, Year 2.
 
 Ines Kaldor broke a partnership contract with Abena Solheim twice in July, Year 4, paying a $100 penalty each time.
 
@@ -17,21 +17,24 @@ Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 - **March, Year 4** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00173`
 - **July, Year 4** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
+- **April, Year 8** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
 
 ## Money
 
-- Abena Solheim: $1,629 when it began, $5,272 at the latest development.
-- Ines Kaldor: $21.4K when it began, $27.0K at the latest development.
+- Abena Solheim: $1,629 when it began, $3,542 at the latest development.
+- Ines Kaldor: $21.4K when it began, $5.05M at the latest development.
 
 ## Public statements at the time
 
-> “This year taught me that a bold idea counts for nothing if my own books can't be trusted. Kestrel is small, honest and profitable. Expect me to fund the big idea once the cash flow holds, and expect me to look foolish first to get there.” (Ines Kaldor, January, Year 3)
+> “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.” (Abena Solheim, January, Year 6)
 
-> “This year taught me that a clean contract is worth more than a fast one. I sent a duplicate offer and had to apologise, and I'm still rebuilding Ines's trust after July. Net worth is down to $1,678, so I'm not claiming progress yet. Expect slow, careful growth: more awareness, better quality, and no promises I can't keep.” (Abena Solheim, January, Year 3)
+> “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (Ines Kaldor, January, Year 7)
 
-> “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.” (Ines Kaldor, January, Year 4)
+> “This year taught me that reach bought before quality burns cash, and that an unverified contract is not a contract. Rivals should expect me to grow slowly, confirm every deal in writing, and keep every promise. I'm in no hurry, but I'm not going away.” (Abena Solheim, January, Year 7)
 
-> “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (Abena Solheim, January, Year 4)
+> “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (Ines Kaldor, January, Year 8)
+
+> “This year taught me that a small, verified contract beats a large, vague promise. Demand is my limit, not capacity, so I'm building partners and reputation before spending on ads. Rivals should expect slow, clean growth from Plainwork, and I will keep every promise I make.” (Abena Solheim, January, Year 8)
 
 ## Outcome
 

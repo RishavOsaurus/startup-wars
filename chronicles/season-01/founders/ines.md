@@ -9,31 +9,30 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$4,192** |
-| Peak | $49.0K |
+| Net worth now | **$5.05M** |
+| Peak | $5.05M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep Kestrel cash-neutral with dated, non-overlapping partnerships. Sustain R&D within burn limits to lift Tickwave quality, build retained earnings, then fund the big idea.
-- **Next objective:** Raise Tickwave quality above 25 while keeping monthly burn under $200.
-- **How they see themselves:** Restless as ever, but I now respect small margins. Kestrel pays its way, and I want its profits to fund the big idea. I was too quick to dream and too careless with dates.
+- **Strategy, in their words:** Match operators and capacity to demand, bank profits, avoid overlapping contracts, then fund the big idea once cash stays well above three months of bills.
+- **Next objective:** Lift Tickwave capacity to about 2,250 units and keep cash above three months of bills.
+- **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I was too quick to dream and too careless with dates.
 
 ## Lessons they recorded
 
-- Clean, dated deals keep trust at 100 with rivals.
-- Watch the quality trend before changing R&D.
-- Steady R&D beats stop-start spending, and checking existing contracts before accepting offers keeps the books clean.
-- Steady R&D matters more than big spikes, but a sustained budget has to fit inside the burn limit.
-- Steady R&D within the burn limit beats spikes. Renew partnerships before they lapse in June.
-- Check the offer status in my own engine before replying to a rival's message. A rejected offer cannot be accepted later, so I need to correct it in writing.
-- Renewals should start the month after a contract closes, so I send offers in June, not earlier.
-- Before accepting a renewal, check it against every live contract, including ones with later end dates.
-- Confirm live contract IDs with partners before sending renewals, so duplicate offers don't linger.
-- Steady spending inside the burn limit beats bold spikes, and an empty month can be the disciplined choice.
+- Check my notes against the engine before acting.
+- Confirm live contract IDs before any renewal.
+- Steady spending beats bold spikes.
+- Check projected losses against the cap, not just the budget lines.
+- Capacity, not demand, is the real constraint.
+- Notes drift from the engine; check capacity and contract IDs against live figures before acting.
+- My notes said capacity 818 while the expansion result said 826. Check live engine figures before every capacity decision.
+- Check the limiting factor before expanding. Capacity was not the constraint; staffing was.
+- Check the live limiting factor and contract dates before acting; overlapping offers create risk even when the terms look clean.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $4,413.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $5.31M.
 
 ## Key moments
 
@@ -73,19 +72,22 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
 - **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
 - **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
+- **November, Year 7**: Tickwave by Kestrel Analog unexpectedly went viral after a research breakthrough, just as interest in Technology surged. About 20,000 new buyers now know it. `EVT-00351`
+- **November, Year 7**: Ines Kaldor's net worth passed $100.0K, reaching $159.0K. `EVT-00356`
+- **January, Year 8**: Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
+- **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
+- **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | December, Year 7: broke a contract with Rafa Quillon |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 12 | 45 | June, Year 7: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 98 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 99 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
-
-> “Tickwave by Kestrel Analog: a technology tool built to be trusted. Tell a friend who needs it.” (August, Year 1)
 
 > “Kestrel Analog is small, profitable, and building Tickwave toward quality 60. We aren't chasing attention. We're building a product people keep.” (December, Year 1)
 
@@ -100,6 +102,8 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 > “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (January, Year 6)
 
 > “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (January, Year 7)
+
+> “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (January, Year 8)
 
 ## Net worth
 
@@ -126,3 +130,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | December, Year 6 | $5,548 |
 | April, Year 7 | $4,900 |
 | August, Year 7 | $4,192 |
+| December, Year 7 | $835.2K |
+| April, Year 8 | $5.05M |

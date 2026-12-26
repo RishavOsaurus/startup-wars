@@ -18,3 +18,9 @@
 - **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
 - **June, Year 7**: Rafa Quillon's net worth passed $10.00M, reaching $12.54M. `EVT-00330`
 - **July, Year 7**: Dorian Stroud's net worth passed $100.00M, reaching $128.77M. `EVT-00334`
+- **October, Year 7**: Quillon Advisory passed $1.00M in monthly revenue. `EVT-00350`
+- **November, Year 7**: Tickwave by Kestrel Analog unexpectedly went viral after a research breakthrough, just as interest in Technology surged. About 20,000 new buyers now know it. `EVT-00351`
+- **November, Year 7**: Ines Kaldor's net worth passed $100.0K, reaching $159.0K. `EVT-00356`
+- **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
+- **January, Year 8**: Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
+- **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`

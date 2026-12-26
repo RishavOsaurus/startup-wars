@@ -1,8 +1,8 @@
-# Stroud and Quillon Finish One Term, Start Another
+# Stroud and Quillon's Partnership Ends in Betrayal
 
 **Type:** alliance. **Status:** resolved. **Began:** March, Year 1.
 
-Stroud Ledger Works and Quillon Advisory completed a 12-month partnership and signed a second one, with the agreement between Dorian Stroud and Rafa Quillon running its full term.
+The Stroud-Quillon partnership ran its full term, but Stroud later broke a partnership contract with Quillon and paid a $500 penalty.
 
 **Founders:** [Rafa Quillon](../founders/rafa.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Quillon Advisory, Stroud Ledger Works

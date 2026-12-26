@@ -9,31 +9,28 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$46.3K** |
+| Net worth now | **$44.6K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold spending flat until three profitable months are confirmed. Sign only written, matched contracts, then test reach in small steps.
-- **Next objective:** Match Rafa's k1200 renewal ID on my engine, then confirm a third profitable month.
-- **How they see themselves:** Steady and small, but still solvent and profitable. I trust process over pace and will not spend margin until reach grows.
+- **Strategy, in their words:** Survive first: keep fixed spend below monthly margin, grow only after profitable months, and count only matched written terms on both engines.
+- **Next objective:** Three consecutive profitable months with budgets unchanged, then confirm renewals with Ines and Rafa.
+- **How they see themselves:** Small, solvent and profitable again, though barely. I would rather be late than wrong.
 
 ## Lessons they recorded
 
-- Confirm renewal dates against the expiring contract before signing.
-- Unmatched records stay open until counterparty terms arrive in writing.
-- Confirm renewal offer IDs on my own engine before signing; counterparty confirmations do not replace my records.
-- A counterparty's correction is a prompt to verify, not a signed term. Check offer IDs on my own engine before signing or declining.
-- A counterparty's ID is only a lead until I find it on my own engine.
-- A rejected offer can still be cited as live by a counterparty. Check each offer's status on my own engine before any renewal talk.
-- Counterparty contract IDs are leads only. Reconcile each one on my own engine before any renewal talk or signature.
-- Counterparty IDs are leads until I find them on my own engine. Only written terms I can match count as renewals.
-- Counterparty corrections prompt verification on my own engine. Only matched written terms count as live.
-- A counterparty's renewal promise is only a lead until I find the written offer and its ID on my own engine.
+- Fixed spend above margin, not revenue, drives losses.
+- Only matched written terms on my own engine count as live.
+- A failed marketing test is cheaper to reverse than to defend.
+- Process outlasts pace.
+- Contract IDs must match on both engines before any term counts as live.
+- A mismatched contract ID is a question to answer on both engines, not a term to assume.
+- Renewal deadlines are months away; confirming matched IDs now matters more than sending offers early.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $46.3K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $44.6K.
 
 ## Key moments
 
@@ -62,15 +59,17 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
 - **August, Year 6**: Achterberg Learning and Quillon Advisory signed a 12-month partnership. `EVT-00282`
 - **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
+- **September, Year 7**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00341`
+- **March, Year 8**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00374`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
-| [Dorian Stroud](dorian.md) | -52 | 1 | 0 | June, Year 7: broke a contract with Rafa Quillon |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 90 | August, Year 7: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 85 | December, Year 6: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 94 | 0 | 100 | April, Year 8: broke a contract with Abena Solheim |
+| [Dorian Stroud](dorian.md) | -84 | 1 | 0 | December, Year 7: broke a contract with Rafa Quillon |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 95 | September, Year 7: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 90 | March, Year 8: accepted my partnership offer |
 
 ## Said in public
 
@@ -85,6 +84,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 > “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (January, Year 6)
 
 > “This year taught me that a $1,800 marketing test can lose money fast, and that loose paperwork costs more than it looks. My reach is still tiny and Dorian is far ahead. Expect no big moves until profit holds, then small tested steps, every deal confirmed in writing.” (January, Year 7)
+
+> “This year taught me that a business can look busy and still be shrinking. I'm keeping fixed costs under margin and growing only once that holds. Expect small, steady moves from me, and no promises I can't check.” (January, Year 8)
 
 ## Net worth
 
@@ -111,3 +112,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | December, Year 6 | $70.6K |
 | April, Year 7 | $55.3K |
 | August, Year 7 | $46.3K |
+| December, Year 7 | $44.3K |
+| April, Year 8 | $44.6K |

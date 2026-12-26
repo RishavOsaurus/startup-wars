@@ -9,31 +9,30 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$159.64M** |
-| Peak | $159.64M |
+| Net worth now | **$130.60M** |
+| Peak | $197.69M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Size ops staff and equipment to demand, grow Forge and Tallyframe fast, and shift profit away from Rescue while keeping one clean contract per partner.
-- **Next objective:** Close the capacity gap, then confirm penalties and renew Rafa's partnership by written offer before January Year 8.
-- **How they see themselves:** Richer than I've ever been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
+- **Strategy, in their words:** Clear the operations bottleneck to capture unmet demand, grow Forge and Tallyframe, and reduce Rescue's share of profit. Keep every contract confirmed on both engines.
+- **Next objective:** Confirm o1502 terms with Rafa and get o1598 accepted with a June start.
+- **How they see themselves:** Richest I've been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
 
 ## Lessons they recorded
 
-- Size ops headcount and equipment together against combined demand; unstaffed capacity earns nothing.
-- One product carrying most of the profit is a single point of failure.
-- Contracts kept build trust; contracts broken stay broken.
-- Hiring ahead of demand costs a fraction of the margin it unlocks. Idle capacity without staff earns nothing.
-- Two live contracts with one partner is a bookkeeping mess. Check the contract list before agreeing to anything new.
-- Two contracts with one partner create reconciliation headaches; keep one live contract per partner and state every obligation plainly.
-- Demand that turns away for lack of equipment is pure lost margin. Staff and equipment should be sized together, and one live contract per partner keeps things clean.
-- Personal cash can't cover penalties, so pull a dividend before any contract break.
-- Unmet demand is lost margin, and equipment paid back in months beats idle cash. Confirm contract status in writing before the other side has to ask.
-- Confirm penalties and contract status on both engines before the other side asks, because a clean paper trail costs less than a dispute.
+- Staff and capacity must be sized together; idle equipment earns nothing.
+- Unmet demand is lost margin, so hire operations staff early.
+- Verify every contract ID on both engines before any penalty claim, and withdraw unsupported claims at once.
+- Confirm contract status in writing before the other side has to ask.
+- A clean paper trail costs less than a dispute.
+- Breaking a contract on my engine does not close it on the other side's books; confirm both engines first.
+- Confirm both engines before any penalty claim, and pay with a memo so the other side can match it.
+- Unmet demand is lost margin, and contract IDs must match on both engines before any payment claim.
+- Confirm contract status on both engines in writing before the other side has to ask.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $159.51M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $129.79M.
 
 ## Key moments
 
@@ -74,14 +73,21 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **July, Year 7**: Stroud Ledger Works put $700.0K into new capacity for Forge Ledger. `EVT-00331`
 - **July, Year 7**: Stroud Ledger Works paid a $150.0K dividend. `EVT-00333`
 - **July, Year 7**: Dorian Stroud's net worth passed $100.00M, reaching $128.77M. `EVT-00334`
+- **September, Year 7**: Stroud Ledger Works put $300.0K into new capacity for Forge Ledger. `EVT-00340`
+- **October, Year 7**: Stroud Ledger Works paid a $800.0K dividend. `EVT-00345`
+- **October, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00348`
+- **November, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00352`
+- **November, Year 7**: Stroud Ledger Works put $640.0K into new capacity for Forge Ledger. `EVT-00353`
+- **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
+- **January, Year 8**: Stroud Ledger Works put $640.0K into new capacity for Forge Ledger. `EVT-00365`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 96 | 1 | 100 | April, Year 8: broke a contract with Abena Solheim |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 98 | 0 | 100 | February, Year 7: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 8: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
@@ -97,6 +103,8 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 > “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.” (January, Year 6)
 
 > “This year taught me that capacity without staff is just expensive furniture. Expect me to keep buying equipment that pays back fast, staffing it harder, and pushing Rescue's quality up. Market share is a weapon, and I'm sharpening it.” (January, Year 7)
+
+> “This year taught me that margin comes from staffing and capacity, not from grabbing it in the room. Rivals should expect more Forge and Tallyframe volume, fewer loose claims, and a company that stops leaning on Rescue. I'm still hungry, and the room is still in sight.” (January, Year 8)
 
 ## Net worth
 
@@ -123,3 +131,5 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | December, Year 6 | $30.31M |
 | April, Year 7 | $41.91M |
 | August, Year 7 | $159.64M |
+| December, Year 7 | $141.31M |
+| April, Year 8 | $130.60M |
