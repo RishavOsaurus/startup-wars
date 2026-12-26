@@ -222,3 +222,30 @@ export function triggerFinale(w: World): void {
   w.event('anomaly', 3, `A wave of new customers lifted ${lumen.name}, ${quiet.name}, ${stroud.name} and ${quillon.name} at once.`, ['ines', 'dorian', 'rafa'], [lumen.id, quiet.id, stroud.id, quillon.id]);
   w.revalue();
 }
+
+/** Eleventh one-off event set, applied with --trigger-break counterline. Every payment goes through the ordinary ledger. */
+export function triggerCounterline(w: World): void {
+  const find = (name: string) => { const c = Object.values(w.s.companies).find(x => x.name === name && x.status === 'active'); if (!c) throw new Error(`${name} must be active`); return c; };
+  const stroud = find('Stroud Ledger Works'), retail = find('Counterline Retail'), usd = (n: number) => '$' + n.toLocaleString('en-US');
+  const dividend = (id: string, c: typeof stroud, shares: number[]) => { for (const x of shares) if (execute(w, id, { type: 'pay_dividend', company: c.id, amount: Math.floor(w.cash(c) * x) }).ok) break; };
+  dividend('dorian', stroud, [0.4, 0.2, 0.1]);
+  const n = stroud.shares.ines ?? 0, p1 = Math.floor(w.ledger.balance('f:dorian') * 0.9);
+  w.ledger.transfer('f:dorian', 'f:ines', p1, 'share_purchase'); stroud.shares.dorian = (stroud.shares.dorian ?? 0) + n; delete stroud.shares.ines;
+  w.event('investment', 3, `Dorian Stroud bought back all of Ines Kaldor's shares in ${stroud.name} for ${usd(p1)} and owns all of it again.`, ['dorian', 'ines'], [stroud.id], { amount: p1 });
+
+  for (const c of w.owned('ines')) dividend('ines', c, [0.4, 0.2, 0.1]);
+  const mine = w.owned('ines').filter(c => Object.keys(c.shares).some(h => h !== 'ines' && c.shares[h])), budget = Math.floor(w.ledger.balance('f:ines') * 0.85);
+  const outside = mine.map(c => (1 - w.stake(c, 'ines')) * c.valuation), sum = outside.reduce((a, b) => a + b, 0), all = w.s.founders;
+  mine.forEach((c, i) => {
+    const total = Math.min(Math.floor(outside[i]!), Math.floor(budget * outside[i]! / sum)), others = Object.entries(c.shares).filter(([h, k]) => h !== 'ines' && k), held = others.reduce((a, [, k]) => a + k, 0);
+    for (const [h, k] of others) { const pay = Math.floor(total * k / held); w.ledger.transfer('f:ines', all[h] ? 'f:' + h : 'v:fund', pay, 'share_purchase'); c.shares.ines = (c.shares.ines ?? 0) + k; delete c.shares[h]; }
+    w.event('investment', 3, `Ines Kaldor bought out every other owner of ${c.name} for ${usd(total)} and now owns 100%.`, ['ines', ...others.map(([h]) => h).filter(h => all[h])], [c.id], { amount: total });
+  });
+
+  const q = retail.products.find(x => x.active)!, m = w.s.markets[q.market]!;
+  q.awareness = 0.6; q.quality = 96; q.capacity = Math.max(q.capacity, 2_500_000); q.price = Math.round(m.refPrice * 1.4); retail.reputation = 92; retail.breakthroughs += 4;
+  m.trend = clamp(m.trend * 1.3, 0.5, 1.8);
+  retail.staff.push({ role: 'operations', level: 'expert', count: 1200, salaryMult: 1 });
+  w.event('anomaly', 3, `${retail.name} became the shop everyone talks about. About ${Math.round(q.awareness * m.size / m.refPrice).toLocaleString('en-US')} buyers now know ${q.name}, and orders are pouring in.`, ['abena'], [retail.id], { market: m.id });
+  w.revalue();
+}
