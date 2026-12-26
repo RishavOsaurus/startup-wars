@@ -2,7 +2,7 @@
 
 **Type:** ascent. **Status:** active. **Began:** November, Year 7.
 
-Ines Kaldor's net worth passed $100.0K to reach $159.0K, up from $3,791 at the start of the period and now $835.2K.
+Ines Kaldor's net worth has climbed from passing $100.0K to passing $10.00M, reaching $11.95M in July.
 
 **Founders:** [Ines Kaldor](../founders/ines.md)
 **Companies:** none
@@ -15,10 +15,11 @@ Ines Kaldor's net worth passed $100.0K, reaching $159.0K. `EVT-00356`
 
 - **November, Year 7** (turning point): Ines Kaldor's net worth passed $100.0K, reaching $159.0K. `EVT-00356`
 - **January, Year 8** (turning point): Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
+- **July, Year 8** (turning point): Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`
 
 ## Money
 
-- Ines Kaldor: $3,791 when it began, $1.72M at the latest development.
+- Ines Kaldor: $3,791 when it began, $11.95M at the latest development.
 
 ## Public statements at the time
 

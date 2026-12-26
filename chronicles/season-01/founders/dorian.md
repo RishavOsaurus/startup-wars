@@ -9,36 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$130.60M** |
-| Peak | $197.69M |
+| Net worth now | **$194.96M** |
+| Peak | $410.67M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Clear the operations bottleneck to capture unmet demand, grow Forge and Tallyframe, and reduce Rescue's share of profit. Keep every contract confirmed on both engines.
-- **Next objective:** Confirm o1502 terms with Rafa and get o1598 accepted with a June start.
+- **Strategy, in their words:** Clear ops bottlenecks, scale Forge and Tallyframe to cut Rescue's profit share, keep every contract confirmed on both engines, then build toward buying the room.
+- **Next objective:** Hire the remaining ops staff in the next months and lift Rescue sales toward demand.
 - **How they see themselves:** Richest I've been, and still hungry. Rescue carries too much of the profit, and I know it. Fixing that is the job.
 
 ## Lessons they recorded
 
-- Staff and capacity must be sized together; idle equipment earns nothing.
-- Unmet demand is lost margin, so hire operations staff early.
-- Verify every contract ID on both engines before any penalty claim, and withdraw unsupported claims at once.
-- Confirm contract status in writing before the other side has to ask.
-- A clean paper trail costs less than a dispute.
 - Breaking a contract on my engine does not close it on the other side's books; confirm both engines first.
 - Confirm both engines before any penalty claim, and pay with a memo so the other side can match it.
 - Unmet demand is lost margin, and contract IDs must match on both engines before any payment claim.
 - Confirm contract status on both engines in writing before the other side has to ask.
+- Reissue contracts as fresh written offers with their own IDs. Confirming both engines beats arguing over old IDs.
+- Reissue offers with explicit company IDs. Empty company fields get rejected, and unconfirmed IDs stall deals.
+- Unmet demand is lost margin. Confirm each contract's terms on both engines in writing before anyone has to ask.
+- Reissue offers with explicit company IDs and confirm both engines in writing before any claim. Unmet demand is lost margin.
+- Check the binding constraint before spending on marketing. Unserved demand is wasted when staffing caps sales.
+- Hiring is capped per action, so large staffing gaps need to be closed over several months.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $129.79M.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $194.15M.
 
 ## Key moments
 
-- **January, Year 1**: Dorian Stroud founded Stroud Ledger Works in Professional Services with $7,000, planning to sell Ledger Rescue at $300. `EVT-00003`
-- **March, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 3-month partnership. `EVT-00014`
-- **May, Year 1**: Quillon Advisory and Stroud Ledger Works signed a 6-month partnership. `EVT-00021`
 - **June, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00025`
 - **September, Year 1**: Kestrel Analog and Stroud Ledger Works signed a 6-month partnership. `EVT-00041`
 - **September, Year 1**: Stroud Ledger Works and Quillon Advisory signed a 6-month partnership. `EVT-00043`
@@ -80,14 +78,18 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **November, Year 7**: Stroud Ledger Works put $640.0K into new capacity for Forge Ledger. `EVT-00353`
 - **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
 - **January, Year 8**: Stroud Ledger Works put $640.0K into new capacity for Forge Ledger. `EVT-00365`
+- **May, Year 8**: Stroud Ledger Works put $1.00M into new capacity for Forge Ledger. `EVT-00380`
+- **May, Year 8**: Stroud Ledger Works put $500.0K into new capacity for Tallyframe. `EVT-00381`
+- **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
+- **August, Year 8**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00400`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 96 | 1 | 100 | April, Year 8: broke a contract with Abena Solheim |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 8: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | January, Year 8: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | August, Year 8: accepted my partnership offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
@@ -133,3 +135,5 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | August, Year 7 | $159.64M |
 | December, Year 7 | $141.31M |
 | April, Year 8 | $130.60M |
+| August, Year 8 | $373.70M |
+| October, Year 8 | $194.96M |

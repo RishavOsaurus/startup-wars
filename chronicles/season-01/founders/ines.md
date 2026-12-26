@@ -9,30 +9,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$5.05M** |
-| Peak | $5.05M |
+| Net worth now | **$16.49M** |
+| Peak | $16.49M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Match operators and capacity to demand, bank profits, avoid overlapping contracts, then fund the big idea once cash stays well above three months of bills.
-- **Next objective:** Lift Tickwave capacity to about 2,250 units and keep cash above three months of bills.
+- **Strategy, in their words:** Grow Tickwave with matched staff and capacity, keep profits in Kestrel, verify contract IDs on both engines, then fund the big idea from reserves.
+- **Next objective:** Reach 20 operators with capacity near 7,700 units; keep company cash above $170K.
 - **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I was too quick to dream and too careless with dates.
 
 ## Lessons they recorded
 
-- Check my notes against the engine before acting.
-- Confirm live contract IDs before any renewal.
-- Steady spending beats bold spikes.
-- Check projected losses against the cap, not just the budget lines.
-- Capacity, not demand, is the real constraint.
 - Notes drift from the engine; check capacity and contract IDs against live figures before acting.
 - My notes said capacity 818 while the expansion result said 826. Check live engine figures before every capacity decision.
 - Check the limiting factor before expanding. Capacity was not the constraint; staffing was.
 - Check the live limiting factor and contract dates before acting; overlapping offers create risk even when the terms look clean.
+- Output is capped by headcount as well as equipment. Capacity and staffing must rise together, and I should check live figures before deciding.
+- Capacity and headcount must rise together. Reconcile contract IDs on both engines before any renewal, not after.
+- Output is capped by staffing and equipment together. Reconcile contract records across both engines before offering or renewing anything.
+- Verify live capacity and contract IDs on the engine before each decision. My notes drifted from the engine twice.
+- Verify live capacity and headcount on the engine before deciding; my notes drifted again. Expand capacity and staff in the same month.
+- Hiring is capped per action, so the staffing gap has to be closed over several months. Check the live limiting factor before every decision.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $5.31M.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $17.36M.
 
 ## Key moments
 
@@ -77,15 +78,19 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **January, Year 8**: Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
 - **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
 - **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
+- **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
+- **May, Year 8**: Kestrel Analog passed $100.0K in monthly revenue. `EVT-00386`
+- **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
+- **July, Year 8**: Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | December, Year 7: broke a contract with Rafa Quillon |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | June, Year 7: partnership agreement completed as promised |
-| [Rafa Quillon](rafa.md) | 98 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 99 | 9 | 50 | March, Year 8: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | June, Year 8: we agreed a partnership deal |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | August, Year 8: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 45 | September, Year 4: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
 
@@ -132,3 +137,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | August, Year 7 | $4,192 |
 | December, Year 7 | $835.2K |
 | April, Year 8 | $5.05M |
+| August, Year 8 | $14.14M |
+| October, Year 8 | $16.49M |

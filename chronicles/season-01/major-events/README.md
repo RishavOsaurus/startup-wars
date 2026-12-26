@@ -24,3 +24,5 @@
 - **December, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $1,000 penalty. `EVT-00358`
 - **January, Year 8**: Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
 - **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
+- **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
+- **July, Year 8**: Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`

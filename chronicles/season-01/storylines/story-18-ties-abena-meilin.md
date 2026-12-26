@@ -2,7 +2,7 @@
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 5.
 
-The partnership between Mei-Lin Achterberg and Abena Solheim ran its full term, and Achterberg Learning and Plainwork Learning signed a new 12-month partnership in December.
+The partnership agreement between Mei-Lin Achterberg and Abena Solheim ran its full term, and in March, Year 8, Achterberg Learning and Plainwork Learning signed a 12-month partnership.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Achterberg Learning, Plainwork Learning

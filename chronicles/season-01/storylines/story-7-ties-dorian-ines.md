@@ -1,8 +1,8 @@
 # Kestrel and Stroud Stack Back-to-Back Twelve-Month Deals
 
-**Type:** alliance. **Status:** dormant. **Began:** September, Year 1.
+**Type:** alliance. **Status:** active. **Began:** September, Year 1.
 
-Kaldor and Stroud's partnership ran its full term, and Stroud Ledger Works and Kestrel Analog then signed a 12-month partnership in May.
+Dorian Stroud and Ines Kaldor's partnership ran its full term, and Stroud Ledger Works then signed a new 12-month partnership with Kestrel Analog in June.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works
@@ -28,23 +28,25 @@ Kestrel Analog and Stroud Ledger Works signed a 6-month partnership. `EVT-00041`
 - **October, Year 6**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00289`
 - **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
 - **June, Year 7**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00327`
+- **May, Year 8**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00385`
+- **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
 
 ## Money
 
-- Ines Kaldor: $3,430 when it began, $4,563 at the latest development.
-- Dorian Stroud: $2,724 when it began, $91.61M at the latest development.
+- Ines Kaldor: $3,430 when it began, $9.40M at the latest development.
+- Dorian Stroud: $2,724 when it began, $366.88M at the latest development.
 
 ## Public statements at the time
-
-> “This year taught me that capacity wins fights before marketing does. Every dollar of reach needs headroom behind it. Expect me to keep Ledger Rescue ahead of demand and hunt for a second product. Mei-Lin should expect nothing from me but a long memory.” (Dorian Stroud, January, Year 5)
-
-> “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (Ines Kaldor, January, Year 6)
 
 > “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.” (Dorian Stroud, January, Year 6)
 
 > “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (Ines Kaldor, January, Year 7)
 
 > “This year taught me that capacity without staff is just expensive furniture. Expect me to keep buying equipment that pays back fast, staffing it harder, and pushing Rescue's quality up. Market share is a weapon, and I'm sharpening it.” (Dorian Stroud, January, Year 7)
+
+> “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (Ines Kaldor, January, Year 8)
+
+> “This year taught me that margin comes from staffing and capacity, not from grabbing it in the room. Rivals should expect more Forge and Tallyframe volume, fewer loose claims, and a company that stops leaning on Rescue. I'm still hungry, and the room is still in sight.” (Dorian Stroud, January, Year 8)
 
 ## Outcome
 

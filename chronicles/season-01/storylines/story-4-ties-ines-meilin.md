@@ -1,8 +1,8 @@
-# Kestrel and Achterberg Chain Another Twelve-Month Pact
+# Kestrel and Achterberg Sign Another Twelve-Month Pact
 
-**Type:** alliance. **Status:** dormant. **Began:** May, Year 1.
+**Type:** alliance. **Status:** active. **Began:** May, Year 1.
 
-Kaldor and Achterberg's partnership ran its full term, and Kestrel Analog and Achterberg Learning then signed a new 12-month partnership in June.
+Kestrel Analog and Achterberg Learning signed a 12-month partnership, and the Achterberg and Kaldor agreement has now run its full term twice.
 
 **Founders:** [Mei-Lin Achterberg](../founders/meilin.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Achterberg Learning, Kestrel Analog
@@ -28,23 +28,24 @@ Achterberg Learning and Kestrel Analog signed a 6-month partnership. `EVT-00019`
 - **September, Year 6**: The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term. `EVT-00284`
 - **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
 - **June, Year 7**: The partnership agreement between Mei-Lin Achterberg and Ines Kaldor ran its full term. `EVT-00328`
+- **June, Year 8**: The partnership agreement between Ines Kaldor and Mei-Lin Achterberg ran its full term. `EVT-00394`
 
 ## Money
 
-- Mei-Lin Achterberg: $5,961 when it began, $53.9K at the latest development.
-- Ines Kaldor: $2,957 when it began, $4,563 at the latest development.
+- Mei-Lin Achterberg: $5,961 when it began, $44.4K at the latest development.
+- Ines Kaldor: $2,957 when it began, $9.40M at the latest development.
 
 ## Public statements at the time
-
-> “This year taught me that records beat assurances. Two near-duplicate contracts were avoided only by checking my list, not trusting words. Expect steady reach-building, no cash-heavy deals, and no spending increases until profit and reach both prove out. Discipline compounds slowly, but it compounds.” (Mei-Lin Achterberg, January, Year 5)
-
-> “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (Ines Kaldor, January, Year 6)
 
 > “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (Mei-Lin Achterberg, January, Year 6)
 
 > “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (Ines Kaldor, January, Year 7)
 
 > “This year taught me that a $1,800 marketing test can lose money fast, and that loose paperwork costs more than it looks. My reach is still tiny and Dorian is far ahead. Expect no big moves until profit holds, then small tested steps, every deal confirmed in writing.” (Mei-Lin Achterberg, January, Year 7)
+
+> “This year taught me a big idea needs a solid floor under it. I dreamed faster than I counted, and I was careless with dates. Kestrel pays its way now. Expect clean contracts, clean margins, and then a bet I'll look foolish making.” (Ines Kaldor, January, Year 8)
+
+> “This year taught me that a business can look busy and still be shrinking. I'm keeping fixed costs under margin and growing only once that holds. Expect small, steady moves from me, and no promises I can't check.” (Mei-Lin Achterberg, January, Year 8)
 
 ## Outcome
 

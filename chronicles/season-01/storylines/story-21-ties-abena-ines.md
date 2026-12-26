@@ -1,8 +1,8 @@
-# Kestrel and Plainwork's Six- vs Twelve-Month Deals
+# Kestrel and Plainwork Sign Twelve-Month Partnership
 
 **Type:** alliance. **Status:** resolved. **Began:** December, Year 6.
 
-Kestrel Analog and Plainwork Learning signed both a 6-month and a 12-month partnership, while Kaldor and Solheim's partnership ran its full term.
+The partnership agreement between Ines Kaldor and Abena Solheim ran its full term, and in March, Year 8, Plainwork Learning and Kestrel Analog signed a 12-month partnership.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Abena Solheim](../founders/abena.md)
 **Companies:** Kestrel Analog, Plainwork Learning

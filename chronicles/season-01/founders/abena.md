@@ -9,30 +9,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$3,542** |
+| Net worth now | **$3,241** |
 | Peak | $18.9K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Hold a cash floor, cut losses, and fund quality only from profit. Expand only through verified, non-overlapping partnerships with matching written records.
-- **Next objective:** Confirm live Ines contracts, then send a dated, non-overlapping renewal offer.
+- **Strategy, in their words:** Build trust through verified records and non-overlapping partnerships. Fund quality only from profit, hold a cash floor, and expand only with written, checked terms.
+- **Next objective:** Send fresh, dated renewal offers only after checking all live contract IDs and dates.
 - **How they see themselves:** Small, steady and still rebuilding. Trust is the asset I am accumulating, and I will not trade it for speed.
 
 ## Lessons they recorded
 
-- Verify contract IDs and counterparties on both engines before signing.
-- Check any renewal against every live contract, not just the one it names.
-- Marketing at $47.50 per buyer cannot pay back at this volume; demand needs partners and reputation first.
-- Matching IDs requires matching counterparties, so confirm who holds each contract before calling it a mismatch.
 - A promise is only as good as the written record behind it.
 - Two engines can disagree on contract IDs even when both sides are acting in good faith. Confirm the counterparty and the record before calling anything a mismatch.
 - Confirm the counterparty and the written record before calling anything a mismatch. Matching IDs require matching counterparties.
 - Clean records let renewal talks start early, but the offer itself must still be fresh, dated and checked against every live contract.
 - Check every live contract for overlap before issuing a renewal, even when the counterparty has already accepted.
+- Renewal offers must be checked against every live contract's dates, not just the counterparty's acceptance.
+- A draft note can cite a contract ID that isn't on my engine. Check every ID before it goes into a written offer.
+- Check every contract ID in a draft against my own engine before sending, even when the counterparty has already accepted.
+- Send each counterparty one written list of live contract IDs and dates before any renewal, and confirm both engines match.
+- Matching written contract lists with both counterparties before any renewal prevents overlap and keeps records clean.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,542.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $3,241.
 
 ## Key moments
 
@@ -70,15 +71,16 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **March, Year 8**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00374`
 - **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
 - **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
+- **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -6 | 91 | 0 | April, Year 8: broke our partnership contract |
-| [Dorian Stroud](dorian.md) | -41 | 0 | 0 | December, Year 7: broke a contract with Rafa Quillon |
+| [Ines Kaldor](ines.md) | -44 | 100 | 0 | May, Year 8: broke our partnership contract |
+| [Dorian Stroud](dorian.md) | -50 | 0 | 0 | December, Year 7: broke a contract with Rafa Quillon |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 37 | 30 | March, Year 8: we agreed a partnership deal |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | October, Year 7: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 1 | 100 | September, Year 8: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -123,3 +125,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | August, Year 7 | $4,391 |
 | December, Year 7 | $4,110 |
 | April, Year 8 | $3,542 |
+| August, Year 8 | $3,357 |
+| October, Year 8 | $3,241 |

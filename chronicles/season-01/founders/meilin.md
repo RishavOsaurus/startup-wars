@@ -9,28 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$44.6K** |
+| Net worth now | **$47.3K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first: keep fixed spend below monthly margin, grow only after profitable months, and count only matched written terms on both engines.
-- **Next objective:** Three consecutive profitable months with budgets unchanged, then confirm renewals with Ines and Rafa.
+- **Strategy, in their words:** Survive first: keep fixed spend below monthly margin, grow only after profitable months, and count only terms whose IDs match on both engines.
+- **Next objective:** Three consecutive profitable months with budgets unchanged, then confirm Rafa's renewal ID.
 - **How they see themselves:** Small, solvent and profitable again, though barely. I would rather be late than wrong.
 
 ## Lessons they recorded
 
-- Fixed spend above margin, not revenue, drives losses.
-- Only matched written terms on my own engine count as live.
 - A failed marketing test is cheaper to reverse than to defend.
 - Process outlasts pace.
 - Contract IDs must match on both engines before any term counts as live.
 - A mismatched contract ID is a question to answer on both engines, not a term to assume.
 - Renewal deadlines are months away; confirming matched IDs now matters more than sending offers early.
+- Reach spend pays back only if a buyer's monthly margin can cover the acquisition cost; check that before raising marketing.
+- A contract ID that matches on both engines turns a claim into a live term.
+- A renewal that cites an ID I have no record of is a question to answer, not a term to accept.
+- Awareness-limited demand only pays for reach when a buyer's margin covers the acquisition cost; $36 margin at 0.03 units a month does not.
+- Reach spend that cannot be covered by a buyer's monthly margin is a cost, not growth.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $44.6K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $47.3K.
 
 ## Key moments
 
@@ -66,9 +69,9 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 94 | 0 | 100 | April, Year 8: broke a contract with Abena Solheim |
-| [Dorian Stroud](dorian.md) | -84 | 1 | 0 | December, Year 7: broke a contract with Rafa Quillon |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 95 | September, Year 7: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | June, Year 8: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -92 | 1 | 0 | December, Year 7: broke a contract with Rafa Quillon |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | September, Year 8: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 0 | 90 | March, Year 8: accepted my partnership offer |
 
 ## Said in public
@@ -114,3 +117,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | August, Year 7 | $46.3K |
 | December, Year 7 | $44.3K |
 | April, Year 8 | $44.6K |
+| August, Year 8 | $44.4K |
+| October, Year 8 | $47.3K |

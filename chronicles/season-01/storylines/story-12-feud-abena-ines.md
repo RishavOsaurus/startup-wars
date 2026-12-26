@@ -1,8 +1,8 @@
-# Solheim and Kaldor's Partnership Ends in Mutual Breach
+# Kaldor Breaks Contract With Solheim, Pays $100 Penalty
 
 **Type:** betrayal. **Status:** active. **Began:** July, Year 2.
 
-Ines Kaldor broke a partnership contract with Abena Solheim twice in July, Year 4, paying a $100 penalty each time.
+Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty, and broke the same contract again in May.
 
 **Founders:** [Abena Solheim](../founders/abena.md), [Ines Kaldor](../founders/ines.md)
 **Companies:** Kestrel Analog, Plainwork Learning
@@ -18,11 +18,12 @@ Abena Solheim broke a partnership contract with Ines Kaldor. `EVT-00091`
 - **July, Year 4** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
 - **July, Year 4** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
 - **April, Year 8** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
+- **May, Year 8** (turning point): Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
 
 ## Money
 
-- Abena Solheim: $1,629 when it began, $3,542 at the latest development.
-- Ines Kaldor: $21.4K when it began, $5.05M at the latest development.
+- Abena Solheim: $1,629 when it began, $3,500 at the latest development.
+- Ines Kaldor: $21.4K when it began, $6.68M at the latest development.
 
 ## Public statements at the time
 
