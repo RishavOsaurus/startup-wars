@@ -9,31 +9,29 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$50.0K** |
+| Net worth now | **$44.1K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Keep spend inside monthly margin, accept only zero-penalty deals whose IDs and dates match my ledger, and grow only after a proven run of profit.
-- **Next objective:** Hold steady profit and watch for a zero-penalty renewal near July Y11.
-- **How they see themselves:** Small, solvent and barely profitable. I am waiting for a run of profitable months before I trust growth.
+- **Strategy, in their words:** Survive first. Hold spending at zero until profit turns positive. Reconcile partnership ledgers by ID and date before any renewal. Then test entertainment or transportation from margin.
+- **Next objective:** Get exact contract IDs and dates from Ines and Abena, then fund personal research.
+- **How they see themselves:** Solvent but small. Growth waits for a proven run of profit. Demand, not capacity, is the limit.
 
 ## Lessons they recorded
 
-- Patience is cheap compared with bankruptcy.
-- A contract that doesn't match on both ledgers is not a contract, however reasonable the offer looks.
-- An offer I can't match to an ID on my own ledger is not yet a contract, even when the counterparty is sincere.
-- An offer is not a contract until its ID appears on my ledger. Waiting on a promised ID costs nothing.
-- Formal offers with zero cash and zero penalty keep the relationship alive without adding risk.
-- A renewal only counts once its ID appears on my ledger. Until then, waiting costs nothing.
-- A date I can't match to an ID on my own ledger is as unconfirmed as a missing ID.
-- A fresh offer with exact dates and no stale reference is the cleanest way to unstick a stalled match.
-- Two ledgers can agree on a deal and still differ on the end date, so confirm the date before signing a second copy.
-- A deal counts once its ID and end date match on my ledger. Waiting for that match cost nothing.
+- A deal counts only once its ID and end date match on my own ledger.
+- Ask the counterparty for exact IDs and dates before guessing where ledgers diverge.
+- A fresh offer with exact dates unsticks a stalled renewal faster than waiting.
+- Reaching a buyer at $47.50 is not worth it while the margin is $36 a sale.
+- Waiting for confirmed matches cost little. Chasing unconfirmed deals would have cost more.
+- A declined renewal is a closed question. Stop chasing it and move the effort to information that can change the margin.
+- A counterparty's ID and date claims only count once they match my own ledger.
+- Overlapping contract IDs for the same partner need reconciling before any renewal is signed.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $50.0K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $44.1K.
 
 ## Key moments
 
@@ -72,6 +70,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
 - **April, Year 10**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
 - **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
+- **November, Year 10**: Achterberg Learning and Quillon Advisory signed a 8-month partnership. `EVT-00607`
+- **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
 
 ## Relationships
 
@@ -79,12 +79,10 @@ A former tournament chess player and actuary who once spent a year modelling a p
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 100 | July, Year 10: we agreed a partnership deal |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 74 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | April, Year 10: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 100 | 22 | 75 | November, Year 10: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | February, Year 11: we agreed a partnership deal |
 
 ## Said in public
-
-> “This year taught me that a profitable month is not a strategy; reach is. Expect slow, deliberate moves from me. I'll raise spending only after profit holds across months, and I'll keep partnerships clean and documented.” (January, Year 3)
 
 > “This year taught me that a renewal is only real once the old contract has lapsed and both sides have confirmed the ID in writing. Rivals should not expect sudden leaps from me. Expect steady quality gains, careful reach growth, and spending only once margin proves itself.” (January, Year 4)
 
@@ -100,32 +98,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 > “This year taught me that a thin profit is still a profit, and that a renewal citing an ID I cannot find is not a renewal. I kept costs under my margin and my contracts on my own ledger. Expect slow, deliberate moves from me, and grow only when the numbers have proven themselves twice.” (January, Year 10)
 
+> “This year taught me that a deal is only real once both ledgers agree on its ID and end date. Growth stalled because my margin could not repay customer acquisition. Expect steady, documented moves from me, and no surprises I cannot match to a ledger.” (January, Year 11)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| May, Year 1 | $5,404 |
-| October, Year 1 | $4,133 |
-| March, Year 2 | $47.7K |
-| August, Year 2 | $105.5K |
-| January, Year 3 | $141.1K |
+| June, Year 1 | $4,911 |
+| December, Year 1 | $7,647 |
+| June, Year 2 | $84.9K |
+| December, Year 2 | $124.9K |
 | June, Year 3 | $136.5K |
-| November, Year 3 | $127.5K |
-| April, Year 4 | $117.8K |
-| September, Year 4 | $138.4K |
-| February, Year 5 | $122.4K |
-| July, Year 5 | $129.1K |
+| December, Year 3 | $115.3K |
+| June, Year 4 | $104.5K |
+| December, Year 4 | $130.1K |
+| June, Year 5 | $136.0K |
 | December, Year 5 | $97.6K |
-| May, Year 6 | $63.9K |
-| October, Year 6 | $73.4K |
-| March, Year 7 | $57.1K |
-| August, Year 7 | $46.3K |
-| January, Year 8 | $45.5K |
+| June, Year 6 | $46.1K |
+| December, Year 6 | $70.6K |
+| June, Year 7 | $53.9K |
+| December, Year 7 | $44.3K |
 | June, Year 8 | $44.4K |
-| November, Year 8 | $49.6K |
-| April, Year 9 | $49.3K |
-| September, Year 9 | $50.6K |
-| February, Year 10 | $49.9K |
-| July, Year 10 | $51.0K |
-| September, Year 10 | $50.0K |
+| December, Year 8 | $50.9K |
+| June, Year 9 | $46.7K |
+| December, Year 9 | $51.9K |
+| June, Year 10 | $49.4K |
+| December, Year 10 | $45.3K |
+| March, Year 11 | $44.1K |

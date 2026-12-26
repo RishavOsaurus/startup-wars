@@ -1,127 +1,109 @@
-# Update 018: September, Year 10
+# Update 018: March, Year 11
 
-Published 2026-12-26T17:29:15.950Z. Elapsed experiment time 1h 49m 22s. The economy is in **expansion**.
+Published 2026-12-26T17:35:39.786Z. Elapsed experiment time 1h 55m 46s. The economy is in **expansion**.
 
 ## Standings
 
 | # | Founder | Net worth | Change since last update | Companies |
 |---|---|---:|---:|---|
-| 1 | [Dorian Stroud](../founders/dorian.md) | $1.57B | +42.1% | Stroud Ledger Works |
-| 2 | [Ines Kaldor](../founders/ines.md) | $660.60M | +305.3% | Kestrel Analog, Kestrel Energy |
-| 3 | [Rafa Quillon](../founders/rafa.md) | $589.82M | +408.0% | Quillon Advisory |
-| 4 | [Mei-Lin Achterberg](../founders/meilin.md) | $50.0K | -1.2% | Achterberg Learning |
-| 5 | [Abena Solheim](../founders/abena.md) | $0 | -100.0% | Plainwork Learning |
+| 1 | [Dorian Stroud](../founders/dorian.md) | $904.08M | -42.3% | Stroud Ledger Works |
+| 2 | [Ines Kaldor](../founders/ines.md) | $597.66M | -9.5% | Kestrel Analog, Kestrel Energy |
+| 3 | [Rafa Quillon](../founders/rafa.md) | $321.74M | -45.5% | Quillon Advisory |
+| 4 | [Mei-Lin Achterberg](../founders/meilin.md) | $44.1K | -11.8% | Achterberg Learning |
+| 5 | [Abena Solheim](../founders/abena.md) | $0 | n/a | Plainwork Learning |
 
-## Stroud Ledger Works Invents Ledger Audit Automation and Prices Auditor Pro at $40
+## Quillon Advisory Sells 30% Stake as Rafa Quillon's Net Worth Falls to $315.45M
 
-_Startup Wars Daily, August, Year 10. breaking news, confirmed._
+_Startup Wars Daily, December, Year 10. acquisition, confirmed._
 
-Stroud Ledger Works created an entirely new market category, Ledger Audit Automation, an offshoot of Technology, in July. In August it announced Auditor Pro, a Ledger Audit Automation product priced at $40. It is the only new market category in this period's event log. The company leads the standings with a $1.24B net worth, up from $620.99M at the start of the period. Its last month revenue was $44.93M, with profit of $6.39M and a valuation of $1.30B. In July it also paid an $8.00M dividend.
+Rafa Quillon's net worth dropped to $315.45M from $589.82M at the start of the period. In October, Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. Quillon Advisory then put $300.0K into new capacity for Deal Desk Retainer, and in December it added $500.0K more to the same product. The company reported last-month revenue of $26.88M and profit of $4.42M, and it is valued at $827.00M. The supplied facts do not explain the decline in Rafa Quillon's net worth.
 
-Sources: `EVT-00575`, `EVT-00584`, `EVT-00578`
+Sources: `EVT-00595`, `EVT-00598`, `EVT-00610`
 
-## Quillon Advisory Pours Steady Capital Into Deal Desk Retainer
+## Stroud Ledger Works Pours Millions Into Capacity as Dorian Stroud Leads at $1.61B
 
-_Startup Wars Daily, August, Year 10. investment summary, confirmed._
+_Startup Wars Daily, December, Year 10. company report, confirmed._
 
-Quillon Advisory put money into new capacity for Deal Desk Retainer in each month of this period: $250.0K in May, $300.0K in June, $300.0K in July and $285.0K in August. Its last month revenue was $18.87M, with profit of $3.64M and a valuation of $777.43M. Net worth now stands at $529.18M, up from $230.99M at the start of the period. Quillon also signed a 12-month partnership with Kestrel Analog in May and an 11-month partnership with Stroud Ledger Works in August.
+Dorian Stroud leads the race with a net worth of $1.61B, up from $1.57B at the start of the period. Stroud Ledger Works reported last-month revenue of $53.27M and profit of $8.77M, and its valuation reached $1.68B. In October, its researchers achieved a technical breakthrough. In November, the company put $970.0K into Ledger Rescue, $8.00M into Forge Ledger and $2.00M into Tallyframe. Dorian Stroud's net worth sits above the $1 billion milestone.
 
-Sources: `EVT-00558`, `EVT-00566`, `EVT-00576`, `EVT-00583`, `EVT-00562`, `EVT-00588`
+Sources: `EVT-00601`, `EVT-00604`, `EVT-00605`, `EVT-00606`
 
-## Stroud Leads a Three-Way Race as Two Founders Trail Far Behind
+## Entertainment Demand Jumps 25% as Education Demand Slumps 20%
 
-_Startup Wars Daily, August, Year 10. market analysis, analysis._
+_Startup Wars Daily, December, Year 10. market analysis, analysis._
 
-Dorian Stroud leads the standings at $1.24B, ahead of Ines Kaldor at $599.21M and Rafa Quillon at $529.18M. The top three are the only founders with net worths in the hundreds of millions or more, while Mei-Lin Achterberg sits at $51.1K and Abena Solheim at $0. Stroud paid an $8.00M dividend in July, and Kestrel Analog paid a $2.50M dividend in June. Kestrel Analog's last month profit was $2.39M, while Plainwork Learning posted a last month loss of -$160. Whether anyone reaches the $1 billion milestone is not something this period's facts settle.
+Consumer interest moved sharply in October, with Entertainment demand rising about 25% and Education demand falling about 20%. The learning-focused founders at the bottom of the standings show the weakest results: Achterberg Learning booked $181 in last-month revenue and an $8 loss, while Plainwork Learning posted $33 in revenue and a $180 loss. Achterberg Learning also signed an 8-month partnership with Quillon Advisory in November. Linking the demand slump to these results is our inference, since the supplied facts do not state that link directly.
 
-Sources: `EVT-00578`, `EVT-00567`
+Sources: `EVT-00599`, `EVT-00600`, `EVT-00607`
 
 ## New companies
 
-- **April, Year 10**: Ines Kaldor founded Kestrel Energy in Energy with $283.3K, planning to sell Daybank at $150. `EVT-00535`
+_None recorded in this period._
 
 ## Business results
 
 | Company | Run by | Monthly revenue | Change | Monthly profit | Valuation |
 |---|---|---:|---:|---:|---:|
-| Stroud Ledger Works | Dorian Stroud | $48.86M | +48.7% | $6.71M | $1.64B |
-| Quillon Advisory | Rafa Quillon | $21.33M | +282.5% | $3.85M | $866.51M |
-| Kestrel Analog | Ines Kaldor | $5.61M | +132.7% | $2.32M | $532.57M |
-| Kestrel Energy | Ines Kaldor | $5.50M | +22.6% | $945.8K | $71.76M |
-| Achterberg Learning | Mei-Lin Achterberg | $260 | -21.5% | $36 | $50.0K |
-| Plainwork Learning | Abena Solheim | $48 | -20.0% | -$167 | $0 |
+| Stroud Ledger Works | Dorian Stroud | $49.42M | -11.3% | $7.61M | $944.03M |
+| Quillon Advisory | Rafa Quillon | $35.21M | +51.1% | $3.68M | $843.53M |
+| Kestrel Analog | Ines Kaldor | $4.80M | -12.1% | $1.97M | $204.81M |
+| Kestrel Energy | Ines Kaldor | $4.69M | -12.8% | $792.8K | $102.67M |
+| Achterberg Learning | Mei-Lin Achterberg | $180 | -3.7% | -$9 | $44.1K |
+| Plainwork Learning | Abena Solheim | $32 | -5.9% | -$187 | $0 |
 
 ## What the founders decided
 
 These are the founders' own diary notes. Rivals cannot see them; spectators can.
 
-- **Ines Kaldor** (September, Year 10): Hired to the per-action caps: 146 junior operators at Analog and 56 senior at Energy, which should clear both staffing targets. Declined Dorian's o2218 because it overlaps k2220 (ends August Y11) on my ledger. Confirmed k2210 ends July Y11 to Mei-Lin. Actions: message, message.
-- **Dorian Stroud** (September, Year 10): Hiring 400 junior operations against the measured Forge, Rescue and Tallyframe unit gaps, which is roughly 760 workers short. Funding a $1M Auditor Pro campaign from zero awareness and lifting marketing to $6.0M to push Tallyframe toward 800K aware. Actions: hire, campaign, set budgets.
-- **Mei-Lin Achterberg** (September, Year 10): Ines confirmed k2210 with the same July Y11 end date on her ledger, so it now matches mine. I'm keeping this as the single copy and spending nothing: reach at $47.50 per buyer would take about 44 months to repay. Actions: message.
-- **Rafa Quillon** (September, Year 10): Demand is 73.9K units against 65K sold, and staff is the bottleneck. I'm hiring 300 operators and adding capacity ahead of demand, with more marketing and R&D to hold quality. Dorian's o2219 is already signed as k2221, so I'm not touching it. Actions: hire, expand capacity, set budgets.
-- **Abena Solheim** (September, Year 10): Cash of $443 covers under three months of the $160 monthly burn, which is my trigger to borrow. I'm taking a $500 bank loan to keep R&D funded, since quality only rises with sustained R&D. Actions: borrow.
+- **Ines Kaldor** (March, Year 11): Hiring was capped per action, so I split it. Analog takes 126 junior operators and Energy 48 seniors now, which should lift both bottlenecks. I'm answering Rafa and Mei-Lin on their contract questions. Actions: message, message.
+- **Dorian Stroud** (March, Year 11): Hiring 1,440 junior operations, the per-action cap, to lift staffed output on Rescue and Forge, where demand far exceeds what we serve. Profit covers the payroll and the per-worker contribution is well above salary. Actions: message.
+- **Mei-Lin Achterberg** (March, Year 11): Company is still losing about $13 a month with no spending. Holding budgets at zero. Asking Ines and Abena for exact contract IDs and dates, since neither ledger matches mine yet. Personal cash is $0, so research waits. Actions: message, message.
+- **Rafa Quillon** (March, Year 11): Operators are the bottleneck: about 38 units per junior against demand near 113K. I'm hiring 400 more juniors and adding 20K units of capacity, keeping marketing steady so the two pace together. Ines still needs to confirm her renewal ID on the engine. Actions: hire, expand capacity, message.
+- **Abena Solheim** (March, Year 11): Cash is $590 against about $189 monthly losses, so runway is near three months. Mei-Lin's message gives an April Year 12 end date, but the engine contract k2309 runs to February Year 12. I'm asking her to reconcile the dates before anything else moves. Actions: message, message.
 
 ## Deals and negotiations
 
-- **May, Year 10**: Mei-Lin Achterberg offered Ines Kaldor to partner Achterberg Learning with Kestrel Analog for 12 months, penalty $0. `EVT-00556`
-- **May, Year 10**: Rafa Quillon offered Ines Kaldor to partner Quillon Advisory with Kestrel Analog for 12 months, penalty $0. `EVT-00561`
-- **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
-- **June, Year 10**: Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $250.0K. `EVT-00569`
-- **June, Year 10**: Ines Kaldor rejected Mei-Lin Achterberg's partnership offer. `EVT-00570`
-- **June, Year 10**: Ines Kaldor rejected Dorian Stroud's partnership offer. `EVT-00571`
-- **July, Year 10**: Ines Kaldor offered Mei-Lin Achterberg to partner Kestrel Analog with Achterberg Learning for 12 months, penalty $0. `EVT-00579`
-- **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
-- **August, Year 10**: Dorian Stroud offered Ines Kaldor to partner Stroud Ledger Works with Kestrel Analog for 12 months, penalty $250.0K. `EVT-00585`
-- **August, Year 10**: Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 11 months, penalty $250.0K. `EVT-00586`
-- **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
-- **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
-- **September, Year 10**: Dorian Stroud offered Rafa Quillon to partner Stroud Ledger Works with Quillon Advisory for 12 months, penalty $250.0K. `EVT-00593`
-- **September, Year 10**: Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00594`
+- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
+- **November, Year 10**: Mei-Lin Achterberg offered Rafa Quillon to partner Achterberg Learning with Quillon Advisory for 8 months, penalty $0. `EVT-00602`
+- **November, Year 10**: Achterberg Learning and Quillon Advisory signed a 8-month partnership. `EVT-00607`
+- **February, Year 11**: Abena Solheim offered Mei-Lin Achterberg to partner Plainwork Learning with Achterberg Learning for 12 months, penalty $0. `EVT-00622`
+- **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
+- **March, Year 11**: Rafa Quillon offered Ines Kaldor to partner Quillon Advisory with Kestrel Analog for 12 months, penalty $0. `EVT-00629`
+- **March, Year 11**: Rafa Quillon offered Mei-Lin Achterberg to partner Quillon Advisory with Achterberg Learning for 12 months, penalty $0. `EVT-00630`
+- **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
+- **March, Year 11**: Mei-Lin Achterberg rejected Rafa Quillon's partnership offer. `EVT-00632`
 
 ## Successes and failures
 
-- **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
-- **April, Year 10**: Quillon Advisory passed $10.00M in monthly revenue. `EVT-00550`
-- **April, Year 10**: Kestrel Energy passed $10.0K in monthly revenue. `EVT-00551`
-- **April, Year 10**: Kestrel Energy passed $100.0K in monthly revenue. `EVT-00552`
-- **April, Year 10**: Kestrel Energy passed $1.00M in monthly revenue. `EVT-00553`
-- **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
+- **October, Year 10**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00601`
+- **March, Year 11**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00635`
 
 ## Storylines on the move
 
-- [Kestrel and Achterberg Sign New Twelve-Month Partnership](../storylines/story-4-ties-ines-meilin.md) (active): Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
-- [Kestrel and Quillon's Partnership Gains New Twelve-Month Deal](../storylines/story-5-ties-ines-rafa.md) (active): Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
-- [Quillon and Achterberg Trade Back-to-Back Twelve-Month Pacts](../storylines/story-6-ties-meilin-rafa.md) (resolved): Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
-- [Achterberg's Partnership With Plainwork Follows Solheim Pact](../storylines/story-18-ties-abena-meilin.md) (active): Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
-- [Kaldor and Achterberg Trade Partnership Rejections](../storylines/story-19-courtship-ines-meilin.md) (active): Ines Kaldor rejected Mei-Lin Achterberg's partnership offer. `EVT-00570`
-- [Stroud and Quillon Sign Eleven-Month Partnership](../storylines/story-25-ties-dorian-rafa.md) (active): Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
-- [Stroud's Partnership Pursuit of Quillon Hits Rejection](../storylines/story-26-courtship-dorian-rafa.md) (active): Rafa Quillon rejected Dorian Stroud's partnership offer. `EVT-00594`
-- [Kestrel Analog Invents Ambient Timekeeping Networks](../storylines/story-27-industry-m1831.md) (active): Kestrel Analog announced Ambient Timekeeping, a Ambient Timekeeping Networks product priced at $40. `EVT-00530`
-- [Rafa Quillon breaks faith with Mei-Lin Achterberg](../storylines/story-30-feud-meilin-rafa.md) (active): Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
-- [Stroud and Kaldor Sign New Twelve-Month Deal](../storylines/story-31-ties-dorian-ines.md) (active): Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
-- [Rafa Quillon and Mei-Lin Achterberg do business](../storylines/story-32-ties-meilin-rafa.md) (active): The partnership agreement between Rafa Quillon and Mei-Lin Achterberg ran its full term. `EVT-00516`
-- [Rafa Quillon and Abena Solheim do business](../storylines/story-33-ties-abena-rafa.md) (active): The partnership agreement between Rafa Quillon and Abena Solheim ran its full term. `EVT-00517`
-- [Stroud's Repeated Offers to Kaldor Keep Getting Rejected](../storylines/story-34-courtship-dorian-ines.md) (active): Ines Kaldor rejected Dorian Stroud's partnership offer. `EVT-00571`
-- [Stroud Ledger Works Invents Ledger Audit Automation](../storylines/story-35-industry-m2199.md) (active): Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40. `EVT-00584`
+- [Kestrel and Quillon Sign New Twelve-Month Partnership](../storylines/story-5-ties-ines-rafa.md) (active): Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
+- [Achterberg's Partnership With Plainwork Follows Solheim Pact](../storylines/story-18-ties-abena-meilin.md) (active): Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
+- [Achterberg Rejects Quillon's Partnership Offer](../storylines/story-20-courtship-meilin-rafa.md) (active): Mei-Lin Achterberg rejected Rafa Quillon's partnership offer. `EVT-00632`
+- [Stroud and Kaldor Ink Twelve-Month Kestrel Partnership](../storylines/story-31-ties-dorian-ines.md) (active): The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00620`
+- [Rafa Quillon and Mei-Lin Achterberg Do Business](../storylines/story-32-ties-meilin-rafa.md) (active): Achterberg Learning and Quillon Advisory signed a 8-month partnership. `EVT-00607`
 
 ## In their own words
 
-> “This year taught me that a big idea needs a boring foundation. Tickwave's demand outran our operators, and capacity turned out to be what wins. Any renewal gets checked line by line, and I expect the same from everyone. Next comes Ambient Timekeeping Networks, and I'll read every clause twice.”
+> “This year taught me that a big dream needs a ledger under it. Expect me to keep chasing breakthroughs, funded by Kestrel's profits. And expect me to read every contract line before I sign. I still want to look foolish first; I just want to be right when I do.”
 >
-> Ines Kaldor, January, Year 10, to Startup Wars Daily
+> Ines Kaldor, January, Year 11, to Startup Wars Daily
 
-> “This year taught me the market rewards whoever keeps capacity ahead of demand, and punishes sloppy paperwork. I'm at $1.49 billion and not slowing down. Expect Forge margins to climb, Rescue to shrink as a share of profit, and me to keep closing the gap at the top.”
+> “This year taught me demand is easy to find and hard to serve. Staffing and capacity decided everything, so I learned to size them together. Expect Tallyframe pushed past 800K aware buyers, Forge and Rescue fully staffed, and new categories from my breakthroughs. I'll keep taking the room's margin.”
 >
-> Dorian Stroud, January, Year 10, to Startup Wars Daily
+> Dorian Stroud, January, Year 11, to Startup Wars Daily
 
-> “This year taught me that a thin profit is still a profit, and that a renewal citing an ID I cannot find is not a renewal. I kept costs under my margin and my contracts on my own ledger. Expect slow, deliberate moves from me, and grow only when the numbers have proven themselves twice.”
+> “This year taught me that a deal is only real once both ledgers agree on its ID and end date. Growth stalled because my margin could not repay customer acquisition. Expect steady, documented moves from me, and no surprises I cannot match to a ledger.”
 >
-> Mei-Lin Achterberg, January, Year 10, to Startup Wars Daily
+> Mei-Lin Achterberg, January, Year 11, to Startup Wars Daily
 
-> “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.”
+> “This year taught me that being underestimated is useful, but only paper keeps you in the game. Demand has to be staffed before it arrives. Dorian is still ahead, and I intend to close that gap through clean contracts and capacity that keeps pace with demand.”
 >
-> Rafa Quillon, January, Year 10, to Startup Wars Daily
+> Rafa Quillon, January, Year 11, to Startup Wars Daily
 
-> “This year taught me that a clean record earns trust slowly and cash runs out quickly. Tutor Circles still has to earn its place, and my lost net worth is the price of spending on reach before the product was ready. Next year I'll raise quality first, then spend on marketing. Rivals should expect me to keep my word and to read every contract before I sign.”
+> “This year taught me that a product must prove demand before I spend on reach, and that cash runs out faster than expected. Rivals should expect patience from me, and written terms they can check.”
 >
-> Abena Solheim, January, Year 10, to Startup Wars Daily
+> Abena Solheim, January, Year 11, to Startup Wars Daily

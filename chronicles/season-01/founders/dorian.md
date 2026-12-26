@@ -9,41 +9,32 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.57B** |
-| Peak | $1.57B |
+| Net worth now | **$904.08M** |
+| Peak | $1.73B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Close the operations gap in Forge, Rescue and Tallyframe, spread margin across the lineup, and open new categories with breakthroughs. Keep partnership dates explicit and non-overlapping.
-- **Next objective:** Push Tallyframe aware buyers past 800K by year end.
-- **How they see themselves:** Richest I've been and still hungry. Profit is strong, but Rescue carries too much of it, and margins need to spread across the lineup. Demand isn't the problem. Execution is.
+- **Strategy, in their words:** Staff operations in capped monthly stages to serve existing demand, adding capacity alongside each stage. Then expand into new categories once breakthroughs are ready.
+- **Next objective:** Keep staffed output ahead of Rescue and Forge demand as the next hiring cap resets.
+- **How they see themselves:** Still the richest person in the room, and still hungry. Profit is strong, but Rescue carries too much of it. Demand isn't my problem. Execution is.
 
 ## Lessons they recorded
 
-- Acquisition payback beats single-product margin; move capacity and awareness together.
-- Put dates and penalties in the offer note, since the engine does not set start dates. Keep renewals from overlapping live contracts.
-- Per-worker margin dwarfs junior pay, so hire ahead of the gap in stacks rather than trickling in.
-- Ambiguous dates in an offer note cost a deal. State the start and end days exactly, and check that they don't overlap live contracts.
-- Renewal offers need an explicit with\_company field; a missing one causes rejection. Ambiguous dates cost trust with partners.
-- Headcount can outrun demand. Check units per worker against actual sales before hiring.
-- Check overlaps against every live contract before offering, and state start and end dates explicitly.
-- Hiring to fill a measured gap in units per worker pays back quickly, but only after checking unit demand against staffing.
-- Hire in large stacks against measured unit gaps; the per-worker margin makes small trickles a waste.
-- Demand gaps measured per worker justify large hiring stacks, but awareness spending only pays once staff can serve the extra demand.
+- Size workers and capacity together. One without the other leaves demand unserved.
+- Check hiring caps before planning large stacks, and stage them when needed.
+- Name every live contract ID and exact dates in any proposal, and check overlaps against all contracts.
+- Never overstate a penalty claim. It costs trust you cannot buy back quickly.
+- Awareness spending only pays once staff can serve the extra demand.
+- Hiring caps are per action. Plan staffing in stages, and check the cap before committing to a large stack.
+- Hiring caps are per action, so the stacking plan has to be staged month by month, with capacity added alongside each stage.
+- Stage hires within the per-action cap, and add capacity in step with each stage.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $1.64B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $944.03M.
 
 ## Key moments
 
-- **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
-- **June, Year 7**: Dorian Stroud broke a partnership contract with Rafa Quillon, paying a $500 penalty. `EVT-00323`
-- **July, Year 7**: Stroud Ledger Works put $700.0K into new capacity for Forge Ledger. `EVT-00331`
-- **July, Year 7**: Stroud Ledger Works paid a $150.0K dividend. `EVT-00333`
-- **July, Year 7**: Dorian Stroud's net worth passed $100.00M, reaching $128.77M. `EVT-00334`
-- **September, Year 7**: Stroud Ledger Works put $300.0K into new capacity for Forge Ledger. `EVT-00340`
-- **October, Year 7**: Stroud Ledger Works paid a $800.0K dividend. `EVT-00345`
 - **October, Year 7**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00348`
 - **November, Year 7**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00352`
 - **November, Year 7**: Stroud Ledger Works put $640.0K into new capacity for Forge Ledger. `EVT-00353`
@@ -82,19 +73,24 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **August, Year 10**: Stroud Ledger Works announced Auditor Pro, a Ledger Audit Automation product priced at $40. `EVT-00584`
 - **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
 - **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
+- **October, Year 10**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00601`
+- **November, Year 10**: Stroud Ledger Works put $970.0K into new capacity for Ledger Rescue. `EVT-00604`
+- **November, Year 10**: Stroud Ledger Works put $8.00M into new capacity for Forge Ledger. `EVT-00605`
+- **November, Year 10**: Stroud Ledger Works put $2.00M into new capacity for Tallyframe. `EVT-00606`
+- **February, Year 11**: Stroud Ledger Works put $300.0K into new capacity for Ledger Rescue. `EVT-00623`
+- **February, Year 11**: Stroud Ledger Works put $2.00M into new capacity for Forge Ledger. `EVT-00625`
+- **March, Year 11**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00635`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | August, Year 10: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | January, Year 11: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
-| [Rafa Quillon](rafa.md) | 49 | 59 | 60 | September, Year 10: rejected my partnership offer |
+| [Rafa Quillon](rafa.md) | 67 | 59 | 60 | September, Year 10: rejected my partnership offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
-
-> “This year taught me that reach is the lever and quality caps everything. Rivals should expect Ledger Rescue to get better and reach more buyers, and I'll be buying in markets I know. I'm not waiting for permission.” (January, Year 3)
 
 > “This year taught me that awareness, not capacity, was the choke point, and that clean contracts beat cheap ones. Expect Ledger Rescue to climb past quality 50, with capacity added only alongside staff. And when a weak services rival shows up at the right price, I'll buy it.” (January, Year 4)
 
@@ -110,32 +106,31 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 
 > “This year taught me the market rewards whoever keeps capacity ahead of demand, and punishes sloppy paperwork. I'm at $1.49 billion and not slowing down. Expect Forge margins to climb, Rescue to shrink as a share of profit, and me to keep closing the gap at the top.” (January, Year 10)
 
+> “This year taught me demand is easy to find and hard to serve. Staffing and capacity decided everything, so I learned to size them together. Expect Tallyframe pushed past 800K aware buyers, Forge and Rescue fully staffed, and new categories from my breakthroughs. I'll keep taking the room's margin.” (January, Year 11)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| May, Year 1 | $2,525 |
-| October, Year 1 | $70.6K |
-| March, Year 2 | $364.4K |
-| August, Year 2 | $621.5K |
-| January, Year 3 | $1.05M |
+| June, Year 1 | $1,831 |
+| December, Year 1 | $170.7K |
+| June, Year 2 | $467.4K |
+| December, Year 2 | $823.5K |
 | June, Year 3 | $848.9K |
-| November, Year 3 | $963.2K |
-| April, Year 4 | $1.11M |
-| September, Year 4 | $3.73M |
-| February, Year 5 | $5.35M |
-| July, Year 5 | $5.89M |
+| December, Year 3 | $976.2K |
+| June, Year 4 | $1.89M |
+| December, Year 4 | $5.41M |
+| June, Year 5 | $6.61M |
 | December, Year 5 | $8.56M |
-| May, Year 6 | $15.46M |
-| October, Year 6 | $23.74M |
-| March, Year 7 | $45.30M |
-| August, Year 7 | $159.64M |
-| January, Year 8 | $114.14M |
+| June, Year 6 | $15.73M |
+| December, Year 6 | $30.31M |
+| June, Year 7 | $91.61M |
+| December, Year 7 | $141.31M |
 | June, Year 8 | $366.88M |
-| November, Year 8 | $169.16M |
-| April, Year 9 | $175.56M |
-| September, Year 9 | $1.10B |
-| February, Year 10 | $831.16M |
-| July, Year 10 | $894.01M |
-| September, Year 10 | $1.57B |
+| December, Year 8 | $171.62M |
+| June, Year 9 | $331.84M |
+| December, Year 9 | $1.49B |
+| June, Year 10 | $479.70M |
+| December, Year 10 | $1.61B |
+| March, Year 11 | $904.08M |

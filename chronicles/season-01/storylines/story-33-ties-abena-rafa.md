@@ -1,6 +1,6 @@
 # Rafa Quillon and Abena Solheim do business
 
-**Type:** alliance. **Status:** active. **Began:** January, Year 10.
+**Type:** alliance. **Status:** dormant. **Began:** January, Year 10.
 
 The partnership agreement between Rafa Quillon and Abena Solheim ran its full term.
 

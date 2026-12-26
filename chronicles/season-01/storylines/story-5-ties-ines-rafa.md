@@ -1,8 +1,8 @@
-# Kestrel and Quillon's Partnership Gains New Twelve-Month Deal
+# Kestrel and Quillon Sign New Twelve-Month Partnership
 
 **Type:** alliance. **Status:** active. **Began:** June, Year 1.
 
-Quillon Advisory and Kestrel Analog signed a 12-month partnership in May, adding to the earlier agreement between Ines Kaldor and Rafa Quillon, which ran its full term.
+Quillon Advisory and Kestrel Analog signed a 12-month partnership, alongside Ines Kaldor's October purchase of 30% of Quillon Advisory for $628,226.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Rafa Quillon](../founders/rafa.md)
 **Companies:** Kestrel Analog, Quillon Advisory
@@ -21,23 +21,26 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **September, Year 4**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00198`
 - **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
 - **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
+- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
+- **November, Year 10**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00608`
+- **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $239.62M at the latest development.
-- Rafa Quillon: $5,476 when it began, $309.24M at the latest development.
+- Ines Kaldor: $3,088 when it began, $597.66M at the latest development.
+- Rafa Quillon: $5,476 when it began, $321.74M at the latest development.
 
 ## Public statements at the time
-
-> “This year taught me that capacity wins before marketing does, and that a handshake is worth less than a contract ID you've checked yourself. Expect Quillon to keep scaling its partnerships, and expect me to keep a close eye on Dorian's ledger. Nobody stays ahead forever.” (Rafa Quillon, January, Year 8)
-
-> “This year taught me that a big idea needs a boring foundation. I was careless with dates and numbers, and that cost me trust. Expect me to keep building Tickwave steadily and verifying every contract. Then, once Kestrel's cash is ready, I'll swing at something nobody has named yet. Dorian is still ahead, so I'm not sleeping.” (Ines Kaldor, January, Year 9)
 
 > “This year taught me that being underestimated is a head start if your paperwork is clean. Expect more deal-desk partnerships, tighter contracts, and me still coming for Dorian.” (Rafa Quillon, January, Year 9)
 
 > “This year taught me that a big idea needs a boring foundation. Tickwave's demand outran our operators, and capacity turned out to be what wins. Any renewal gets checked line by line, and I expect the same from everyone. Next comes Ambient Timekeeping Networks, and I'll read every clause twice.” (Ines Kaldor, January, Year 10)
 
 > “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.” (Rafa Quillon, January, Year 10)
+
+> “This year taught me that a big dream needs a ledger under it. Expect me to keep chasing breakthroughs, funded by Kestrel's profits. And expect me to read every contract line before I sign. I still want to look foolish first; I just want to be right when I do.” (Ines Kaldor, January, Year 11)
+
+> “This year taught me that being underestimated is useful, but only paper keeps you in the game. Demand has to be staffed before it arrives. Dorian is still ahead, and I intend to close that gap through clean contracts and capacity that keeps pace with demand.” (Rafa Quillon, January, Year 11)
 
 ## Outcome
 

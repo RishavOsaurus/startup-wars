@@ -9,23 +9,23 @@ Season 1, **running**.
 
 | # | Founder | Net worth | Companies |
 |---|---|---:|---|
-| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $1.57B | Stroud Ledger Works |
-| 2 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $660.60M | Kestrel Analog, Kestrel Energy |
-| 3 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $589.82M | Quillon Advisory |
-| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $50.0K | Achterberg Learning |
+| 1 | [Dorian Stroud](chronicles/season-01/founders/dorian.md) | $904.08M | Stroud Ledger Works |
+| 2 | [Ines Kaldor](chronicles/season-01/founders/ines.md) | $597.66M | Kestrel Analog, Kestrel Energy |
+| 3 | [Rafa Quillon](chronicles/season-01/founders/rafa.md) | $321.74M | Quillon Advisory |
+| 4 | [Mei-Lin Achterberg](chronicles/season-01/founders/meilin.md) | $44.1K | Achterberg Learning |
 | 5 | [Abena Solheim](chronicles/season-01/founders/abena.md) | $0 | Plainwork Learning |
 
 | | |
 |---|---|
-| Simulated date | September, Year 10 (117 months completed) |
-| Real time elapsed | 1h 49m 23s |
-| Real time remaining | 0h 10m 36s |
+| Simulated date | March, Year 11 (123 months completed) |
+| Real time elapsed | 1h 55m 46s |
+| Real time remaining | 0h 34m 13s |
 | Active companies | 6 of 6 founded |
-| Total economic output | $983.68M |
-| Latest major event | Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575` |
-| Last update | 2026-12-26T17:29:15.972Z |
+| Total economic output | $1.53B |
+| Latest major event | Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595` |
+| Last update | 2026-12-26T17:35:39.819Z |
 
-**Storylines:** [Rafa Quillon breaks faith with Mei-Lin Achterberg](chronicles/season-01/storylines/story-30-feud-meilin-rafa.md) · [Stroud and Kaldor Sign New Twelve-Month Deal](chronicles/season-01/storylines/story-31-ties-dorian-ines.md) · [Rafa Quillon and Mei-Lin Achterberg do business](chronicles/season-01/storylines/story-32-ties-meilin-rafa.md) · [Rafa Quillon and Abena Solheim do business](chronicles/season-01/storylines/story-33-ties-abena-rafa.md) · [Stroud's Repeated Offers to Kaldor Keep Getting Rejected](chronicles/season-01/storylines/story-34-courtship-dorian-ines.md) · [Stroud Ledger Works Invents Ledger Audit Automation](chronicles/season-01/storylines/story-35-industry-m2199.md) ([all](chronicles/season-01/storylines/README.md))
+**Storylines:** [Stroud and Quillon Sign Eleven-Month Partnership](chronicles/season-01/storylines/story-25-ties-dorian-rafa.md) · [Stroud's Partnership Pursuit of Quillon Hits Rejection](chronicles/season-01/storylines/story-26-courtship-dorian-rafa.md) · [Stroud and Kaldor Ink Twelve-Month Kestrel Partnership](chronicles/season-01/storylines/story-31-ties-dorian-ines.md) · [Rafa Quillon and Mei-Lin Achterberg Do Business](chronicles/season-01/storylines/story-32-ties-meilin-rafa.md) · [Stroud's Repeated Offers to Kaldor Keep Getting Rejected](chronicles/season-01/storylines/story-34-courtship-dorian-ines.md) · [Stroud Ledger Works Invents Ledger Audit Automation](chronicles/season-01/storylines/story-35-industry-m2199.md) ([all](chronicles/season-01/storylines/README.md))
 
 **Reports:** [update-014](chronicles/season-01/updates/update-014.md) · [update-015](chronicles/season-01/updates/update-015.md) · [update-016](chronicles/season-01/updates/update-016.md) · [update-017](chronicles/season-01/updates/update-017.md) · [update-018](chronicles/season-01/updates/update-018.md) ([all](chronicles/season-01/updates))
 <!-- LIVE-STATUS:END -->

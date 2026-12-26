@@ -9,41 +9,32 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$589.82M** |
+| Net worth now | **$321.74M** |
 | Peak | $589.82M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Staff and equip Deal Desk a month ahead of demand. Keep every deal in writing, match IDs on both ledgers, and grow without overextending.
-- **Next objective:** Serve 70,000+ Deal Desk units monthly by March, Year 11.
-- **How they see themselves:** Sharper and steadier. Contracts are in writing, operations are under control, and Dorian is still the number to beat.
+- **Strategy, in their words:** Scale Deal Desk operators and capacity ahead of demand, keep marketing paced to them, and file every partnership on the engine with matching IDs before signing.
+- **Next objective:** Reach 120,000 monthly Deal Desk units by June Year 11 with operators staffed ahead.
+- **How they see themselves:** Sharper and steadier now. Contracts are on the engine, operations are under control, and Dorian is still the number to beat.
 
 ## Lessons they recorded
 
-- Clean paperwork beats clever deals.
-- A written ID on both ledgers is the only real contract, and staffing must lead demand.
-- Demand that outruns staff is lost revenue. Renewals only count once both ledgers show the same written ID.
-- Unserved demand is lost revenue, so staffing has to lead demand, not follow it.
-- Capacity has to grow with headcount. Adding operators without equipment just moves the bottleneck.
-- Renewals only count once both ledgers show the same written ID, so I should track the ID before I celebrate the offer.
-- An offer ID belongs to one counterparty; I should never pass one founder's ID to another.
-- Demand that outruns staff is lost revenue, so hire and equip ahead of the demand curve.
-- Never hand a company ID to a rival for a renewal. Put the offer on the engine and confirm it there.
-- Demand that outruns staff is lost revenue. Check the operator count against demand before the month closes.
+- Demand that outruns operators is lost revenue, so hire and equip ahead of the curve.
+- Never hand a company ID to a rival for a renewal; file the offer on the engine and confirm it there.
+- Messages are talk. Only terms filed on the engine, with matching IDs, count.
+- Check operator count against demand before the month closes.
+- Admit mistakes quickly; a broken contract you own costs less than a dispute you hide.
+- A message about a contract is not the contract. Compare IDs and end dates on the engine before anyone signs again.
+- Demand that outruns operators is lost revenue, but marketing that outruns operators is also wasted, so pace the two together.
+- Junior operators deliver about 38 units a month, not 45, so staffing must be planned on effective output.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $866.51M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $843.53M.
 
 ## Key moments
 
-- **August, Year 3**: Quillon Advisory raised $8,000 from outside investors for 12.0% of the company. `EVT-00145`
-- **September, Year 3**: Kestrel Analog and Quillon Advisory signed a 12-month partnership. `EVT-00149`
-- **December, Year 3**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00160`
-- **December, Year 3**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00161`
-- **February, Year 4**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00170`
-- **March, Year 4**: Quillon Advisory raised $10.0K from outside investors for 15.0% of the company. `EVT-00171`
-- **March, Year 4**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00176`
 - **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
 - **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
 - **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
@@ -82,19 +73,24 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **July, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00576`
 - **August, Year 10**: Quillon Advisory put $285.0K into new capacity for Deal Desk Retainer. `EVT-00583`
 - **August, Year 10**: Stroud Ledger Works and Quillon Advisory signed a 11-month partnership. `EVT-00588`
+- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
+- **October, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00598`
+- **November, Year 10**: Achterberg Learning and Quillon Advisory signed a 8-month partnership. `EVT-00607`
+- **December, Year 10**: Quillon Advisory put $500.0K into new capacity for Deal Desk Retainer. `EVT-00610`
+- **January, Year 11**: Quillon Advisory put $500.0K into new capacity for Deal Desk Retainer. `EVT-00619`
+- **March, Year 11**: Quillon Advisory put $600.0K into new capacity for Deal Desk Retainer. `EVT-00628`
+- **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 10: accepted my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 11: accepted my partnership offer |
 | [Dorian Stroud](dorian.md) | -100 | 94 | 20 | August, Year 10: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | March, Year 11: rejected my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 1 | 100 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that being underestimated only helps if I act on it. I waited too long and let cheap reach sit idle. Clear contracts are cheap insurance. Expect me to raise money in May and spend it quickly. Dorian's lead is real, but I intend to close the gap.” (January, Year 3)
 
 > “This year taught me that waiting costs more than moving imperfectly. Quality caps demand, and I'm finally funding it. Dorian's ahead, I know. Expect me to move faster in Year Four, with cleaner contracts and no surprises. Rafa Quillon doesn't stay underestimated for long.” (January, Year 4)
 
@@ -110,32 +106,31 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 
 > “This year taught me that being underestimated is only useful if your paperwork holds up. Expect Deal Desk to keep scaling, with staffing ahead of demand and every partnership in writing. I admitted my contract slip with Mei-Lin and fixed it. Dorian's lead is real, so I'm not standing still.” (January, Year 10)
 
+> “This year taught me that being underestimated is useful, but only paper keeps you in the game. Demand has to be staffed before it arrives. Dorian is still ahead, and I intend to close that gap through clean contracts and capacity that keeps pace with demand.” (January, Year 11)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| May, Year 1 | $5,476 |
-| October, Year 1 | $34.9K |
-| March, Year 2 | $61.0K |
-| August, Year 2 | $11.1K |
-| January, Year 3 | $25.6K |
+| June, Year 1 | $5,703 |
+| December, Year 1 | $48.0K |
+| June, Year 2 | $41.5K |
+| December, Year 2 | $18.3K |
 | June, Year 3 | $24.7K |
-| November, Year 3 | $32.7K |
-| April, Year 4 | $21.1K |
-| September, Year 4 | $46.5K |
-| February, Year 5 | $358.9K |
-| July, Year 5 | $510.5K |
+| December, Year 3 | $33.1K |
+| June, Year 4 | $31.6K |
+| December, Year 4 | $234.5K |
+| June, Year 5 | $522.1K |
 | December, Year 5 | $1.07M |
-| May, Year 6 | $1.99M |
-| October, Year 6 | $3.40M |
-| March, Year 7 | $6.58M |
-| August, Year 7 | $16.65M |
-| January, Year 8 | $23.88M |
+| June, Year 6 | $2.17M |
+| December, Year 6 | $3.58M |
+| June, Year 7 | $12.54M |
+| December, Year 7 | $21.44M |
 | June, Year 8 | $24.47M |
-| November, Year 8 | $62.79M |
-| April, Year 9 | $75.53M |
-| September, Year 9 | $116.10M |
-| February, Year 10 | $164.47M |
-| July, Year 10 | $456.05M |
-| September, Year 10 | $589.82M |
+| December, Year 8 | $70.74M |
+| June, Year 9 | $107.11M |
+| December, Year 9 | $132.07M |
+| June, Year 10 | $393.84M |
+| December, Year 10 | $315.45M |
+| March, Year 11 | $321.74M |

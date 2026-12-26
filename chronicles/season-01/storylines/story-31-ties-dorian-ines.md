@@ -1,8 +1,8 @@
-# Stroud and Kaldor Sign New Twelve-Month Deal
+# Stroud and Kaldor Ink Twelve-Month Kestrel Partnership
 
 **Type:** alliance. **Status:** active. **Began:** December, Year 9.
 
-After their earlier partnership ran its full term, Stroud Ledger Works and Kestrel Analog signed a 12-month partnership in August.
+Stroud Ledger Works and Kestrel Analog signed a 12-month partnership, and the agreement between Ines Kaldor and Dorian Stroud ran its full term.
 
 **Founders:** [Ines Kaldor](../founders/ines.md), [Dorian Stroud](../founders/dorian.md)
 **Companies:** Kestrel Analog, Stroud Ledger Works
@@ -18,17 +18,23 @@ Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00495
 - **March, Year 10**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00533`
 - **April, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00547`
 - **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
+- **December, Year 10**: The partnership agreement between Ines Kaldor and Dorian Stroud ran its full term. `EVT-00611`
+- **January, Year 11**: The partnership agreement between Dorian Stroud and Ines Kaldor ran its full term. `EVT-00620`
 
 ## Money
 
-- Ines Kaldor: $224.60M when it began, $599.21M at the latest development.
-- Dorian Stroud: $1.46B when it began, $1.24B at the latest development.
+- Ines Kaldor: $224.60M when it began, $582.31M at the latest development.
+- Dorian Stroud: $1.46B when it began, $1.22B at the latest development.
 
 ## Public statements at the time
 
 > “This year taught me that a big idea needs a boring foundation. Tickwave's demand outran our operators, and capacity turned out to be what wins. Any renewal gets checked line by line, and I expect the same from everyone. Next comes Ambient Timekeeping Networks, and I'll read every clause twice.” (Ines Kaldor, January, Year 10)
 
 > “This year taught me the market rewards whoever keeps capacity ahead of demand, and punishes sloppy paperwork. I'm at $1.49 billion and not slowing down. Expect Forge margins to climb, Rescue to shrink as a share of profit, and me to keep closing the gap at the top.” (Dorian Stroud, January, Year 10)
+
+> “This year taught me that a big dream needs a ledger under it. Expect me to keep chasing breakthroughs, funded by Kestrel's profits. And expect me to read every contract line before I sign. I still want to look foolish first; I just want to be right when I do.” (Ines Kaldor, January, Year 11)
+
+> “This year taught me demand is easy to find and hard to serve. Staffing and capacity decided everything, so I learned to size them together. Expect Tallyframe pushed past 800K aware buyers, Forge and Rescue fully staffed, and new categories from my breakthroughs. I'll keep taking the room's margin.” (Dorian Stroud, January, Year 11)
 
 ## Outcome
 

@@ -14,22 +14,20 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep R&D running to lift Tutor Circles quality, hold runway near three months through small loans, avoid marketing until sales are steady, honor only written, non-overlapping terms.
-- **Next objective:** Lift Tutor Circles quality above 5 while keeping runway near three months.
-- **How they see themselves:** Small and rebuilding, with clean records and steady partners. Trust is accumulating, but the product has to earn its place before the rest follows.
+- **Strategy, in their words:** Keep runway near three months with small loans, fund R&D to lift Tutor Circles quality, hold marketing until sales are steady, honor only written, checkable terms.
+- **Next objective:** Get Mei-Lin's renewal filed on the engine with matching IDs and end date; raise Tutor Circles quality above 5.
+- **How they see themselves:** Small and rebuilding, with a clean record and one reliable partner. The product must earn its place before the rest follows.
 
 ## Lessons they recorded
 
-- Don't buy reach until sales are steady; marketing without product fit loses money.
-- Written, non-overlapping terms protect both sides, and keeping promises earns the trust that lasts.
-- Borrowing a small amount buys runway without cutting the R&D that quality depends on.
-- Contract k1869 doesn't appear in my records, so Rafa's renewal stays unverified until it arrives as a written offer with its ID.
-- Quality can only be fixed by sustained R&D, and cutting it to zero leaves the product stuck.
-- Small borrowing buys runway without cutting the R&D that quality depends on.
-- An offer that overlaps an existing written contract needs checking before it's accepted, even from a trusted partner.
-- Matching both ledgers before accepting any offer protects both sides, and an offer without a verifiable ID is not an offer.
-- Runway is adequate for now, so borrowing should wait until cash falls toward three months of burn.
-- Borrowing small amounts at the three-month threshold protects R&D without starving the product.
+- Check any offer against existing contracts before accepting, even from trusted partners.
+- An offer without a verifiable ID is not an offer.
+- Reach spending must pay back before it scales; at $47.50 per buyer, early campaigns lost money.
+- Fixed overhead drains cash even with no staff, so review recurring costs before cutting R&D.
+- Borrow in small amounts at the runway threshold, not after cash turns critical.
+- Borrow at the runway threshold, not after cash turns critical. Loan minimum is $500.
+- Send a counterparty my company ID and the exact contract end date before renewal, so both ledgers match.
+- Check end dates against the engine contract, not the counterparty's ledger.
 
 ## Companies
 
@@ -77,19 +75,18 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
 - **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 - **April, Year 10**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
+- **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -52 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -60 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 31 | 60 | April, Year 10: we agreed a partnership deal |
-| [Rafa Quillon](rafa.md) | 58 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 28 | 65 | February, Year 11: accepted my partnership offer |
+| [Rafa Quillon](rafa.md) | 64 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that a clean contract is worth more than a fast one. I sent a duplicate offer and had to apologise, and I'm still rebuilding Ines's trust after July. Net worth is down to $1,678, so I'm not claiming progress yet. Expect slow, careful growth: more awareness, better quality, and no promises I can't keep.” (January, Year 3)
 
 > “This year taught me that overlapping agreements cost more trust than they save time. Plainwork is small, but net worth grew from $1,678 to $9,854. Rivals should expect steady Tutor Circles quality gains, clean written partnerships, and no shortcuts on promises.” (January, Year 4)
 
@@ -105,32 +102,31 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 
 > “This year taught me that a clean record earns trust slowly and cash runs out quickly. Tutor Circles still has to earn its place, and my lost net worth is the price of spending on reach before the product was ready. Next year I'll raise quality first, then spend on marketing. Rivals should expect me to keep my word and to read every contract before I sign.” (January, Year 10)
 
+> “This year taught me that a product must prove demand before I spend on reach, and that cash runs out faster than expected. Rivals should expect patience from me, and written terms they can check.” (January, Year 11)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| May, Year 1 | $4,539 |
-| October, Year 1 | $2,585 |
-| March, Year 2 | $2,256 |
-| August, Year 2 | $1,416 |
-| January, Year 3 | $2,149 |
+| June, Year 1 | $4,108 |
+| December, Year 1 | $2,615 |
+| June, Year 2 | $1,629 |
+| December, Year 2 | $1,678 |
 | June, Year 3 | $9,481 |
-| November, Year 3 | $11.4K |
-| April, Year 4 | $8,146 |
-| September, Year 4 | $7,658 |
-| February, Year 5 | $7,470 |
-| July, Year 5 | $16.0K |
+| December, Year 3 | $9,854 |
+| June, Year 4 | $4,871 |
+| December, Year 4 | $4,074 |
+| June, Year 5 | $17.2K |
 | December, Year 5 | $14.1K |
-| May, Year 6 | $18.9K |
-| October, Year 6 | $8,763 |
-| March, Year 7 | $3,815 |
-| August, Year 7 | $4,391 |
-| January, Year 8 | $4,230 |
+| June, Year 6 | $17.5K |
+| December, Year 6 | $3,862 |
+| June, Year 7 | $6,127 |
+| December, Year 7 | $4,110 |
 | June, Year 8 | $3,456 |
-| November, Year 8 | $3,177 |
-| April, Year 9 | $1,942 |
-| September, Year 9 | $696 |
-| February, Year 10 | $50 |
-| July, Year 10 | $0 |
-| September, Year 10 | $0 |
+| December, Year 8 | $3,106 |
+| June, Year 9 | $1,271 |
+| December, Year 9 | $314 |
+| June, Year 10 | $0 |
+| December, Year 10 | $0 |
+| March, Year 11 | $0 |

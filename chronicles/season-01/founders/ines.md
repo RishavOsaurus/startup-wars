@@ -9,37 +9,33 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$660.60M** |
-| Peak | $660.60M |
+| Net worth now | **$597.66M** |
+| Peak | $755.93M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Staff Analog and Energy to meet demand, fund growth from dividends, and grow Ambient through verified partnerships. Accept only contracts I've checked against my full ledger.
-- **Next objective:** Confirm both hires land, then push Analog past 500 and Energy past 190 operators.
-- **How they see themselves:** Still restless, but I respect small margins now. Kestrel pays its way, and its profits will fund the big idea. I dreamed too fast and dated things too carelessly.
+- **Strategy, in their words:** Fund growth from Analog and Energy profits, staff to meet demand, and grow Ambient through verified partnerships before the next big bet.
+- **Next objective:** Confirm both hires land next month, then push Analog past 500 operators and Energy past 190.
+- **How they see themselves:** Still restless, but I now respect small margins. Kestrel pays its way, and its profits will fund the big idea. I dreamed too fast before. I'm learning to date things carefully.
 
 ## Lessons they recorded
 
-- Trust is built on matching records, not on promises.
-- Demand far outruns operators, so each month's hiring cap should be planned in advance, not discovered after rejection.
-- Demand far exceeds what operators can serve, so pricing power and hiring pace matter more than marketing right now.
-- Demand outruns our operators, so pricing power is worth more than marketing right now. Dates that look aligned on paper can still overlap.
-- Cash sits separately in each company, so move it deliberately through dividends and injections before funding a new company.
-- Signing a new contract can quietly collide with an existing one. Check every date against the full contract list before accepting.
-- A verbal renewal is not a record. Match the ID and dates on my own ledger before accepting.
-- A rejected offer can reappear in a friendly message; the ledger decides, not the chat.
-- Staffing is the bottleneck, not marketing. Hiring caps differ by company, so check each one before planning headcount.
-- Dorian's offer looked clean against the contracts he named, but it collided with one he didn't mention. I have to check the full ledger, not just the ones cited.
+- The ledger decides, not the chat.
+- Check every offer against the full contract list, not just the IDs cited.
+- Staffing is the bottleneck, not marketing.
+- Hiring caps apply per action, so split large headcount across months.
+- Small margins fund big ideas.
+- Per-action hiring caps are binding. Split large headcount across months and check rejection reasons before assuming a plan is in effect.
+- Per-action hiring caps are binding. Read rejection reasons and split headcount across actions and months.
+- Per-action hiring caps bind. Split headcount across actions and months, and check rejection reasons before assuming a hire landed.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $532.57M.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $71.76M.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $204.81M.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $102.67M.
 
 ## Key moments
 
-- **June, Year 6**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00278`
-- **June, Year 6**: Achterberg Learning and Kestrel Analog signed a 12-month partnership. `EVT-00279`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
 - **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
 - **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
@@ -83,19 +79,19 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **June, Year 10**: Kestrel Energy put $2.50M into new capacity for Daybank. `EVT-00568`
 - **July, Year 10**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00580`
 - **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
+- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
+- **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 91 | 13 | 90 | August, Year 10: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 13 | 100 | January, Year 11: partnership agreement completed as promised |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | July, Year 10: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 99 | 0 | 90 | May, Year 10: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 11: we agreed a partnership deal |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
-
-> “This year taught me that a bold idea counts for nothing if my own books can't be trusted. Kestrel is small, honest and profitable. Expect me to fund the big idea once the cash flow holds, and expect me to look foolish first to get there.” (January, Year 3)
 
 > “This year taught me that a bold idea is worth nothing if your ledger can't back it up. Kestrel is small and profitable, and I was careless with contract IDs. Rivals should expect me to fix the books first, then come back with something the world didn't know it was missing. Dorian's lead is real; I'm not pretending otherwise.” (January, Year 4)
 
@@ -111,32 +107,31 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 
 > “This year taught me that a big idea needs a boring foundation. Tickwave's demand outran our operators, and capacity turned out to be what wins. Any renewal gets checked line by line, and I expect the same from everyone. Next comes Ambient Timekeeping Networks, and I'll read every clause twice.” (January, Year 10)
 
+> “This year taught me that a big dream needs a ledger under it. Expect me to keep chasing breakthroughs, funded by Kestrel's profits. And expect me to read every contract line before I sign. I still want to look foolish first; I just want to be right when I do.” (January, Year 11)
+
 ## Net worth
 
 | Date | Net worth |
 |---|---:|
 | Start | $10.0K |
-| May, Year 1 | $3,088 |
-| October, Year 1 | $3,616 |
-| March, Year 2 | $21.2K |
-| August, Year 2 | $18.6K |
-| January, Year 3 | $27.5K |
+| June, Year 1 | $3,225 |
+| December, Year 1 | $3,748 |
+| June, Year 2 | $21.4K |
+| December, Year 2 | $17.5K |
 | June, Year 3 | $12.4K |
-| November, Year 3 | $18.0K |
-| April, Year 4 | $10.3K |
-| September, Year 4 | $22.5K |
-| February, Year 5 | $19.5K |
-| July, Year 5 | $15.5K |
+| December, Year 3 | $18.0K |
+| June, Year 4 | $20.3K |
+| December, Year 4 | $21.4K |
+| June, Year 5 | $17.1K |
 | December, Year 5 | $10.3K |
-| May, Year 6 | $7,105 |
-| October, Year 6 | $5,910 |
-| March, Year 7 | $5,058 |
-| August, Year 7 | $4,192 |
-| January, Year 8 | $1.72M |
+| June, Year 6 | $6,487 |
+| December, Year 6 | $5,548 |
+| June, Year 7 | $4,563 |
+| December, Year 7 | $835.2K |
 | June, Year 8 | $9.40M |
-| November, Year 8 | $22.37M |
-| April, Year 9 | $58.10M |
-| September, Year 9 | $162.98M |
-| February, Year 10 | $123.53M |
-| July, Year 10 | $522.31M |
-| September, Year 10 | $660.60M |
+| December, Year 8 | $25.65M |
+| June, Year 9 | $94.48M |
+| December, Year 9 | $185.70M |
+| June, Year 10 | $363.19M |
+| December, Year 10 | $600.01M |
+| March, Year 11 | $597.66M |

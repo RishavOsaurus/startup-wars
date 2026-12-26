@@ -45,3 +45,4 @@
 - **April, Year 10**: Quillon Advisory passed $10.00M in monthly revenue. `EVT-00550`
 - **April, Year 10**: Kestrel Energy passed $1.00M in monthly revenue. `EVT-00553`
 - **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
+- **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
