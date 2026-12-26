@@ -1,6 +1,6 @@
 # Quietline Media Claims 27% of Entertainment Spending
 
-**Type:** monopoly. **Status:** active. **Began:** March, Year 13.
+**Type:** monopoly. **Status:** dormant. **Began:** March, Year 13.
 
 Quietline Media now takes 27% of all spending in Entertainment.
 

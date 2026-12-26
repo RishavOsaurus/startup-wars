@@ -1,6 +1,6 @@
 # Kestrel Energy Invents Grid Settlement Ledger Category
 
-**Type:** new industry. **Status:** active. **Began:** December, Year 12.
+**Type:** new industry. **Status:** dormant. **Began:** December, Year 12.
 
 Kestrel Energy created the Grid Settlement Ledger market category and announced Settlement Ledger priced at $150.
 

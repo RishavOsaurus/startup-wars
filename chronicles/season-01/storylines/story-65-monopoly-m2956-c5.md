@@ -17,7 +17,7 @@ Stroud Ledger Works now takes 44% of all spending in Ledger Oracle. `EVT-01086`
 
 ## Money
 
-- Dorian Stroud: $4.32B when it began, $4.32B at the latest development.
+- Dorian Stroud: $4.32B when it began, $3.69B at the latest development.
 
 ## Public statements at the time
 

@@ -9,42 +9,36 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$353.32M** |
-| Peak | $1.70B |
+| Net worth now | **$5.45B** |
+| Peak | $6.10B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, funded moderately and priced for loyalty. Sign only contracts both ledgers confirm, and say plainly what I cannot verify.
-- **Next objective:** Clear Counterline's operations bottleneck and lift awareness toward the demand it is turning away.
-- **How they see themselves:** Still small in reach but well reserved, and stricter than ever about what I sign. Quietline Pass must earn its place before anything else follows.
+- **Strategy, in their words:** Build trustworthy companies in hot, under-served markets, priced for loyalty. Verify capacity and payroll before spending, and sign only contracts both ledgers confirm.
+- **Next objective:** Reconcile Counterline's payroll, headcount and throughput before any hiring.
+- **How they see themselves:** I am smaller than a year ago and more careful about what I sign. Counterline is my focus, and Quietline Pass must earn its place before anything else follows.
 
 ## Lessons they recorded
 
-- Trust compounds; broken promises cost more than they save.
-- Message the exact terms before posting a binding offer, so both engines reconcile cleanly.
-- Juniors give more output per payroll dollar than experts, so I should hire them to clear the operations bottleneck.
-- Scale operations ahead of a sold-out product; capacity is not the limit when sales trail demand.
-- Juniors give more output per payroll dollar than experts at current pay, so hire them to clear the operations bottleneck while sales trail demand.
-- Clearing the operations bottleneck is cheap relative to margin, but I must be honest about what my ledger can and cannot certify.
-- A reply cut off mid-sentence costs trust; restate in full rather than assume what was meant.
-- Say what my ledger cannot verify rather than guess at IDs I don't hold.
-- When demand is the constraint and awareness is tiny, marketing is the lever, not capacity. Check the limiting factor before adding anything else.
-- When a product sells out with thin awareness, fix operations first and then spend on marketing up to its efficiency ceiling, not beyond it.
+- When demand is the limit and awareness is tiny, marketing is the lever, up to its efficiency ceiling.
+- Say what my ledger cannot verify rather than guess.
+- Restate terms in full; a cut-off reply costs trust.
+- Sign only contracts both ledgers confirm.
+- Operations capacity limits sales before marketing does, so check the bottleneck before spending more on awareness.
+- Check that staff listings match payroll before trusting a capacity figure, and say what the ledger cannot verify.
+- Staff listings, payroll and capacity figures can disagree; reconcile them before trusting any bottleneck.
+- Staff count, payroll and per-worker throughput disagree by several-fold; reconcile before trusting any capacity number.
+- Restate every term in full, and never accept a second contract that overlaps an existing one.
+- A headcount that disagrees with payroll by several-fold means no bottleneck figure can be trusted yet. Hold hiring until the numbers agree.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.90B.
-- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $19.16M.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2.45B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.83B.
+- **Counterline Retail** (active), founded June, Year 13. Everyday retail goods sold direct, built on reliable stock and fair prices. Valued at $5.18B.
 
 ## Key moments
 
-- **June, Year 4**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00187`
-- **July, Year 4**: Mei-Lin Achterberg broke a partnership contract with Abena Solheim. `EVT-00188`
-- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00190`
-- **July, Year 4**: Ines Kaldor broke a partnership contract with Abena Solheim, paying a $100 penalty. `EVT-00191`
-- **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
-- **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
 - **December, Year 5**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00254`
 - **October, Year 6**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00286`
 - **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
@@ -84,19 +78,23 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **May, Year 13**: Quietline Media passed $100.00M in monthly revenue. `EVT-01011`
 - **June, Year 13**: Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it. `EVT-01017`
 - **June, Year 13**: Abena Solheim founded Counterline Retail in Retail with $25.00M, planning to sell Counterline Basket at $60. `EVT-01021`
+- **December, Year 13**: Counterline Retail passed $100.0K in monthly revenue. `EVT-01105`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Plainwork Learning for $82,303,081 and now owns 100%. `EVT-01130`
+- **February, Year 14**: Counterline Retail became the shop everyone talks about. About 3,500,997 buyers now know Counterline Basket, and orders are pouring in. `EVT-01133`
+- **February, Year 14**: Counterline Retail passed $1.00M in monthly revenue. `EVT-01143`
+- **February, Year 14**: Counterline Retail passed $10.00M in monthly revenue. `EVT-01144`
+- **March, Year 14**: Quillon Advisory and Counterline Retail signed a 12-month partnership. `EVT-01155`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -59 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -75 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 13: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 22 | 75 | March, Year 13: we agreed a partnership deal |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 22 | 100 | May, Year 14: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 19 | 90 | March, Year 14: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me a small business can recover without cutting corners, though slowly. Expect steady growth, written terms and no promises I can't verify. I'll keep Tutor Circles profitable and grow only through partnerships I can check. Trust takes time, one signed contract at a time.” (January, Year 6)
 
 > “This year taught me that reach bought before quality burns cash, and that an unverified contract is not a contract. Rivals should expect me to grow slowly, confirm every deal in writing, and keep every promise. I'm in no hurry, but I'm not going away.” (January, Year 7)
 
@@ -111,6 +109,8 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 > “This year taught me that a deal is only as good as the record it's written on. I held filings until the ledgers matched, which cost time but kept my word intact. Rivals should expect slower announcements and fewer surprises from me. Quietline Pass will earn its place one verified sale at a time, and I'll keep my reserve while I build it.” (January, Year 12)
 
 > “This year taught me that capacity is worthless without people to run it, and awareness is worthless without marketing to build it. Quietline Pass is sold out and still under-known, so we're fixing staffing and marketing before adding equipment. Expect slower, steadier growth from us, and contracts I can verify on both ledgers before I sign.” (January, Year 13)
+
+> “This year taught me that a company can sell out and still be failing when operations and awareness lag behind demand. Expect me to fix operations first, spend on marketing only up to its efficiency ceiling, and keep every promise I can verify. I'll be slower to sign, and I'll say plainly what I cannot confirm.” (January, Year 14)
 
 ## Net worth
 
@@ -139,3 +139,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | August, Year 12 | $738.29M |
 | March, Year 13 | $1.11B |
 | October, Year 13 | $353.32M |
+| May, Year 14 | $6.10B |
+| June, Year 14 | $5.45B |

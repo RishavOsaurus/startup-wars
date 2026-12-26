@@ -107,3 +107,16 @@
 - **September, Year 13**: Kestrel Energy now takes 31% of all spending in Grid Settlement Ledger. `EVT-01061`
 - **September, Year 13**: Lumen AI now takes 36% of all spending in Autonomous Reasoning Agents. `EVT-01062`
 - **November, Year 13**: Stroud Ledger Works now takes 44% of all spending in Ledger Oracle. `EVT-01086`
+- **December, Year 13**: Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers. `EVT-01095`
+- **December, Year 13**: Quillon Advisory created an entirely new market category: Retainer Clearing Networks, an offshoot of Professional Services. `EVT-01096`
+- **January, Year 14**: Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs. `EVT-01106`
+- **February, Year 14**: Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks. `EVT-01122`
+- **February, Year 14**: Dorian Stroud bought back all of Ines Kaldor's shares in Stroud Ledger Works for $215,051,244 and owns all of it again. `EVT-01124`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Plainwork Learning for $82,303,081 and now owns 100%. `EVT-01130`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Kestrel Analog for $16,608,983 and now owns 100%. `EVT-01131`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Lumen AI for $660,252,497 and now owns 100%. `EVT-01132`
+- **February, Year 14**: Counterline Retail became the shop everyone talks about. About 3,500,997 buyers now know Counterline Basket, and orders are pouring in. `EVT-01133`
+- **February, Year 14**: Counterline Retail passed $1.00M in monthly revenue. `EVT-01143`
+- **February, Year 14**: Counterline Retail passed $10.00M in monthly revenue. `EVT-01144`
+- **March, Year 14**: Quillon Advisory now takes 25% of all spending in Deal Ledger Engines. `EVT-01145`
+- **April, Year 14**: Lumen AI now takes 31% of all spending in Ledger Intelligence. `EVT-01159`

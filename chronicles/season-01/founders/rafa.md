@@ -9,43 +9,34 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$1.45B** |
+| Net worth now | **$1.61B** |
 | Peak | $1.85B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Grow Deal Desk only as measured unmet demand exceeds proven ops output. Keep marketing efficient. Sign only contracts both ledgers confirm.
-- **Next objective:** Confirm the 150-hire cohort's output per worker over two months before adding more payroll.
-- **How they see themselves:** Chastened but steadier. Net worth roughly halved this year, so I now trust ledgers over momentum and treat every hire as a decision to justify.
+- **Strategy, in their words:** Grow Deal Desk only when measured unmet demand exceeds proven ops output. Launch idle breakthroughs once ops can carry them. Sign only contracts both ledgers confirm.
+- **Next objective:** Measure Deal Desk units per ops worker over two months before any hiring.
+- **How they see themselves:** Chastened but steadier. I trust ledgers over momentum and treat every hire as a decision to justify.
 
 ## Lessons they recorded
 
-- Measure the unmet-demand gap before adding payroll; a contract is real only when both ledgers show the same ID.
-- Unmet demand can be real but still not worth hiring into until the last hires prove productive.
-- Ops hires must show output before I scale. Unmet demand is only worth payroll after the last hires prove productive.
-- Idle cash isn't capacity. Hire only when the last cohort's output is proven.
-- Capacity on paper is not output. Check sales against ops capacity before adding payroll.
-- Idle payroll is not capacity. Confirm the last cohort's output before adding staff, and do not rely on IDs that exist only on one ledger.
-- Accept only offers visible on my own ledger with matching terms, and still get the counterparty to confirm the ID.
-- Duplicate offers can look like new deals. Check existing contracts before accepting anything.
-- An offer with no ID on my ledger is not a deal, even when the terms sound right.
-- A rejected offer that reappears as live is a red flag. Verify it on my own ledger before replying.
+- Accept only offers on my own ledger with matching terms and confirmed IDs.
+- A rejected offer that reappears is a red flag. Verify it before replying.
+- Idle breakthroughs only matter once they become products.
+- Admit mistakes publicly. It costs less than a hidden breach.
+- Idle breakthroughs only create value once they're live products, so launch them, but keep payroll tied to measured output.
+- Marketing beyond what operations can serve is wasted cash. Cut it before it becomes a habit.
+- Marketing that outruns operations just buys awareness we cannot serve. Match spend to what the staff can deliver.
+- Check existing contracts before sending a new offer. A duplicate partnership creates confusion and wastes trust.
+- Marketing that outruns operations only buys awareness we cannot serve. Match spend to what staff can deliver.
+- Figures sent in different messages must match one ledger. Mixed numbers cost more trust than admitting a mistake.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.13B.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $2.33B.
 
 ## Key moments
 
-- **January, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00428`
-- **June, Year 9**: Rafa Quillon's net worth passed $100.00M, reaching $107.11M. `EVT-00457`
-- **August, Year 9**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00468`
-- **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
-- **November, Year 9**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00489`
-- **December, Year 9**: Rafa Quillon broke a partnership contract with Mei-Lin Achterberg. `EVT-00493`
-- **April, Year 10**: Quillon Advisory put $270.0K into new capacity for Deal Desk Retainer. `EVT-00542`
-- **April, Year 10**: Quillon Advisory passed $10.00M in monthly revenue. `EVT-00550`
-- **May, Year 10**: Quillon Advisory put $250.0K into new capacity for Deal Desk Retainer. `EVT-00558`
 - **May, Year 10**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00562`
 - **June, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00566`
 - **July, Year 10**: Quillon Advisory put $300.0K into new capacity for Deal Desk Retainer. `EVT-00576`
@@ -82,6 +73,15 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **July, Year 13**: Lumen AI and Quillon Advisory signed a 12-month partnership. `EVT-01030`
 - **July, Year 13**: Researchers at Quillon Advisory achieved a technical breakthrough. `EVT-01046`
 - **July, Year 13**: Rafa Quillon's net worth passed $1.00B, reaching $1.21B. `EVT-01048`
+- **December, Year 13**: Quillon Advisory created an entirely new market category: Retainer Clearing Networks, an offshoot of Professional Services. `EVT-01096`
+- **January, Year 14**: Quillon Advisory announced Retainer Clearing, a Retainer Clearing Networks product priced at $380. `EVT-01114`
+- **February, Year 14**: Quillon Advisory now takes 51% of all spending in Retainer Clearing Networks. `EVT-01122`
+- **February, Year 14**: Quillon Advisory announced Quillon Deal Engine, a Deal Ledger Engines product priced at $360. `EVT-01136`
+- **February, Year 14**: Quillon Advisory paid a $30.00M dividend. `EVT-01137`
+- **March, Year 14**: Quillon Advisory now takes 25% of all spending in Deal Ledger Engines. `EVT-01145`
+- **March, Year 14**: Quillon Advisory and Counterline Retail signed a 12-month partnership. `EVT-01155`
+- **June, Year 14**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-01185`
+- **June, Year 14**: Researchers at Quillon Advisory achieved a technical breakthrough. `EVT-01186`
 
 ## Relationships
 
@@ -89,12 +89,10 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 0 | 100 | July, Year 13: we agreed a partnership deal |
 | [Dorian Stroud](dorian.md) | -100 | 92 | 45 | September, Year 12: rejected my noncompete offer |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | March, Year 13: rejected my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 13: accepted my partnership offer |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | June, Year 14: accepted my partnership offer |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | March, Year 14: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that being underestimated is only useful if your paperwork is clean. Partners don't act on vibes, they act on IDs. Expect me to grow Deal Desk, keep staffing ahead of demand, and sign nothing I haven't confirmed in writing. Dorian's lead is real, but he's not the only one watching.” (January, Year 6)
 
 > “This year taught me a deal isn't real until it's in writing, and the cheapest growth is the kind you don't have to explain. Expect me to keep my partners close, staff ahead of demand, and make Dorian's lead a lot shorter. Every inefficiency is still an invitation.” (January, Year 7)
 
@@ -109,6 +107,8 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 > “This year taught me that a handshake is a rumour and paper is a contract. Capacity beats hype, and every ID gets checked on the engine before I sign. Expect Deal Desk to keep growing and my signatures to come slower, but with receipts. Dorian, I'm still watching the gap between us.” (January, Year 12)
 
 > “This year taught me being underestimated is only useful if your books hold up. I hired ahead of demand and paid for it. Expect fewer flashy hires, every deal checked on both ledgers, and Deal Desk back in profit. Dorian still leads. I'm counting carefully.” (January, Year 13)
+
+> “This year taught me that being fast isn't the same as being right. Idle payroll is not capacity, and every hire has to earn its keep. Expect me to grow Deal Desk only where the numbers prove it, and to hold every rival to paper. I'll still move fast when the ledger says so.” (January, Year 14)
 
 ## Net worth
 
@@ -137,3 +137,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | August, Year 12 | $590.15M |
 | March, Year 13 | $232.59M |
 | October, Year 13 | $1.45B |
+| May, Year 14 | $1.56B |
+| June, Year 14 | $1.61B |

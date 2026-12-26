@@ -9,51 +9,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | Ambition | To be the richest person in the room, then buy the room. |
 | Risk | High: takes aggressive positions when the payoff is clear. |
 | Starting capital | $10.0K |
-| Net worth now | **$4.32B** |
+| Net worth now | **$7.00B** |
 | Peak | $8.41B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Claim rival-free breakthroughs, keep staffing and capacity ahead of demand, and use cash to buy share before rivals catch up.
-- **Next objective:** Ramp Autonomous Grid Ledgers and push Oracle past 100K units by mid-Year 14.
-- **How they see themselves:** Still the richest in the room and hungry. Demand isn't the problem; execution was, and I'm fixing it.
+- **Strategy, in their words:** Close operations gaps per product with verified staffing and capacity, grow share in high-margin lines, and confirm every deal on both ledgers before signing.
+- **Next objective:** Confirm Auditor Pro demand fill rate above 95% and reconcile Rafa's Professional Services figures.
+- **How they see themselves:** Still the richest in the room, but I've learned execution beats demand. Hungrier than ever, and better at verifiable deals.
 
 ## Lessons they recorded
 
-- Sum the worker gap across all products before hiring. Capacity and staffing must be checked together, or one shortfall caps the whole portfolio.
-- Awareness is the cheapest growth lever when payback is under two months, but only if staff and capacity can serve the buyers it creates.
-- Staff output is skill-weighted: 24,000 juniors at 0.85 skill is only about 20,500 effective workers, so count effective headcount, not heads.
-- Check capacity against demand for every product in the same pass as staffing, or a single shortfall caps the portfolio.
-- A rejected offer leaves no ID on the engine. Check the engine's record before promising a counterparty any offer ID.
-- Per-product shortfalls looked small, but summed across six products they came to about 1,700 workers. Total the gap across the portfolio before reading 'limiting factor' as minor.
-- Check unused breakthroughs and staffing totals together before reading a limit as demand alone. Idle breakthroughs are wasted growth options.
-- Idle breakthroughs cost nothing to hold but earn nothing either. Launch into empty markets early, then check staffing against the new demand.
-- The six-product cap is a hard constraint, so pruning weak products is how I free room for breakthrough launches.
-- Idle breakthroughs earn nothing. Free a product slot and launch into empty markets early, then check staffing against the new demand.
+- Idle breakthroughs earn nothing; launch into empty markets early.
+- Free product slots under the six-product cap by pruning weak products.
+- Sign only deals both ledgers confirm; unverified terms cost trust.
+- Admit overstated claims fast. A cold partner beats a lost one.
+- Capacity gaps are cheap to close. Check them per product before blaming demand or spending on marketing.
+- Capacity was never the bottleneck; the worker math was. Run the staff-per-product check before buying equipment.
+- Check capacity per product before blaming demand. Unmet demand on Oracle and Auditor is cheap to fill.
+- Unmet demand with healthy capacity means the worker math is short. Run the staff-per-product check before buying equipment or marketing.
+- Sum the worker shortfall across every product before hiring; one batch closes the gap.
+- Sum the worker shortfall across products and check capacity per product before spending on marketing.
 
 ## Companies
 
-- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.16B.
+- **Stroud Ledger Works** (active), founded January, Year 1. Fixed-fee bookkeeping cleanup and tax remediation for small businesses Valued at $6.98B.
 
 ## Key moments
 
-- **September, Year 12**: Stroud Ledger Works put $300.0K into new capacity for Ledger Rescue. `EVT-00891`
-- **September, Year 12**: Stroud Ledger Works and Plainwork Learning signed a 18-month partnership. `EVT-00896`
-- **November, Year 12**: Stroud Ledger Works put $2.50M into new capacity for Tallyframe. `EVT-00917`
-- **November, Year 12**: Stroud Ledger Works put $7.50M into new capacity for Forge Ledger. `EVT-00919`
-- **November, Year 12**: Stroud Ledger Works put $1.50M into new capacity for Auditor Pro. `EVT-00921`
-- **November, Year 12**: Stroud Ledger Works put $500.0K into new capacity for Ledger Rescue. `EVT-00922`
-- **November, Year 12**: Stroud Ledger Works put $600.0K into new capacity for Stock Ledger Suite. `EVT-00923`
-- **November, Year 12**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-00924`
-- **December, Year 12**: Stroud Ledger Works put $5.00M into new capacity for Tallyframe. `EVT-00929`
-- **December, Year 12**: Stroud Ledger Works put $9.00M into new capacity for Forge Ledger. `EVT-00932`
-- **December, Year 12**: Stroud Ledger Works put $1.00M into new capacity for Auditor Pro. `EVT-00934`
-- **December, Year 12**: Stroud Ledger Works put $2.50M into new capacity for Stock Ledger Suite. `EVT-00936`
-- **December, Year 12**: Stroud Ledger Works put $500.0K into new capacity for Ledger Rescue. `EVT-00937`
-- **January, Year 13**: Kestrel Energy and Stroud Ledger Works signed a 18-month partnership. `EVT-00948`
-- **January, Year 13**: Stroud Ledger Works put $1.00M into new capacity for Ledger Rescue. `EVT-00956`
-- **January, Year 13**: Stroud Ledger Works put $1.00M into new capacity for Auditor Pro. `EVT-00957`
-- **January, Year 13**: Stroud Ledger Works put $1.00M into new capacity for Forge Ledger. `EVT-00959`
 - **January, Year 13**: Stroud Ledger Works put $600.0K into new capacity for Stock Ledger Suite. `EVT-00960`
 - **February, Year 13**: Stroud Ledger Works put $8.00M into new capacity for Tallyframe. `EVT-00967`
 - **February, Year 13**: Stroud Ledger Works put $2.00M into new capacity for Auditor Pro. `EVT-00970`
@@ -82,19 +65,34 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 - **October, Year 13**: Stroud Ledger Works discontinued Stock Ledger Suite. `EVT-01076`
 - **October, Year 13**: Stroud Ledger Works announced Autonomous Grid Ledgers, a Autonomous Grid Ledgers product priced at $150. `EVT-01078`
 - **November, Year 13**: Stroud Ledger Works now takes 44% of all spending in Ledger Oracle. `EVT-01086`
+- **November, Year 13**: Stroud Ledger Works put $2.00M into new capacity for Ledger Oracle. `EVT-01087`
+- **December, Year 13**: Stroud Ledger Works now takes 54% of all spending in Autonomous Grid Ledgers. `EVT-01095`
+- **December, Year 13**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-01097`
+- **December, Year 13**: Stroud Ledger Works put $600.0K into new capacity for Ledger Rescue. `EVT-01100`
+- **January, Year 14**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-01113`
+- **January, Year 14**: Stroud Ledger Works put $2.50M into new capacity for Auditor Pro. `EVT-01115`
+- **January, Year 14**: Stroud Ledger Works put $500.0K into new capacity for Ledger Oracle. `EVT-01116`
+- **January, Year 14**: Stroud Ledger Works put $1.00M into new capacity for Ledger Rescue. `EVT-01117`
+- **January, Year 14**: Researchers at Stroud Ledger Works achieved a technical breakthrough. `EVT-01120`
+- **February, Year 14**: Stroud Ledger Works paid a $245.32M dividend. `EVT-01123`
+- **February, Year 14**: Dorian Stroud bought back all of Ines Kaldor's shares in Stroud Ledger Works for $215,051,244 and owns all of it again. `EVT-01124`
+- **March, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01146`
+- **March, Year 14**: Stroud Ledger Works put $5.00M into new capacity for Ledger Oracle. `EVT-01150`
+- **March, Year 14**: Stroud Ledger Works put $2.90M into new capacity for Auditor Pro. `EVT-01152`
+- **April, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01161`
+- **June, Year 14**: Stroud Ledger Works put $6.00M into new capacity for Auditor Pro. `EVT-01180`
+- **June, Year 14**: Stroud Ledger Works put $500.0K into new capacity for Ledger Rescue. `EVT-01182`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | April, Year 14: accepted my partnership offer |
 | [Mei-Lin Achterberg](meilin.md) | -100 | 1 | 0 | July, Year 4: broke a contract with Abena Solheim |
 | [Rafa Quillon](rafa.md) | 100 | 62 | 85 | September, Year 13: rejected my noncompete offer |
 | [Abena Solheim](abena.md) | -100 | 0 | 0 | July, Year 2: broke a contract with Ines Kaldor |
 
 ## Said in public
-
-> “This year taught me that awareness, capacity and staff have to rise together or cash sits idle. Ledger Rescue still pays the bills, and I know it's a single point of failure. Expect me to scale Forge Ledger hard, keep my partnerships on paper, and buy a rival when the price is right.” (January, Year 6)
 
 > “This year taught me that capacity without staff is just expensive furniture. Expect me to keep buying equipment that pays back fast, staffing it harder, and pushing Rescue's quality up. Market share is a weapon, and I'm sharpening it.” (January, Year 7)
 
@@ -109,6 +107,8 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 > “This year taught me margins are a verdict and staffing is the bottleneck, not demand. Rivals should expect more operators, more capacity, and a hard fight for Tallyframe against Lumen AI. Partnerships only count when the contract IDs match the engine. Watch where the money goes next.” (January, Year 12)
 
 > “This year taught me that demand was never my problem; my own bookkeeping was. I overstated a claim, admitted it, and learned to match every ID first. Rivals should expect Tallyframe to take the fight to Lumen, with idle cash turned into customers and capacity fully staffed. I'm still here to be the richest in the room.” (January, Year 13)
+
+> “This year taught me that demand is the easy part; execution decides who keeps the margin. Rivals should expect faster capacity, sharper awareness spending, and new categories from my idle breakthroughs. My deals will stay clean on paper, and I'll still take the room.” (January, Year 14)
 
 ## Net worth
 
@@ -137,3 +137,5 @@ Grew up above a pawn shop and learned to price anything on sight. Spent a decade
 | August, Year 12 | $4.66B |
 | March, Year 13 | $5.77B |
 | October, Year 13 | $4.32B |
+| May, Year 14 | $6.34B |
+| June, Year 14 | $7.00B |

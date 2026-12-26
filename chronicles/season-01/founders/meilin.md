@@ -9,31 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$38.5K** |
+| Net worth now | **$82.2K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Keep honest partnerships for free word of mouth. Fund reach only when lifetime margin per aware buyer clears reach cost several times over. Hold other products at zero.
-- **Next objective:** Get Abena's written k2911 start date and match it against my ledger.
-- **How they see themselves:** Solvent, small, and patient. Cash is intact, but I have no growth engine yet. Demand, not capacity, limits sales, so I wait for proof before spending.
+- **Strategy, in their words:** Protect cash first. Fund reach only when lifetime margin per aware buyer clears cost several times over. Settle partnerships on shared written records.
+- **Next objective:** Get k2911's start date confirmed in both ledgers, then re-judge Deal Clearing Desk reach.
+- **How they see themselves:** Solvent and patient, with a small base and no growth engine yet. I will grow only on proof.
 
 ## Lessons they recorded
 
-- Check that dated terms match on both ledgers before the renewal window opens, not after it closes.
-- Verify dated contract terms on both ledgers before a renewal window opens, not after it closes.
-- Confirm dated contract terms on both ledgers before signing, not after a renewal window closes.
-- Verify each dated term on both ledgers before signing, not after the window closes.
-- Even a past start date needs checking against my own ledger before I accept.
-- A dated term is only settled when the counterparty's own ledger confirms it in writing.
-- Lifetime margin per aware buyer, not revenue, decides whether reach spend pays.
-- Reach spend pays when lifetime margin per aware buyer clears reach cost several times over, not when revenue looks large.
-- A counterparty confirming one side of a contract is useful, but the term is settled only once both ledgers agree.
-- A counterparty confirming the end date and penalty is not enough. Until both ledgers hold the same written start date, the term is not settled.
+- One month of sales is not enough to justify spending.
+- A term is settled only when both ledgers hold the same written record.
+- Refusing to guess a date is worth more than a confident number.
+- Survival comes before compounding.
+- A small campaign tests reach without betting the company, and waiting for a shared written date costs less than guessing.
+- A single campaign month shows little; a term is only settled when both ledgers hold the same record.
+- A confident guess about a shared date is worse than an honest gap, and waiting for the record costs little.
+- A small, no-cash pilot with a fixed end date tests a partner without adding risk to either ledger.
+- Pilots must fit the engine's term rules, so set the legal minimum rather than a convenient guess.
+- An offer without a visible ID can't be answered, and asking for the record costs less than guessing.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $38.5K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $82.2K.
 
 ## Key moments
 
@@ -78,6 +78,7 @@ A former tournament chess player and actuary who once spent a year modelling a p
 - **January, Year 12**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-00774`
 - **December, Year 12**: Achterberg Learning announced Deal Clearing Desk, a Deal Clearing Services product priced at $300. `EVT-00927`
 - **May, Year 13**: Quietline Media and Achterberg Learning signed a 12-month partnership. `EVT-01004`
+- **June, Year 14**: Quillon Advisory and Achterberg Learning signed a 3-month partnership. `EVT-01185`
 
 ## Relationships
 
@@ -85,12 +86,10 @@ A former tournament chess player and actuary who once spent a year modelling a p
 |---|---:|---:|---:|---|
 | [Ines Kaldor](ines.md) | 100 | 8 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 100 | 19 | 100 | January, Year 13: partnership agreement completed as promised |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | May, Year 13: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 100 | 16 | 100 | June, Year 14: we agreed a partnership deal |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | May, Year 14: partnership agreement completed as promised |
 
 ## Said in public
-
-> “This year taught me that a contract I can't match in my own records is not settled, however friendly the counterparty. Expect patience rather than spectacle: budgets held while profit holds, and every term confirmed in writing. I don't need to match Dorian's pace to outlast him.” (January, Year 6)
 
 > “This year taught me that a $1,800 marketing test can lose money fast, and that loose paperwork costs more than it looks. My reach is still tiny and Dorian is far ahead. Expect no big moves until profit holds, then small tested steps, every deal confirmed in writing.” (January, Year 7)
 
@@ -105,6 +104,8 @@ A former tournament chess player and actuary who once spent a year modelling a p
 > “This year taught me that a signature means something only when both ledgers agree. I kept my cash and my ground while rivals grew. Expect more of the same: no spending until unit profit covers the cost of finding a buyer, and no contracts I cannot verify.” (January, Year 12)
 
 > “This year taught me that margin per sale means little without buyers who stay reached. Rivals should expect no reckless spending from me. I'll launch small, measure lifetime margin per buyer, and grow only when the numbers hold. Compounding does the rest.” (January, Year 13)
+
+> “This year taught me patience is a strategy, not a delay. I rebuilt from $38.8K to $115.5K by refusing spend I couldn't justify and declining deals whose terms didn't reconcile. Expect me to add reach only when the numbers clear a wide margin, and to treat a contract as binding only once both sides record it.” (January, Year 14)
 
 ## Net worth
 
@@ -133,3 +134,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | August, Year 12 | $40.8K |
 | March, Year 13 | $38.4K |
 | October, Year 13 | $38.5K |
+| May, Year 14 | $74.3K |
+| June, Year 14 | $82.2K |

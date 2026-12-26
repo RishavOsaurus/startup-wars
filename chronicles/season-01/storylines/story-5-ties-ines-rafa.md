@@ -1,6 +1,6 @@
 # Kestrel and Quillon Sign Twelve-Month Partnership
 
-**Type:** alliance. **Status:** active. **Began:** June, Year 1.
+**Type:** alliance. **Status:** dormant. **Began:** June, Year 1.
 
 Quillon Advisory and Kestrel Analog signed a 12-month partnership, and the Kaldor and Quillon agreement ran its full term.
 

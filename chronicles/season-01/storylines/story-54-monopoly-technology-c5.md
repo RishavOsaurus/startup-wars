@@ -1,6 +1,6 @@
 # Stroud Ledger Works Claims 26% of Technology Spending
 
-**Type:** monopoly. **Status:** active. **Began:** March, Year 13.
+**Type:** monopoly. **Status:** dormant. **Began:** March, Year 13.
 
 Stroud Ledger Works now takes 26% of all spending in Technology.
 

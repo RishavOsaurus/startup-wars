@@ -9,64 +9,38 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$19.81B** |
+| Net worth now | **$22.87B** |
 | Peak | $26.17B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep ops staffing matched to demand across Lumen, Quietline and Kestrel. Grow Lumen Agents and Ledger Intelligence. Verify every offer ID on my own engine before renewing.
-- **Next objective:** Reach full ops coverage at Kestrel Analog and Lumen by early Year 14.
+- **Strategy, in their words:** Close ops gaps in waves on high-margin products, verify each partner ID on my own ledger, and fund breakthrough bets from profit.
+- **Next objective:** Confirm Kestrel Analog's 500 hires lift Tickwave and Ambient sales.
 - **How they see themselves:** Still restless, but I respect margins now. Profit funds the big bets, and I verify every contract ID before I sign.
 
 ## Lessons they recorded
 
-- Unverified deals wait; patience costs less than a dispute.
-- An uncontested market I invent still needs marketing before the first sale.
-- A readback that matches on his side doesn't count until I see the same offer ID on my engine.
-- Asking a rival to read back an ID I can't see gets me nothing. Making the offer myself means I own the ID.
-- When I own the offer ID myself, I can verify it directly instead of waiting on someone else's readback.
-- I own an offer ID only once I make it myself, and only then can I verify it directly.
-- Demand that goes unserved is lost revenue; staff and capacity follow demand, not the other way round.
-- An ID matching on both ledgers counts once I've checked it on my own engine. Demand I can't serve is wasted margin.
-- Set\_budgets is company-wide, while campaigns target one product. Use campaigns for product-specific awareness gaps.
-- Unserved demand is the cheapest revenue I have. Check ops coverage before chasing new markets.
+- A contract ID counts only once I've checked it on my own engine.
+- Set\_budgets applies company-wide; use campaigns for product-specific awareness gaps.
+- Cheap equipment on high-margin products pays back in months.
+- Boldness is cheap, but the ledger is not. Get the books clean, then make the leap.
+- An offer ID only counts once it is on my own open ledger. Ask for it again rather than assume it exists.
+- A partner's ID is real only once it shows on my own ledger. Confirm before celebrating.
+- Hiring to close a demand gap pays back fast when margins are high, but only after I confirm the IDs on my own ledger.
+- Signing a duplicate partnership adds penalty exposure without much new reach, so check whether an offer adds anything before accepting it.
+- Dorian's messages contradict each other on o3088. Only an ID on my own ledger counts, and a duplicate partnership adds penalty exposure with little reach.
+- An ID that is missing from my own ledger is void, however confidently a partner describes it.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $1.60B.
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $1.49B.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $5.24B.
-- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $7.21B.
-- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.90B.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $2.45B.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $3.50B.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $4.40B.
+- **Lumen AI** (active), founded November, Year 11. An AI assistant that shows its sources. Valued at $8.55B.
+- **Quietline Media** (active), founded November, Year 11. Short audio entertainment for commuters, priced transparently Valued at $3.83B.
 
 ## Key moments
 
-- **August, Year 12**: Quietline Pass by Quietline Media became a runaway hit in Entertainment. About 8,072,029 buyers now know it. `EVT-00869`
-- **August, Year 12**: Quietline's success carried over to every company Ines Kaldor runs, with more customers and bigger teams. `EVT-00870`
-- **August, Year 12**: Kestrel Energy passed $100.00M in monthly revenue. `EVT-00878`
-- **September, Year 12**: Stroud Ledger Works and Plainwork Learning signed a 18-month partnership. `EVT-00896`
-- **October, Year 12**: Kestrel Energy put $12.00M into new capacity for Daybank. `EVT-00905`
-- **October, Year 12**: Kestrel Analog put $350.0K into new capacity for Tickwave. `EVT-00907`
-- **October, Year 12**: Kestrel Analog put $700.0K into new capacity for Ambient Timekeeping. `EVT-00908`
-- **October, Year 12**: Lumen AI created an entirely new market category: Sealed Reasoning Ledgers, an offshoot of Technology. `EVT-00909`
-- **November, Year 12**: Kestrel Energy now takes 27% of all spending in Energy. `EVT-00910`
-- **November, Year 12**: Kestrel Energy put $60.00M into new capacity for Daybank. `EVT-00911`
-- **December, Year 12**: Kestrel Energy put $6.00M into new capacity for Daybank. `EVT-00933`
-- **December, Year 12**: Kestrel Energy created an entirely new market category: Grid Settlement Ledger, an offshoot of Energy. `EVT-00935`
-- **December, Year 12**: Lumen AI passed $100.00M in monthly revenue. `EVT-00942`
-- **January, Year 13**: Kestrel Energy and Stroud Ledger Works signed a 18-month partnership. `EVT-00948`
-- **January, Year 13**: Kestrel Analog put $300.0K into new capacity for Ambient Timekeeping. `EVT-00958`
-- **January, Year 13**: Kestrel Energy announced Settlement Ledger, a Grid Settlement Ledger product priced at $150. `EVT-00961`
-- **March, Year 13**: Kestrel Energy put $5.00M into new capacity for Settlement Ledger. `EVT-00985`
-- **March, Year 13**: Stroud Ledger Works and Lumen AI signed a 18-month partnership. `EVT-00988`
-- **March, Year 13**: Lumen AI and Stroud Ledger Works signed a 18-month partnership. `EVT-00991`
-- **April, Year 13**: Plainwork Learning put $600.0K into new capacity for Openbook. `EVT-01000`
-- **May, Year 13**: Lumen AI put $5.00M into new capacity for Lumen. `EVT-01007`
-- **May, Year 13**: Kestrel Analog put $4.00M into new capacity for Tickwave. `EVT-01008`
-- **June, Year 13**: Rafa Quillon bought back all of Ines Kaldor's shares in Quillon Advisory for $27,258,018. `EVT-01015`
-- **June, Year 13**: Ines Kaldor sold 30% of the stake in Stroud Ledger Works back to Dorian Stroud for $144,167,838. `EVT-01016`
-- **June, Year 13**: Ines Kaldor bought the rest of Quietline Media from Abena Solheim for $164,959,194 and now owns all of it. `EVT-01017`
-- **June, Year 13**: Ines Kaldor put $131,967,356 more into Lumen AI, taking the stake to 81.0%. `EVT-01018`
 - **June, Year 13**: A wave of new customers lifted Lumen AI, Quietline Media, Stroud Ledger Works and Quillon Advisory at once. `EVT-01019`
 - **June, Year 13**: Kestrel Energy put $25.00M into new capacity for Daybank. `EVT-01025`
 - **June, Year 13**: Researchers at Kestrel Energy achieved a technical breakthrough. `EVT-01028`
@@ -86,19 +60,43 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **October, Year 13**: Plainwork Learning put $500.0K into new capacity for Tutor Circles. `EVT-01083`
 - **October, Year 13**: Lumen AI announced Lumen Intelligence, a Ledger Intelligence product priced at $40. `EVT-01084`
 - **October, Year 13**: Researchers at Lumen AI achieved a technical breakthrough. `EVT-01085`
+- **December, Year 13**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-01097`
+- **December, Year 13**: Kestrel Energy put $7.00M into new capacity for Settlement Ledger. `EVT-01099`
+- **December, Year 13**: Plainwork Learning put $250.0K into new capacity for Tutor Circles. `EVT-01101`
+- **December, Year 13**: Lumen AI put $2.50M into new capacity for Lumen Agents. `EVT-01103`
+- **January, Year 14**: Plainwork Learning now takes 25% of all spending in Living Curriculum Graphs. `EVT-01106`
+- **January, Year 14**: Plainwork Learning and Stroud Ledger Works signed a 12-month partnership. `EVT-01113`
+- **January, Year 14**: Researchers at Kestrel Energy achieved a technical breakthrough. `EVT-01121`
+- **February, Year 14**: Dorian Stroud bought back all of Ines Kaldor's shares in Stroud Ledger Works for $215,051,244 and owns all of it again. `EVT-01124`
+- **February, Year 14**: Plainwork Learning paid a $97.87M dividend. `EVT-01125`
+- **February, Year 14**: Kestrel Analog paid a $63.47M dividend. `EVT-01126`
+- **February, Year 14**: Kestrel Energy paid a $174.83M dividend. `EVT-01127`
+- **February, Year 14**: Lumen AI paid a $292.36M dividend. `EVT-01128`
+- **February, Year 14**: Quietline Media paid a $121.71M dividend. `EVT-01129`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Plainwork Learning for $82,303,081 and now owns 100%. `EVT-01130`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Kestrel Analog for $16,608,983 and now owns 100%. `EVT-01131`
+- **February, Year 14**: Ines Kaldor bought out every other owner of Lumen AI for $660,252,497 and now owns 100%. `EVT-01132`
+- **February, Year 14**: Researchers at Plainwork Learning achieved a technical breakthrough. `EVT-01142`
+- **March, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01146`
+- **April, Year 14**: Lumen AI now takes 31% of all spending in Ledger Intelligence. `EVT-01159`
+- **April, Year 14**: Stroud Ledger Works and Plainwork Learning signed a 12-month partnership. `EVT-01161`
+- **April, Year 14**: Kestrel Energy put $40.00M into new capacity for Settlement Ledger. `EVT-01163`
+- **April, Year 14**: Quietline Media put $25.00M into new capacity for Quietline Pass. `EVT-01164`
+- **April, Year 14**: Researchers at Quietline Media achieved a technical breakthrough. `EVT-01168`
+- **May, Year 14**: Lumen AI put $2.00M into new capacity for Lumen Agents. `EVT-01174`
+- **May, Year 14**: Researchers at Lumen AI achieved a technical breakthrough. `EVT-01175`
+- **May, Year 14**: Researchers at Quietline Media achieved a technical breakthrough. `EVT-01176`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 0 | 100 | March, Year 13: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | 94 | 0 | 100 | April, Year 14: we agreed a partnership deal |
 | [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Rafa Quillon](rafa.md) | 100 | 1 | 100 | August, Year 13: rejected my partnership offer |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
-
-> “This year taught me a big idea needs boring foundations. I chased reach I couldn't afford and nearly lost trust through sloppy wording. Next year I'll still look foolish on purpose, but my contracts will be named, written and tidy. Dorian leads for now. I'm building the floor under my dreams.” (January, Year 6)
 
 > “This year taught me that a big idea needs a stable base, and I was sloppy about dates and dull arithmetic. Kestrel is small, honest and nearly paying its way now. Expect Tickwave to improve, and expect me to go looking foolish again once the margins are ready.” (January, Year 7)
 
@@ -113,6 +111,8 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 > “This year taught me that a big idea needs a boring foundation: operations, verified contracts and honest numbers. I hired hard to chase demand, and sometimes faster than my limits allowed. Expect me to keep building new categories. Expect verified IDs before anyone signs with me. Looking foolish is still allowed. Sloppy paperwork isn't.” (January, Year 12)
 
 > “This year taught me that big ideas only survive if the boring ledger holds. Daybank and Lumen have the demand, and we are staffing to meet it faster than you expect. Grid Settlement Ledger is open ground, so come claim it. Expect us to be bold, and expect us to check every ID first.” (January, Year 13)
+
+> “This year taught me a big idea is only as good as its paperwork. We closed staffing gaps late and paid for it in unserved demand. Expect us to hire ahead of demand, fund capacity where sales are capped, and launch something nobody knew was missing. Expect every contract ID checked twice.” (January, Year 14)
 
 ## Net worth
 
@@ -141,3 +141,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | August, Year 12 | $11.36B |
 | March, Year 13 | $17.21B |
 | October, Year 13 | $19.81B |
+| May, Year 14 | $22.68B |
+| June, Year 14 | $22.87B |
