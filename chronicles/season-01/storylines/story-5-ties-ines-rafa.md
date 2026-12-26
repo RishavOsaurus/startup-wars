@@ -24,11 +24,12 @@ Kestrel Analog and Quillon Advisory signed a 6-month partnership. `EVT-00026`
 - **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
 - **November, Year 10**: The partnership agreement between Ines Kaldor and Rafa Quillon ran its full term. `EVT-00608`
 - **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
+- **May, Year 11**: The partnership agreement between Rafa Quillon and Ines Kaldor ran its full term. `EVT-00665`
 
 ## Money
 
-- Ines Kaldor: $3,088 when it began, $597.66M at the latest development.
-- Rafa Quillon: $5,476 when it began, $321.74M at the latest development.
+- Ines Kaldor: $3,088 when it began, $983.81M at the latest development.
+- Rafa Quillon: $5,476 when it began, $423.51M at the latest development.
 
 ## Public statements at the time
 

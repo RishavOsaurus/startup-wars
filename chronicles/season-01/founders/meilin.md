@@ -9,29 +9,31 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | Ambition | To prove that discipline outlasts brilliance. |
 | Risk | Low to moderate: wants a margin of safety before committing. |
 | Starting capital | $10.0K |
-| Net worth now | **$44.1K** |
+| Net worth now | **$41.7K** |
 | Peak | $174.8K |
 
 ## Where they stand
 
-- **Strategy, in their words:** Survive first. Hold spending at zero until profit turns positive. Reconcile partnership ledgers by ID and date before any renewal. Then test entertainment or transportation from margin.
-- **Next objective:** Get exact contract IDs and dates from Ines and Abena, then fund personal research.
+- **Strategy, in their words:** Survive first. Hold spending near zero until profit turns positive. Sign only contracts whose IDs and dates match the engine. Buy research before capital.
+- **Next objective:** Get k2264 or a replacement confirmed on the engine, then decide on o2403.
 - **How they see themselves:** Solvent but small. Growth waits for a proven run of profit. Demand, not capacity, is the limit.
 
 ## Lessons they recorded
 
-- A deal counts only once its ID and end date match on my own ledger.
-- Ask the counterparty for exact IDs and dates before guessing where ledgers diverge.
-- A fresh offer with exact dates unsticks a stalled renewal faster than waiting.
 - Reaching a buyer at $47.50 is not worth it while the margin is $36 a sale.
 - Waiting for confirmed matches cost little. Chasing unconfirmed deals would have cost more.
 - A declined renewal is a closed question. Stop chasing it and move the effort to information that can change the margin.
 - A counterparty's ID and date claims only count once they match my own ledger.
 - Overlapping contract IDs for the same partner need reconciling before any renewal is signed.
+- Buy information before spending capital. A $250 report costs far less than a wrong launch.
+- Confirm personal cash before ordering research, and pay dividends first so the purchase clears.
+- A thin margin that disappears after acquisition cost is not a margin. Compute unit profit after reach cost before testing.
+- A counterparty can only sign for the company it controls. Confirm the owner ID on the engine before countersigning any renewal.
+- A renewal I can't match on my own ledger is not a renewal. Leaving the offer open costs nothing; countersigning a mismatch could.
 
 ## Companies
 
-- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $44.1K.
+- **Achterberg Learning** (active), founded February, Year 1. Small-group study programmes for school and exam preparation. Valued at $41.7K.
 
 ## Key moments
 
@@ -77,10 +79,10 @@ A former tournament chess player and actuary who once spent a year modelling a p
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | July, Year 10: we agreed a partnership deal |
+| [Ines Kaldor](ines.md) | 100 | 8 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Dorian Stroud](dorian.md) | -100 | 1 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Rafa Quillon](rafa.md) | 100 | 22 | 75 | November, Year 10: accepted my partnership offer |
-| [Abena Solheim](abena.md) | 100 | 0 | 100 | February, Year 11: we agreed a partnership deal |
+| [Rafa Quillon](rafa.md) | 98 | 22 | 85 | July, Year 11: partnership agreement completed as promised |
+| [Abena Solheim](abena.md) | 100 | 0 | 100 | April, Year 11: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -125,4 +127,5 @@ A former tournament chess player and actuary who once spent a year modelling a p
 | December, Year 9 | $51.9K |
 | June, Year 10 | $49.4K |
 | December, Year 10 | $45.3K |
-| March, Year 11 | $44.1K |
+| June, Year 11 | $42.1K |
+| August, Year 11 | $41.7K |

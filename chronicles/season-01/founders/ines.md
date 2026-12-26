@@ -9,47 +9,36 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | Ambition | To build something the world did not know it was missing. |
 | Risk | Very high: comfortable betting nearly everything on conviction. |
 | Starting capital | $10.0K |
-| Net worth now | **$597.66M** |
-| Peak | $755.93M |
+| Net worth now | **$2.10B** |
+| Peak | $2.10B |
 
 ## Where they stand
 
-- **Strategy, in their words:** Fund growth from Analog and Energy profits, staff to meet demand, and grow Ambient through verified partnerships before the next big bet.
-- **Next objective:** Confirm both hires land next month, then push Analog past 500 operators and Energy past 190.
+- **Strategy, in their words:** Serve Openbook's unmet demand with operations hires, fund growth from margins, verify every contract ID before renewing, then back Ambient or the next breakthrough.
+- **Next objective:** Confirm the hires land and get the k2220 company ID from Dorian.
 - **How they see themselves:** Still restless, but I now respect small margins. Kestrel pays its way, and its profits will fund the big idea. I dreamed too fast before. I'm learning to date things carefully.
 
 ## Lessons they recorded
 
-- The ledger decides, not the chat.
-- Check every offer against the full contract list, not just the IDs cited.
-- Staffing is the bottleneck, not marketing.
 - Hiring caps apply per action, so split large headcount across months.
 - Small margins fund big ideas.
 - Per-action hiring caps are binding. Split large headcount across months and check rejection reasons before assuming a plan is in effect.
 - Per-action hiring caps are binding. Read rejection reasons and split headcount across actions and months.
 - Per-action hiring caps bind. Split headcount across actions and months, and check rejection reasons before assuming a hire landed.
+- Verify partnership terms and company IDs against the engine before accepting, and check whether a company's staffing actually matches its cash.
+- Check which company holds each contract before naming it. My ledger and the engine disagreed, and that can cost a renewal.
+- Hiring caps bind per action and per company, and my contract ledger can disagree with the engine. Verify IDs before answering renewals.
+- Demand isn't revenue until operations can serve it. Check the engine's limiting factor before spending on marketing.
+- Demand isn't revenue until operations can serve it. Check the limiting factor before spending on marketing.
 
 ## Companies
 
-- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $204.81M.
-- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $102.67M.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $986.00M.
+- **Kestrel Analog** (active), founded January, Year 1. A small hardware studio building wearables that keep perfect time by listening to radio signals, not batteries and apps. Valued at $467.56M.
+- **Kestrel Energy** (active), founded April, Year 10. Home batteries that charge when power is cheap and run the house when it is not. Valued at $313.89M.
 
 ## Key moments
 
-- **December, Year 6**: Kestrel Analog and Plainwork Learning signed a 6-month partnership. `EVT-00293`
-- **May, Year 7**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00320`
-- **June, Year 7**: Kestrel Analog and Achterberg Learning signed a 12-month partnership. `EVT-00324`
-- **June, Year 7**: Kestrel Analog and Plainwork Learning signed a 12-month partnership. `EVT-00326`
-- **November, Year 7**: Tickwave by Kestrel Analog unexpectedly went viral after a research breakthrough, just as interest in Technology surged. About 20,000 new buyers now know it. `EVT-00351`
-- **November, Year 7**: Ines Kaldor's net worth passed $100.0K, reaching $159.0K. `EVT-00356`
-- **January, Year 8**: Ines Kaldor's net worth passed $1.00M, reaching $1.72M. `EVT-00368`
-- **March, Year 8**: Plainwork Learning and Kestrel Analog signed a 12-month partnership. `EVT-00375`
-- **April, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00378`
-- **May, Year 8**: Ines Kaldor broke a partnership contract with Abena Solheim. `EVT-00382`
-- **May, Year 8**: Kestrel Analog passed $100.0K in monthly revenue. `EVT-00386`
-- **June, Year 8**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00393`
-- **July, Year 8**: Ines Kaldor's net worth passed $10.00M, reaching $11.95M. `EVT-00395`
-- **November, Year 8**: Glowing reviews put Tickwave by Kestrel Analog in front of about 60,000 new buyers. `EVT-00408`
 - **November, Year 8**: Kestrel Analog and Quillon Advisory became partners for 24 months. `EVT-00411`
 - **November, Year 8**: Kestrel Analog and Achterberg Learning signed a 6-month partnership. `EVT-00412`
 - **November, Year 8**: Kestrel Analog paid a $150.0K dividend. `EVT-00414`
@@ -81,14 +70,28 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 - **August, Year 10**: Stroud Ledger Works and Kestrel Analog signed a 12-month partnership. `EVT-00587`
 - **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
 - **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
+- **April, Year 11**: Kestrel Analog paid a $11.00M dividend. `EVT-00637`
+- **April, Year 11**: Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%. `EVT-00638`
+- **April, Year 11**: Plainwork Learning announced Openbook, a Education product priced at $50. `EVT-00639`
+- **April, Year 11**: Openbook by Plainwork Learning became a worldwide hit. About 1,279,048 buyers now know it, and the company is back from the brink. `EVT-00640`
+- **April, Year 11**: Openbook's success lifted sales interest across Ines Kaldor's other companies. `EVT-00641`
+- **April, Year 11**: Ines Kaldor bought 0.7% more of Stroud Ledger Works from Dorian Stroud for $6,685,299. `EVT-00642`
+- **April, Year 11**: Plainwork Learning passed $100.0K in monthly revenue. `EVT-00650`
+- **April, Year 11**: Plainwork Learning passed $1.00M in monthly revenue. `EVT-00651`
+- **April, Year 11**: Plainwork Learning passed $10.00M in monthly revenue. `EVT-00652`
+- **May, Year 11**: Kestrel Analog and Stroud Ledger Works signed a 12-month partnership. `EVT-00661`
+- **May, Year 11**: Plainwork Learning put $2.00M into new capacity for Openbook. `EVT-00662`
+- **June, Year 11**: Ines Kaldor's net worth passed $1.00B, reaching $1.30B. `EVT-00675`
+- **August, Year 11**: Kestrel Energy put $5.00M into new capacity for Daybank. `EVT-00697`
+- **August, Year 11**: Researchers at Plainwork Learning achieved a technical breakthrough. `EVT-00699`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Dorian Stroud](dorian.md) | 100 | 13 | 100 | January, Year 11: partnership agreement completed as promised |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 0 | 100 | July, Year 10: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | March, Year 11: we agreed a partnership deal |
+| [Dorian Stroud](dorian.md) | 100 | 10 | 100 | August, Year 11: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 5 | 100 | July, Year 11: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 100 | 0 | 100 | May, Year 11: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 9 | 50 | March, Year 8: we agreed a partnership deal |
 
 ## Said in public
@@ -134,4 +137,5 @@ Raised by a clockmaker and a radio engineer, Ines dropped out of a doctorate aft
 | December, Year 9 | $185.70M |
 | June, Year 10 | $363.19M |
 | December, Year 10 | $600.01M |
-| March, Year 11 | $597.66M |
+| June, Year 11 | $1.30B |
+| August, Year 11 | $2.10B |

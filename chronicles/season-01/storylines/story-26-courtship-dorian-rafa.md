@@ -1,6 +1,6 @@
 # Stroud's Partnership Pursuit of Quillon Hits Rejection
 
-**Type:** courtship. **Status:** active. **Began:** June, Year 8.
+**Type:** courtship. **Status:** dormant. **Began:** June, Year 8.
 
 Rafa Quillon rejected Dorian Stroud's partnership offer on three recorded occasions.
 

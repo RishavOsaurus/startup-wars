@@ -9,34 +9,34 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | Ambition | To become a billionaire nobody resents. |
 | Risk | Moderate: accepts slower growth to protect reputation. |
 | Starting capital | $10.0K |
-| Net worth now | **$0** |
-| Peak | $18.9K |
+| Net worth now | **$296.31M** |
+| Peak | $296.31M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Keep runway near three months with small loans, fund R&D to lift Tutor Circles quality, hold marketing until sales are steady, honor only written, checkable terms.
-- **Next objective:** Get Mei-Lin's renewal filed on the engine with matching IDs and end date; raise Tutor Circles quality above 5.
+- **Strategy, in their words:** Rebuild through engine-verified, written terms. Keep reserves, enter hot markets only once cash flow steadies, and rely on reliable partners.
+- **Next objective:** Get the Plainwork partnership replacement confirmed on the engine, with matching IDs and end dates.
 - **How they see themselves:** Small and rebuilding, with a clean record and one reliable partner. The product must earn its place before the rest follows.
 
 ## Lessons they recorded
 
-- Check any offer against existing contracts before accepting, even from trusted partners.
-- An offer without a verifiable ID is not an offer.
-- Reach spending must pay back before it scales; at $47.50 per buyer, early campaigns lost money.
 - Fixed overhead drains cash even with no staff, so review recurring costs before cutting R&D.
 - Borrow in small amounts at the runway threshold, not after cash turns critical.
 - Borrow at the runway threshold, not after cash turns critical. Loan minimum is $500.
 - Send a counterparty my company ID and the exact contract end date before renewal, so both ledgers match.
 - Check end dates against the engine contract, not the counterparty's ledger.
+- Verify contract IDs and end dates against the engine before any renewal, and confirm them with counterparties in writing.
+- Confirm whether a new term replaces an existing contract before filing, so the ledgers don't double up.
+- Confirm who controls a company before promising to sign for it, and check whether a renewal replaces the existing contract before filing.
+- Don't cite an offer ID as existing until the engine shows it; o2143 was never confirmed on either ledger.
+- Only cite offer IDs the engine shows. Confirm controller and replacement status before any filing.
 
 ## Companies
 
-- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $0.
+- **Plainwork Learning** (active), founded January, Year 1. Community tutoring circles that pair students with trained local tutors at a fair, transparent price. Valued at $986.00M.
 
 ## Key moments
 
-- **January, Year 1**: Abena Solheim founded Plainwork Learning in Education with $6,000, planning to sell Tutor Circles at $50. `EVT-00001`
-- **March, Year 1**: Plainwork Learning and Achterberg Learning signed a 6-month partnership. `EVT-00011`
 - **March, Year 1**: Quillon Advisory and Plainwork Learning signed a 3-month partnership. `EVT-00015`
 - **July, Year 1**: Quillon Advisory and Plainwork Learning signed a 6-month partnership. `EVT-00032`
 - **September, Year 1**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00037`
@@ -76,15 +76,21 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 - **September, Year 9**: Rafa Quillon broke a partnership contract with Abena Solheim. `EVT-00477`
 - **April, Year 10**: Achterberg Learning and Plainwork Learning signed a 12-month partnership. `EVT-00546`
 - **February, Year 11**: Plainwork Learning and Achterberg Learning signed a 12-month partnership. `EVT-00626`
+- **April, Year 11**: Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%. `EVT-00638`
+- **April, Year 11**: Openbook by Plainwork Learning became a worldwide hit. About 1,279,048 buyers now know it, and the company is back from the brink. `EVT-00640`
+- **April, Year 11**: Abena Solheim's net worth passed $100.0K, reaching $58.22M. `EVT-00653`
+- **April, Year 11**: Abena Solheim's net worth passed $1.00M, reaching $58.22M. `EVT-00654`
+- **April, Year 11**: Abena Solheim's net worth passed $10.00M, reaching $58.22M. `EVT-00655`
+- **May, Year 11**: Abena Solheim's net worth passed $100.00M, reaching $129.51M. `EVT-00666`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | -60 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
+| [Ines Kaldor](ines.md) | -56 | 100 | 15 | October, Year 9: Ines has built a name for being trustworthy |
 | [Dorian Stroud](dorian.md) | -100 | 0 | 0 | April, Year 9: broke a contract with Ines Kaldor |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 28 | 65 | February, Year 11: accepted my partnership offer |
-| [Rafa Quillon](rafa.md) | 64 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 28 | 75 | April, Year 11: partnership agreement completed as promised |
+| [Rafa Quillon](rafa.md) | 67 | 25 | 70 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
 
@@ -129,4 +135,5 @@ Ran a cooperative clinic through two funding crises without laying anyone off. L
 | December, Year 9 | $314 |
 | June, Year 10 | $0 |
 | December, Year 10 | $0 |
-| March, Year 11 | $0 |
+| June, Year 11 | $210.03M |
+| August, Year 11 | $296.31M |

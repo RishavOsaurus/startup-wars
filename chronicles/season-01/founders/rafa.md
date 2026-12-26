@@ -9,36 +9,34 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | Ambition | To turn being underestimated into a fortune. |
 | Risk | Moderate to high: moves fast, and exits just as fast. |
 | Starting capital | $10.0K |
-| Net worth now | **$321.74M** |
+| Net worth now | **$546.42M** |
 | Peak | $589.82M |
 
 ## Where they stand
 
-- **Strategy, in their words:** Scale Deal Desk operators and capacity ahead of demand, keep marketing paced to them, and file every partnership on the engine with matching IDs before signing.
-- **Next objective:** Reach 120,000 monthly Deal Desk units by June Year 11 with operators staffed ahead.
+- **Strategy, in their words:** Staff and market to effective operator output, never headcount. Sign only verified, non-overlapping partnerships. Grow Deal Desk toward demand while protecting trust.
+- **Next objective:** Reach 190K effective monthly Deal Desk units by early Year 12.
 - **How they see themselves:** Sharper and steadier now. Contracts are on the engine, operations are under control, and Dorian is still the number to beat.
 
 ## Lessons they recorded
 
-- Demand that outruns operators is lost revenue, so hire and equip ahead of the curve.
-- Never hand a company ID to a rival for a renewal; file the offer on the engine and confirm it there.
-- Messages are talk. Only terms filed on the engine, with matching IDs, count.
 - Check operator count against demand before the month closes.
 - Admit mistakes quickly; a broken contract you own costs less than a dispute you hide.
 - A message about a contract is not the contract. Compare IDs and end dates on the engine before anyone signs again.
 - Demand that outruns operators is lost revenue, but marketing that outruns operators is also wasted, so pace the two together.
 - Junior operators deliver about 38 units a month, not 45, so staffing must be planned on effective output.
+- Demand outruns output when juniors deliver 38 units, not 45, so staffing has to follow effective output, not headcount.
+- Demand that outruns operators is lost revenue, so staff from effective output, not headcount. Verify IDs before every signature.
+- A rival's renewal can duplicate a contract you already hold, doubling penalty exposure. Check overlaps before accepting.
+- Renewals can duplicate contracts already held. Check overlaps on the engine before accepting anything.
+- Demand beyond effective output is lost, and marketing beyond output is wasted. Pace hiring and marketing together.
 
 ## Companies
 
-- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $843.53M.
+- **Quillon Advisory** (active), founded January, Year 1. Boutique deal-structuring and advisory for small businesses that big firms ignore Valued at $1.43B.
 
 ## Key moments
 
-- **November, Year 4**: Rafa Quillon's net worth passed $100.0K, reaching $129.9K. `EVT-00205`
-- **December, Year 4**: Plainwork Learning and Quillon Advisory signed a 12-month partnership. `EVT-00208`
-- **April, Year 5**: Quillon Advisory and Stroud Ledger Works signed a 12-month partnership. `EVT-00225`
-- **October, Year 5**: Quillon Advisory and Achterberg Learning signed a 12-month partnership. `EVT-00244`
 - **October, Year 5**: Quillon Advisory and Plainwork Learning signed a 12-month partnership. `EVT-00245`
 - **December, Year 5**: Rafa Quillon's net worth passed $1.00M, reaching $1.07M. `EVT-00257`
 - **January, Year 6**: Quillon Advisory passed $100.0K in monthly revenue. `EVT-00265`
@@ -80,14 +78,18 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 - **January, Year 11**: Quillon Advisory put $500.0K into new capacity for Deal Desk Retainer. `EVT-00619`
 - **March, Year 11**: Quillon Advisory put $600.0K into new capacity for Deal Desk Retainer. `EVT-00628`
 - **March, Year 11**: Quillon Advisory and Kestrel Analog signed a 12-month partnership. `EVT-00631`
+- **May, Year 11**: Quillon Advisory put $900.0K into new capacity for Deal Desk Retainer. `EVT-00658`
+- **May, Year 11**: Stroud Ledger Works and Quillon Advisory signed a 12-month partnership. `EVT-00664`
+- **July, Year 11**: Quillon Advisory put $900.0K into new capacity for Deal Desk Retainer. `EVT-00676`
+- **August, Year 11**: Quillon Advisory now takes 26% of all spending in Professional Services. `EVT-00689`
 
 ## Relationships
 
 | Founder | Trust | Rivalry | Loyalty | Latest |
 |---|---:|---:|---:|---|
-| [Ines Kaldor](ines.md) | 100 | 0 | 100 | March, Year 11: accepted my partnership offer |
-| [Dorian Stroud](dorian.md) | -100 | 94 | 20 | August, Year 10: we agreed a partnership deal |
-| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | March, Year 11: rejected my partnership offer |
+| [Ines Kaldor](ines.md) | 100 | 0 | 100 | May, Year 11: partnership agreement completed as promised |
+| [Dorian Stroud](dorian.md) | -79 | 91 | 35 | July, Year 11: partnership agreement completed as promised |
+| [Mei-Lin Achterberg](meilin.md) | 100 | 1 | 100 | July, Year 11: partnership agreement completed as promised |
 | [Abena Solheim](abena.md) | 100 | 1 | 100 | January, Year 10: partnership agreement completed as promised |
 
 ## Said in public
@@ -133,4 +135,5 @@ Has sold umbrellas, concert tickets, scrap copper and once a bridge-naming contr
 | December, Year 9 | $132.07M |
 | June, Year 10 | $393.84M |
 | December, Year 10 | $315.45M |
-| March, Year 11 | $321.74M |
+| June, Year 11 | $480.66M |
+| August, Year 11 | $546.42M |

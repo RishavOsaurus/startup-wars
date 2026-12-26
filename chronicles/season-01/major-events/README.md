@@ -46,3 +46,16 @@
 - **April, Year 10**: Kestrel Energy passed $1.00M in monthly revenue. `EVT-00553`
 - **July, Year 10**: Stroud Ledger Works created an entirely new market category: Ledger Audit Automation, an offshoot of Technology. `EVT-00575`
 - **October, Year 10**: Ines Kaldor bought 30% of Quillon Advisory from Rafa Quillon for $628,226. `EVT-00595`
+- **April, Year 11**: A fire tore through Stroud Ledger Works's main site, destroying about 40% of its capacity and driving customers away. `EVT-00636`
+- **April, Year 11**: Ines Kaldor bought 70% of Plainwork Learning from Abena Solheim for $500,000 and took over running it. Abena keeps 30%. `EVT-00638`
+- **April, Year 11**: Openbook by Plainwork Learning became a worldwide hit. About 1,279,048 buyers now know it, and the company is back from the brink. `EVT-00640`
+- **April, Year 11**: Ines Kaldor bought 0.7% more of Stroud Ledger Works from Dorian Stroud for $6,685,299. `EVT-00642`
+- **April, Year 11**: Plainwork Learning passed $1.00M in monthly revenue. `EVT-00651`
+- **April, Year 11**: Plainwork Learning passed $10.00M in monthly revenue. `EVT-00652`
+- **April, Year 11**: Abena Solheim's net worth passed $100.0K, reaching $58.22M. `EVT-00653`
+- **April, Year 11**: Abena Solheim's net worth passed $1.00M, reaching $58.22M. `EVT-00654`
+- **April, Year 11**: Abena Solheim's net worth passed $10.00M, reaching $58.22M. `EVT-00655`
+- **May, Year 11**: Abena Solheim's net worth passed $100.00M, reaching $129.51M. `EVT-00666`
+- **June, Year 11**: Ines Kaldor's net worth passed $1.00B, reaching $1.30B. `EVT-00675`
+- **July, Year 11**: Stroud Ledger Works created an entirely new market category: Inventory Ledger Automation, an offshoot of Manufacturing. `EVT-00685`
+- **August, Year 11**: Quillon Advisory now takes 26% of all spending in Professional Services. `EVT-00689`
