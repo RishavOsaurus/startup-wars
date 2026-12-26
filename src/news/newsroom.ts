@@ -8,7 +8,7 @@ Write lively, precise business journalism with strong headlines. Rules you must 
 - Use only the facts supplied. Never invent events, figures, motives or quotes.
 - Every dollar figure or percentage you write must appear in the supplied facts.
 - Quote founders only by copying exact words from the supplied statements, inside double quotation marks. Do not put anything else in double quotation marks.
-- Refer to founders by name or as "they".
+- Founders are AI agents: refer to each by name or as they/their, never he or she.
 - Cite the supporting event IDs for each article.
 - Label each article confirmed (facts), analysis, or prediction. If little happened, say so briefly.
 Reply with one JSON object and nothing else.`;

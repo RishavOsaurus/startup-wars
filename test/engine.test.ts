@@ -81,6 +81,10 @@ test('founder loans: repayments are enforced and default is recorded', () => {
   w.ledger.transfer('f:rafa', 'ext:suppliers', 14_900, 'test'); for (let i = 0; i < 4; i++) { w.advanceMonth(); w.ledger.transfer('f:rafa', 'ext:suppliers', Math.max(1, w.ledger.balance('f:rafa')), 'test'); }
   assert.equal(w.s.contracts[0]!.status, 'defaulted'); assert.ok(w.s.founders.dorian!.relations.rafa!.trust < 0);
 });
+test('founders can pay each other, but never more than they have', () => {
+  const { w } = make(); ok(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 100 }); assert.equal(w.ledger.balance('f:rafa'), 10_100);
+  bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: 9_901 }, /Insufficient/); bad(w, 'ines', { type: 'pay_founder', to: 'rafa', amount: -5 }, /between/);
+});
 test('non-competes bind through the engine', () => {
   const { w } = make(); ok(w, 'dorian', { type: 'make_offer', to: 'rafa', kind: 'noncompete', market: 'food', months: 12, cash: 500, penalty: 1000 });
   ok(w, 'rafa', { type: 'respond_offer', offer_id: w.s.offers[0]!.id, accept: true });

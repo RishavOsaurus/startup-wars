@@ -44,7 +44,7 @@ function hover(ev) {
 const feed = (ev, cls = '') => ev.length ? `<ul class="feed ${cls}">${ev.map(e => `<li class="${e.importance === 3 ? 'big' : ''} ${e.id > newest && newest ? 'fresh' : ''}">${esc(e.text)}<time>${esc(e.date)}, ${e.id}${e.private ? ', private' : ''}</time></li>`).join('')}</ul>` : none('Nothing yet. Events appear here as founders act.');
 const article = (a, lead) => `<article class="${lead ? 'lead' : ''}"><h3>${esc(a.headline)}</h3><p class="meta">${esc(a.date)}, ${esc(a.kind)} <span class="tag">${esc(a.label)}</span></p><p>${esc(a.body)}</p><p class="meta">Based on ${a.eventIds.map(esc).join(', ') || 'published standings'}</p></article>`;
 const story = t => `<li><a href="#/storylines/${t.id}">${esc(t.title)}</a><time>${esc(t.kind)}, ${esc(t.status)}, since ${esc(t.start)}</time>${esc(t.beats.at(-1)?.text)}</li>`;
-const DEALS = ['investment', 'acquisition', 'merger', 'partnership', 'noncompete', 'founder_loan', 'share_sale'];
+const DEALS = ['investment', 'acquisition', 'merger', 'partnership', 'noncompete', 'founder_loan', 'founder_payment', 'share_sale'];
 const raceSeries = () => D.founders.map(f => ({ name: f.name.split(' ')[0], c: f.color, v: f.worth }));
 const active = () => D.companies.filter(c => c.status === 'active').sort((a, b) => b.valuation - a.valuation);
 
@@ -107,7 +107,7 @@ const hms = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return `${Math
 function bar() {
   const m = D.meta, here = location.hash.split('/')[1] ?? '', done = m.status === 'finished', now = m.endedAt ?? Date.now();
   $('#bar').innerHTML = `<a class="brand" href="#/">Startup Wars</a><nav aria-label="Main">${NAV.map(([k, n]) => `<a href="#/${k}" ${here === k ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav><div class="clocks"><div><span>Simulated </span><b>${esc(D.date)}</b></div><div><span>Elapsed </span><b data-el>${m.startedAt ? hms(now - m.startedAt) : '0:00:00'}</b></div>${done ? '<div><b>Finished</b></div>' : `<div><span>Remaining </span><b data-rem>${m.hardStopAt ? hms(m.hardStopAt - now) : ''}</b></div>`}${live && !done ? '<button class="stopbtn" id="stopbtn">Emergency stop</button>' : ''}</div>`;
-  $('#notice').textContent = m.mode === 'mock' ? 'Test data from rule-based stand-ins. This is not the experiment.' : m.status === 'reporting' ? 'The economy has stopped. Final reports are being written.' : done ? `Final results. Ended because ${m.termination}.` : '';
+  $('#notice').textContent = m.mode === 'mock' ? 'Test data from rule-based stand-ins. This is not the experiment.' : m.rehearsal ? 'Rehearsal used to test the software. This is not the experiment.' : m.status === 'reporting' ? 'The economy has stopped. Final reports are being written.' : done ? `Final results. Ended because ${m.termination}.` : '';
 }
 function render(top) {
   if (!D) return;

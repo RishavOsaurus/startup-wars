@@ -56,6 +56,7 @@ export const CONFIG = {
     expansion: { boom: 0.03, slowdown: 0.025 }, boom: { slowdown: 0.08, expansion: 0.04 },
     slowdown: { recession: 0.09, expansion: 0.12 }, recession: { expansion: 0.13 },
   } as Record<Regime, Partial<Record<Regime, number>>>,
+  forumEveryMonths: 3,
   trendVol: 0.035, trendPull: 0.05, shockChance: 0.02,
   limits: { mainActions: 8, responseActions: 4, messageChars: 400 },
   agent: { model: 'claude-haiku-5-5', effort: 'medium', timeoutMs: 60_000, retries: 1 },

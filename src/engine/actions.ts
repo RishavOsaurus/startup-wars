@@ -420,6 +420,13 @@ const H: Record<string, Handler> = {
     w.event('contract_broken', 3, `${w.fname(fid)} broke a ${k.kind} contract with ${w.fname(other)}${k.penalty ? `, paying a ${usd(k.penalty)} penalty` : ''}.`, [fid, other], [k.companyA, k.companyB].filter(x => x !== null), { contract: k.id, penalty: k.penalty });
     return `Contract ${k.id} broken.`;
   },
+  pay_founder(w, fid, a) {
+    const to = founder(w, fid, a.to), amt = dollars(a, 'amount', 1), memo = clean(a.memo, 120);
+    w.ledger.transfer('f:' + fid, 'f:' + to, amt, 'founder_payment');
+    w.relate(to, fid, Math.min(8, 2 + Math.log10(amt)), 0, 3, `paid me ${usd(amt)}${memo ? ` (${memo})` : ''}`);
+    w.event('founder_payment', amt >= 10_000 ? 2 : 1, `${w.fname(fid)} paid ${w.fname(to)} ${usd(amt)}.`, [fid, to], [], { amount: amt, memo }, true);
+    return `Paid ${w.fname(to)} ${usd(amt)} from your personal cash.`;
+  },
   message(w, fid, a) {
     const to = founder(w, fid, a.to), t = text(a, 'text', C.limits.messageChars);
     w.s.messages.push({ id: w.id('g'), month: w.s.month, from: fid, to, text: t, channel: 'private' });
@@ -433,7 +440,7 @@ const H: Record<string, Handler> = {
   },
 };
 export const ACTION_TYPES = Object.keys(H);
-export const RESPONSE_ACTIONS = ['respond_offer', 'make_offer', 'message', 'announce', 'break_contract'];
+export const RESPONSE_ACTIONS = ['respond_offer', 'make_offer', 'message', 'announce', 'break_contract', 'pay_founder'];
 
 /** The only way an agent can touch the world. Anything invalid is rejected whole and leaves balances unchanged. */
 export function execute(w: World, fid: string, a: Action, allowed: string[] = ACTION_TYPES): { type: string; ok: boolean; detail: string } {

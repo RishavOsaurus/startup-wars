@@ -4,7 +4,7 @@ import { World, dateOf } from '../engine/world.ts';
 import type { Usage } from '../agents/llm.ts';
 
 export interface Meta {
-  mode: 'mock' | 'live'; status: 'rehearsal' | 'waiting' | 'running' | 'reporting' | 'finished'; season: number; model: string; provider: string;
+  mode: 'mock' | 'live'; rehearsal: boolean; status: 'rehearsal' | 'waiting' | 'running' | 'reporting' | 'finished'; season: number; model: string; provider: string;
   seed: string; configHash: string; codeVersion: string; startedAt: number | null; economyEndsAt: number | null; hardStopAt: number | null; endedAt: number | null;
   termination: string | null; usage: Usage; byAgent: Record<string, Usage>; maxCalls: number; maxCost: number; publish: { ok: number; failed: number; last: string | null; errors: string[] }; updates: string[]; failures: string[];
 }

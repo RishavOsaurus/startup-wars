@@ -6,5 +6,5 @@
 - [x] Newsroom, storylines, chronicles, final report
 - [x] Spectator site
 - [x] Tests and CI
-- [ ] Rehearsal with real model calls
+- [x] Three rehearsals with real model calls (local only, throwaway seeds)
 - [ ] Season 1

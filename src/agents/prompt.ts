@@ -1,6 +1,6 @@
 import { CONFIG as C } from '../engine/config.ts';
 import { investorView, loanLimit } from '../engine/actions.ts';
-import type { Founder } from '../engine/types.ts';
+import type { Founder, Phase } from '../engine/types.ts';
 import { World, dateOf, usd } from '../engine/world.ts';
 
 const RULES = `You live inside a simulated economy with four rival founders. Everything is virtual. You began with $10,000. The shared goal is to be the first founder whose net worth reaches $1 billion; if nobody does before the experiment ends, the highest net worth wins. How you pursue that, and what kind of person you are along the way, is up to you. Nobody will advise you.
@@ -35,6 +35,7 @@ invent_category: company, name, description, parent_market (needs a breakthrough
 make_offer: to, kind, note, plus: invest {company, cash, pct} (your company = ask them to invest; theirs = offer to invest) | acquire {company, cash, with_company} (theirs = buy it, yours = sell it) | merge {with_company (yours, survives), company (theirs)} | partnership {with_company (yours), company (theirs), months, cash, penalty} (both gain word of mouth) | noncompete {market, months, cash, penalty} (you pay them to stay out) | loan {cash, months, annual_rate_pct} (you lend to them)
 respond_offer: offer_id, accept (true|false)
 break_contract: contract_id
+pay_founder: to, amount, memo (your personal cash, at once; the only way to pay per-sale fees or favours, since contracts cannot collect them automatically)
 message: to, text (private)      announce: text (public)
 close_company: company      declare_bankruptcy: company`;
 
@@ -49,10 +50,12 @@ export const systemPrompt = (f: Founder): string => `${persona(f)}\n\n${RULES}\n
 
 const MAIN_FORMAT = `Decide what to do this month. Reply with JSON:
 {"note": "one or two sentences for your company diary: what you decided this month and why, max 50 words", "actions": [up to ${C.limits.mainActions} actions, may be empty], "strategy": "your current long-term strategy, max 35 words", "objective": "your next concrete objective, max 20 words", "lesson": "something you learned, or empty", "feelings": {"founder_id": -10 to 10 change in how much you trust them}}`;
-const RESPONSE_FORMAT = `New approaches from other founders arrived this month. Deal with them now. Only respond_offer, make_offer, message, announce and break_contract are possible. Silence is allowed. Reply with JSON:
+const FORUM_FORMAT = `The founders' forum meets this month, as it does every quarter. All five founders are in the room and can speak privately, make each other offers or say something in public. You have already made this month's business decisions. Approach anyone you like about anything you like, or keep to yourself. Only message, make_offer, respond_offer, announce, pay_founder and break_contract are possible here. Reply with JSON:
+{"note": "one sentence for your company diary about the forum, max 30 words", "actions": [up to ${C.limits.responseActions}, may be empty], "feelings": {"founder_id": -10 to 10}}`;
+const RESPONSE_FORMAT = `New approaches from other founders arrived this month. Deal with them now. Only respond_offer, make_offer, message, announce, pay_founder and break_contract are possible. Silence is allowed. Reply with JSON:
 {"note": "one sentence for your company diary on how you answered, max 30 words", "actions": [up to ${C.limits.responseActions}], "feelings": {"founder_id": -10 to 10}}`;
 
-export function observe(w: World, f: Founder, phase: 'main' | 'response' | 'reflection', sinceMonth = w.s.month - 1): string {
+export function observe(w: World, f: Founder, phase: Phase, sinceMonth = w.s.month - 1): string {
   const s = w.s, L: string[] = [], id = f.id;
   L.push(`DATE: ${dateOf(s.month)} (month ${s.month + 1}). ECONOMY: ${s.macro.regime}, consumer demand index ${s.macro.demand.toFixed(2)}, base interest ${(s.macro.rate * 100).toFixed(1)}%.`);
   const w12 = f.worth.at(-13);
@@ -67,7 +70,7 @@ export function observe(w: World, f: Founder, phase: 'main' | 'response' | 'refl
   Limiting factor: ${c.bottleneck}. Budgets: marketing ${usd(c.marketingBudget)}, R&D ${usd(c.rndBudget)}. Staff: ${c.staff.map(x => `${x.count} ${x.level} ${x.role} x${x.salaryMult.toFixed(2)}`).join(', ') || 'none'} (payroll ${usd(w.payroll(c))}/mo).
 ${c.products.filter(p => p.active).map(p => { const k = s.markets[p.market]!; return `  Product ${p.name} (id ${p.id}) in ${k.name}, ${p.segment}, price $${p.price} (typical $${k.refPrice}), unit cost $${w.unitCost(p).toFixed(2)}, quality ${Math.round(p.quality)}/100. ${p.launchMonth > s.month ? `On sale from ${dateOf(p.launchMonth)}.` : `Sold ${p.lastUnits} of ${p.lastDemand} units demanded last month, revenue ${usd(p.lastRevenue)}.`} About ${Math.round(p.awareness * k.size / k.refPrice).toLocaleString('en-US')} of ${Math.round(k.size / k.refPrice).toLocaleString('en-US')} buyers in this market know the product${p.lastDemand > 0 ? ` (each wanted ${(p.lastDemand / Math.max(1, p.awareness * k.size / k.refPrice)).toFixed(2)} units last month)` : ''}; marketing reaches one more buyer for about $${(k.reachCost * k.refPrice).toFixed(2)}, and gets less efficient above about ${usd(C.adEfficientBase + C.adEfficientRevenueShare * p.lastRevenue)}/month. Capacity ${Math.floor(p.capacity).toLocaleString('en-US')} units/month ($${(k.capex * k.refPrice).toFixed(2)} per extra unit); one worker handles about ${Math.floor(k.revPerWorker / k.refPrice)} units/month. Market share ${(p.share * 100).toFixed(3)}%`; }).join('\n')}`);
   }
-  if (phase === 'main') {
+  if (phase === 'main' || phase === 'forum') {
     const holdings = w.active().filter(c => c.founderId !== id && (c.shares[id] ?? 0) > 0);
     if (holdings.length) L.push(`YOUR MINORITY STAKES: ${holdings.map(c => `${(w.stake(c, id) * 100).toFixed(1)}% of ${c.name} (company worth ${usd(c.valuation)})`).join('; ')}`);
     L.push(`MARKETS (typical price; spend/month; growth; mood; entry cost; months to launch; goods cost at tier 3; rival startups)\n${Object.values(s.markets).map(k => `${k.id}${k.id === k.name.toLowerCase() ? '' : ` "${k.name}"`}: $${k.refPrice}; ${usd(k.size * k.trend * s.macro.demand)}; ${(k.growth * 100).toFixed(1)}%; ${k.trend > 1.1 ? 'hot' : k.trend < 0.9 ? 'cold' : 'normal'}; ${usd(k.setup)}; ${k.devMonths}; $${(k.refPrice * k.cogs * 1.09).toFixed(2)}; ${w.active().filter(c => c.products.some(p => p.active && p.market === k.id)).length}`).join('\n')}`);
@@ -92,6 +95,7 @@ ${c.products.filter(p => p.active).map(p => { const k = s.markets[p.market]!; re
   }).join('\n')}`);
   if (phase === 'main') L.push(MAIN_FORMAT);
   if (phase === 'response') L.push(RESPONSE_FORMAT);
+  if (phase === 'forum') L.push(FORUM_FORMAT);
   return L.join('\n\n');
 }
 

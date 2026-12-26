@@ -10,7 +10,7 @@ const esc = (t: string): string => t.replace(/([|[\]*_])/g, '\\$1').replace(/@/g
 export const mins = (ms: number): string => { const m = Math.max(0, Math.floor(ms / 60000)), s = Math.max(0, Math.floor(ms / 1000) % 60); return `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`; };
 const pct = (a: number, b: number): string => b ? `${a >= b ? '+' : ''}${((a / b - 1) * 100).toFixed(Math.abs(a / b - 1) > 10 ? 0 : 1)}%` : 'n/a';
 const live = (w: World, fid: string) => w.owned(fid);
-const banner = (m: Meta): string => m.mode === 'mock' ? '> **TEST DATA.** Produced by rule-based stand-ins in mock mode. This is not the experiment.\n\n' : '';
+export const banner = (m: Meta): string => m.mode === 'mock' ? '> **TEST DATA.** Produced by rule-based stand-ins in mock mode. This is not the experiment.\n\n' : m.rehearsal ? '> **REHEARSAL.** Made while testing the software. This is not the experiment.\n\n' : '';
 export const storyFile = (t: Storyline): string => `${t.id}-${slug(t.key.replace(/:/g, '-'))}.md`;
 
 export function table(w: World, prev?: number[]): string {
@@ -54,7 +54,7 @@ ${thoughts.join('\n') || '_No actions taken._'}
 
 ## Deals and negotiations
 
-${list(of('investment', 'acquisition', 'merger', 'partnership', 'noncompete', 'founder_loan', 'offer_made', 'offer_rejected', 'control_change', 'share_sale').slice(-14))}
+${list(of('investment', 'acquisition', 'merger', 'partnership', 'noncompete', 'founder_loan', 'founder_payment', 'offer_made', 'offer_rejected', 'control_change', 'share_sale').slice(-14))}
 
 ## Successes and failures
 
@@ -169,7 +169,7 @@ export function standing(w: World, meta: Meta, journeys: Record<string, string |
 
 export function readmeStatus(w: World, meta: Meta, now = Date.now()): string {
   const s = w.s, latest = s.events.filter(e => e.importance === 3).at(-1), done = meta.status === 'finished', r = ranking(s);
-  return based(`${done ? `## Final results\n\n**${r[0]!.name} ${r[0]!.netWorth >= C.victoryNetWorth ? 'became the first billionaire' : 'finished first'} with ${usd(r[0]!.netWorth)}.** ${r[0]!.netWorth >= C.victoryNetWorth ? '' : 'Nobody reached $1 billion. '}Read the [final report](chronicles/season-01/final/FINAL_REPORT.md).` : `## Live status\n\nSeason 1, **${meta.status}**.`}
+  return based(`${banner(meta)}${done ? `## Final results\n\n**${r[0]!.name} ${r[0]!.netWorth >= C.victoryNetWorth ? 'became the first billionaire' : 'finished first'} with ${usd(r[0]!.netWorth)}.** ${r[0]!.netWorth >= C.victoryNetWorth ? '' : 'Nobody reached $1 billion. '}Read the [final report](chronicles/season-01/final/FINAL_REPORT.md).` : `## Live status\n\nSeason 1, **${meta.status}**.`}
 
 ${table(w)}
 
@@ -206,7 +206,7 @@ ${banner(meta)}**Research question.** What happens when five artificial intellig
 | Hard stop | ${new Date(meta.hardStopAt!).toISOString()} (120 minutes at most, reporting included) |
 | Economy stops by | ${new Date(meta.economyEndsAt!).toISOString()} |
 | Model | \`${meta.model}\` for all five founders and the newsroom, via ${meta.provider} |
-| Decision frequency | One strategic decision per founder per simulated month, one bounded reply round when others contact them, one annual reflection |
+| Decision frequency | One strategic decision per founder per simulated month, a quarterly forum, one bounded reply round when others contact them, one annual reflection |
 | Seed | \`${meta.seed}\` |
 | Configuration hash (SHA-256) | \`${meta.configHash}\` |
 | Code version | \`${meta.codeVersion}\` |

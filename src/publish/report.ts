@@ -2,7 +2,7 @@ import { gzipSync } from 'node:zlib';
 import { CONFIG as C } from '../engine/config.ts';
 import type { LedgerRow, SimEvent } from '../engine/types.ts';
 import { World, dateOf, usd } from '../engine/world.ts';
-import { mins, storyFile } from './chronicles.ts';
+import { banner, mins, storyFile } from './chronicles.ts';
 import { ranking, type Meta } from './view.ts';
 
 export function facts(w: World) {
@@ -43,7 +43,7 @@ export function finalReport(w: World, meta: Meta, prose: { summary?: string | nu
   const autoJourney = (id: string): string => { const f = s.founders[id]!, ev = s.events.filter(e => e.founders.includes(id) && e.importance === 3 && !e.private).slice(0, 14); return `${f.name} began with ${usd(f.worth[0]!)} and ended with ${usd(f.netWorth)}. ${ev.map(e => `${e.text} \`${e.id}\``).join(' ')}`; };
   return `# Final report: Startup Wars, Season 1
 
-${meta.mode === 'mock' ? '> **TEST DATA.** Mock mode. This is not the experiment.\n\n' : ''}## Executive summary
+${banner(meta)}## Executive summary
 
 **${win.name} ${win.netWorth >= C.victoryNetWorth ? 'won by becoming the first billionaire' : 'won with the highest net worth'}: ${usd(win.netWorth)}.** ${win.netWorth >= C.victoryNetWorth ? '' : 'No founder reached $1 billion. '}The run covered ${s.month} simulated months in ${mins(meta.endedAt! - meta.startedAt!)} of real time and ended because: ${meta.termination}.
 

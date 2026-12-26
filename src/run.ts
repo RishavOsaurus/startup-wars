@@ -25,7 +25,7 @@ const { values: o } = parseArgs({ options: {
 } });
 const mode = o.mode === 'live' ? 'live' : 'mock', real = mode === 'live' && !o.rehearse;
 if (real && !o.launch) { console.error('Refusing to start: the real experiment needs an explicit --launch.'); process.exit(1); }
-const total = Math.min(120, Number(o.minutes)) * 60_000, reporting = Number(o['report-minutes'] ?? Math.min(8, total / 60_000 * 0.15)) * 60_000;
+const total = Math.min(120, Number(o.minutes)) * 60_000, reporting = Number(o['report-minutes'] ?? Math.min(5, total / 60_000 * 0.15)) * 60_000;
 const pace = Number(o.pace ?? 55) * 1000, every = Number(o['publish-every']) * 60_000, maxMonths = o.months ? Number(o.months) : Infinity, port = Number(process.env.SW_PORT || 4321);
 if (![total, reporting, pace, every].every(Number.isFinite)) throw new Error('Bad numeric option');
 
@@ -46,7 +46,7 @@ const version = (await git(['rev-parse', 'HEAD'], join(import.meta.dirname, '..'
 if (real && (await git(['status', '--porcelain'], join(import.meta.dirname, '..'))).trim()) { console.error('Refusing to start: commit all changes first so the code version is exact.'); process.exit(1); }
 
 const meta: Meta = oldMeta ?? {
-  mode, status: 'waiting', season: 1, model: mode === 'mock' ? 'none (rule-based mock)' : C.agent.model, provider: mode === 'mock' ? 'mock' : 'Claude Code CLI login', seed, configHash: hash, codeVersion: version,
+  mode, rehearsal: !real, status: 'waiting', season: 1, model: mode === 'mock' ? 'none (rule-based mock)' : C.agent.model, provider: mode === 'mock' ? 'mock' : 'Claude Code CLI login', seed, configHash: hash, codeVersion: version,
   startedAt: null, economyEndsAt: null, hardStopAt: null, endedAt: null, termination: null, usage: budget.total, byAgent: budget.byAgent, maxCalls: budget.maxCalls, maxCost: budget.maxCost,
   publish: { ok: 0, failed: 0, last: null, errors: [] }, updates: [], failures: [],
 };
@@ -108,7 +108,7 @@ const F = Object.values(w.s.founders);
 try {
   for (;;) {
     if (stopReason) break;
-    if (Date.now() >= econEnd - 1000) { stop('the configured time limit was reached'); break; }
+    if (Date.now() >= econEnd - (mode === 'live' ? 60_000 : 1000)) { stop('the configured time limit was reached'); break; }
     if (w.s.month >= maxMonths) { stop(`the rehearsal limit of ${maxMonths} months was reached`); break; }
     if (budget.exhausted()) { stop('the authorized model budget was exhausted'); break; }
     nextMonthAt = Math.max(nextMonthAt + pace, Date.now());
@@ -122,6 +122,7 @@ try {
       nextMonthAt = Date.now(); await nap(Math.min(60_000, 10_000 * outages)); continue;
     }
     site.push();
+    if (!stopReason && w.s.month % C.forumEveryMonths === 2) await round(w, ask, 'forum', F, store.decision);
     const called = new Set([...w.s.messages.slice(contacts).map(m => m.to), ...w.s.offers.slice(offers).filter(x => x.status === 'open').map(x => x.to)]);
     if (called.size && !stopReason) await round(w, ask, 'response', F.filter(f => called.has(f.id)), store.decision);
     w.advanceMonth();
@@ -147,12 +148,12 @@ await Promise.race([edition, sleep(Math.min(60_000, phaseEnd - Date.now()))]);
 tracker.update(); tracker.finish(); periodic();
 const journeys: Record<string, string | null> = {}; let summary: string | null = null, analysis: string | null = null;
 if (mode === 'live') {
-  const all = finalFacts(w, meta), t = 90_000;
+  const all = finalFacts(w, meta), t = 90_000, plain = 'Flowing prose only: no headline, no section labels, no list of event IDs at the end.';
   const own = (id: string) => `${all}\n\nEVERY NOTABLE EVENT FOR ${w.fname(id)}\n${w.s.events.filter(e => e.founders.includes(id) && e.importance >= 2 && !e.private).slice(-70).map(e => `${e.id} [${dateOf(e.month)}] ${e.text}`).join('\n')}\nPUBLIC STATEMENTS BY ${w.fname(id)}\n${w.s.messages.filter(m => m.from === id && m.channel !== 'private').slice(-15).map(m => `[${dateOf(m.month)}] ${JSON.stringify(m.text)}`).join('\n')}`;
   await Promise.all([
-    ...F.map(async f => { journeys[f.id] = await news.closing('newsroom', own(f.id), `Write the complete story of ${f.name} from $10,000 to the final position, 180-260 words, citing event IDs in parentheses.`, t); }),
-    news.closing('newsroom', all, 'Write a 150-220 word executive summary of the whole experiment: what happened, who won, whether anybody became a billionaire. Cite event IDs in parentheses.', t).then(x => { summary = x; }),
-    news.closing('newsroom', all, 'Write a 200-280 word analysis of why the winner finished first and what separated the others, using only this evidence and citing event IDs in parentheses. Do not generalise to real economies or to AI ability.', t).then(x => { analysis = x; }),
+    ...F.map(async f => { journeys[f.id] = await news.closing('newsroom', own(f.id), `${plain} Write the complete story of ${f.name} from $10,000 to the final position, 180-260 words, citing event IDs in parentheses.`, t); }),
+    news.closing('newsroom', all, plain + ' Write a 150-220 word executive summary of the whole experiment: what happened, who won, whether anybody became a billionaire. Cite event IDs in parentheses.', t).then(x => { summary = x; }),
+    news.closing('newsroom', all, plain + ' Write a 200-280 word analysis of why the winner finished first and what separated the others, using only this evidence and citing event IDs in parentheses. Do not generalise to real economies or to AI ability.', t).then(x => { analysis = x; }),
   ]);
 }
 meta.endedAt = Date.now(); meta.status = 'finished'; save();
@@ -165,6 +166,6 @@ const okFinal = await Promise.race([pub.publish({
 store.set('meta', meta); site.push();
 log(`Finished: ${meta.termination}. Final publication ${okFinal ? 'succeeded' : 'DID NOT COMPLETE; files are in ' + pub.dir}. Winner ${ranking(w.s)[0]!.name} ${usd(ranking(w.s)[0]!.netWorth)}`);
 if (!existsSync(join(dir, 'final.json'))) appendFileSync(join(dir, 'final.json'), snapshot);
-if (o.hold) await nap(3_600_000);
+if (o.hold) await sleep(3_600_000);
 store.close(); site.close(); awake?.kill(); clearTimeout(killer);
 setTimeout(() => process.exit(0), 500);

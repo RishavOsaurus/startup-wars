@@ -1,13 +1,14 @@
 import { CONFIG as C } from '../engine/config.ts';
 import { loanLimit } from '../engine/actions.ts';
 import { rand } from '../engine/rng.ts';
-import type { Action, Founder } from '../engine/types.ts';
+import type { Action, Founder, Phase } from '../engine/types.ts';
 import type { World } from '../engine/world.ts';
 
 /** Rule-based stand-in for the model, used ONLY for tests and rehearsals. Its output is never a real result. */
-export function mockReply(w: World, f: Founder, phase: 'main' | 'response' | 'reflection', style = 0.5): string {
+export function mockReply(w: World, f: Founder, phase: Phase, style = 0.5): string {
   const s = w.s, r = (k: string) => rand(s.seed, `mock:${f.id}:${s.month}:${k}`), actions: Action[] = [], cash = w.ledger.balance('f:' + f.id);
   if (phase === 'reflection') return JSON.stringify({ summary: '[mock] A year passed.', outlook: '[mock] steady', strategy: '[mock] grow', lessons: ['[mock] watch cash'], interview: '[mock] Expect more of the same.' });
+  if (phase === 'forum') return JSON.stringify({ note: '[mock] forum', actions: [] });
   if (phase === 'response') {
     for (const o of s.offers.filter(x => x.to === f.id && x.status === 'open')) actions.push({ type: 'respond_offer', offer_id: o.id, accept: r(o.id) < 0.5 });
     return JSON.stringify({ note: '[mock] answering offers', actions });

@@ -54,8 +54,9 @@ export interface SimEvent {
   founders: string[]; companies: string[]; data: Record<string, string | number | boolean | null>; private: boolean;
 }
 export interface LedgerRow { id: number; day: number; from: string; to: string; amount: number; kind: string }
+export type Phase = 'main' | 'forum' | 'response' | 'reflection';
 export interface Decision {
-  id: number; month: number; founderId: string; phase: 'main' | 'response' | 'reflection'; thought: string;
+  id: number; month: number; founderId: string; phase: Phase; thought: string;
   results: { type: string; ok: boolean; detail: string }[]; error: string | null; ms: number;
 }
 export interface Article { id: string; month: number; kind: string; label: string; headline: string; body: string; eventIds: string[]; author: 'ai' | 'program' }

@@ -2,7 +2,7 @@
 
 Each decision is one `claude -p` call with tools, MCP servers, settings, slash commands and session storage all switched off, in an empty folder, with GitHub variables removed from the environment. The model only turns text into text.
 
-**Monthly round.** `observe()` builds a private briefing: the founder's books, memory, results of last month's actions, public markets, rivals, news and messages. The founder answers in JSON with up to eight actions. Anyone contacted that month gets one reply round of up to four actions. Loops are impossible because there is no third round.
+**Monthly round.** `observe()` builds a private briefing: the founder's books, memory, results of last month's actions, public markets, rivals, news and messages. The founder answers in JSON with up to eight actions. Anyone contacted that month gets one reply round of up to four actions. Every third month a founders' forum adds one optional conversation round before replies. Loops are impossible because the number of rounds is fixed.
 
 **Memory.** Strategy, objective and lessons update with each decision. Once a year the founder rewrites their private account, their outlook and their lessons, and gives a public interview. This keeps the context small and lets a personality drift through experience.
 

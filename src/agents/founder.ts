@@ -1,12 +1,12 @@
 import { CONFIG as C } from '../engine/config.ts';
 import { ACTION_TYPES, RESPONSE_ACTIONS, clean, execute } from '../engine/actions.ts';
 import { shuffle } from '../engine/rng.ts';
-import type { Action, Decision, Founder } from '../engine/types.ts';
+import type { Action, Decision, Founder, Phase } from '../engine/types.ts';
 import { World, clamp } from '../engine/world.ts';
 import { BudgetError, DeadlineError, parseJson, type Provider } from './llm.ts';
 import { observe, reflectionPrompt, systemPrompt } from './prompt.ts';
 
-export type Ask = (f: Founder, phase: 'main' | 'response' | 'reflection') => Promise<Record<string, unknown>>;
+export type Ask = (f: Founder, phase: Phase) => Promise<Record<string, unknown>>;
 
 export function asker(w: World, provider: Provider, log: (m: string) => void = () => {}): Ask {
   return async (f, phase) => {
@@ -24,7 +24,7 @@ export function asker(w: World, provider: Provider, log: (m: string) => void = (
 export class OutageError extends Error {}
 
 interface Reply { f: Founder; json: Record<string, unknown> | null; error: string | null; ms: number }
-async function gather(fs: Founder[], ask: Ask, phase: 'main' | 'response' | 'reflection'): Promise<Reply[]> {
+async function gather(fs: Founder[], ask: Ask, phase: Phase): Promise<Reply[]> {
   return Promise.all(fs.map(async f => {
     const t = Date.now();
     try { return { f, json: await ask(f, phase), error: null, ms: Date.now() - t }; }
@@ -33,7 +33,7 @@ async function gather(fs: Founder[], ask: Ask, phase: 'main' | 'response' | 'ref
 }
 
 /** All founders decide from the same snapshot. Actions then resolve one per founder in turn, in a seeded order that changes monthly. */
-export async function round(w: World, ask: Ask, phase: 'main' | 'response', fs: Founder[], log: (d: Decision) => void): Promise<Reply[]> {
+export async function round(w: World, ask: Ask, phase: 'main' | 'forum' | 'response', fs: Founder[], log: (d: Decision) => void): Promise<Reply[]> {
   const replies = await gather(fs, ask, phase), max = phase === 'main' ? C.limits.mainActions : C.limits.responseActions;
   const failed = replies.filter(r => r.error && !/JSON/.test(r.error));
   if (phase === 'main' && failed.length >= 4) throw new OutageError(failed[0]!.error ?? 'model outage');
